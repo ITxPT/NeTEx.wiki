@@ -5,7 +5,7 @@ THe wiki covers the following topics:
 4. References
 
 # What is NeTEx?
-## Realeases
+## Releases
 ## Upcoming work
 
 
