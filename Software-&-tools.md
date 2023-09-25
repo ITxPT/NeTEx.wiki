@@ -1,7 +1,7 @@
 # Data production & quality
 ## Data validation tool
 **Greenlight - The Data4PT Validation tool**
-  - *Description:* Validating NeTEx files.
+  - *Description:* Validating NeTEx data.
   - *Profile:* All.
   - *GitHub Repository:* https://github.com/ITxPT/DATA4PTTools
 
