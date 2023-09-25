@@ -1,4 +1,32 @@
 # Data production & quality
+## Editing /Management & visualization tools 
+**Nplan**
+   - *Availability:* Available
+   - *Description:* Java backend / TypeScript frontend for create/edit/export of NeTEx data (Support both Timetable based and On-demand polygon based services)
+   - *Profile:* Nordic
+   - *License:* EUPL
+   - *URL:*
+     - Backend: [https://github.com/entur/uttu](https://github.com/entur/uttu)
+     - Frontend: [https://github.com/entur/enki](https://github.com/entur/enki)
+
+**NSR**
+   - *Availability:* Available
+   - *Description:* Java backend / JavaScript frontend for import/creation/edit/export for NeTEx stops data. (Act as a National Stops Register for the whole of Norway)
+   - *Profile:* Nordic
+   - *License:* EUPL
+   - *URL:*
+     - Backend: [https://github.com/entur/tiamat](https://github.com/entur/tiamat)
+     - Frontend: [https://github.com/entur/abzu](https://github.com/entur/abzu)
+
+**Chouette**
+   - *Availability:* Available
+   - *Description:* Java backend / Ruby frontend for import/validation/edit/export of NeTEx data. Highly modified version of the old AFIMB version of Chouette. NOTE: Legacy software not recommended for new implementations
+   - *Profile:* Nordic
+   - *License:* CeCILL-B
+   - *URL:*
+     - Backend: [https://github.com/entur/chouette](https://github.com/entur/chouette)
+     - Frontend: [https://github.com/entur/chouette2](https://github.com/entur/chouette2)
+
 ## Data validation tool
 **Greenlight - The Data4PT Validation tool**
   - *Description:* Validating NeTEx data.
