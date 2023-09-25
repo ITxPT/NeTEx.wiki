@@ -1,65 +1,31 @@
 # Data production & quality
 ## Editing /Management & visualization tools 
-**Nplan**
-   - *Availability:* Available
-   - *Description:* Java backend / TypeScript frontend for create/edit/export of NeTEx data (Support both Timetable based and On-demand polygon based services)
-   - *Profile:* Nordic
-   - *License:* EUPL
-   - *URL:*
-     - Backend: [https://github.com/entur/uttu](https://github.com/entur/uttu)
-     - Frontend: [https://github.com/entur/enki](https://github.com/entur/enki)
 
-**NSR**
-   - *Availability:* Available
-   - *Description:* Java backend / JavaScript frontend for import/creation/edit/export for NeTEx stops data. (Act as a National Stops Register for the whole of Norway)
-   - *Profile:* Nordic
-   - *License:* EUPL
-   - *URL:*
-     - Backend: [https://github.com/entur/tiamat](https://github.com/entur/tiamat)
-     - Frontend: [https://github.com/entur/abzu](https://github.com/entur/abzu)
+| **Tool Name** | **Availability** | **Description** | **Profile** | **License**    | **URL** |
+| --- | --- | --- | --- | --- | --- |
+| **Nplan** | Available | Java backend / TypeScript frontend for create/edit/export of NeTEx data (Support both Timetable based and On-demand polygon based services) | Nordic | EUPL |  Backend: https://github.com/entur/uttu  Frontend: https://github.com/entur/enki |
+| **NSR** | Available | Java backend / JavaScript frontend for import/creation/edit/export for NeTEx stops data. (Act as a National Stops Register for the whole of Norway) | Nordic | EUPL | Backend: https://github.com/entur/tiamat Frontend: https://github.com/entur/abzu |
+| **Chouette** | Available | Java backend / Ruby frontend for import/validation/edit/export of NeTEx data. Highly modified version of the old AFIMB version of Chouette. NOTE: Legacy software not recommended for new implementations | Nordic |CeCIL -B|  Backend: https://github.com/entur/chouette Frontend: https://github.com/entur/chouette2 |
 
-**Chouette**
-   - *Availability:* Available
-   - *Description:* Java backend / Ruby frontend for import/validation/edit/export of NeTEx data. Highly modified version of the old AFIMB version of Chouette. NOTE: Legacy software not recommended for new implementations
-   - *Profile:* Nordic
-   - *License:* CeCILL-B
-   - *URL:*
-     - Backend: [https://github.com/entur/chouette](https://github.com/entur/chouette)
-     - Frontend: [https://github.com/entur/chouette2](https://github.com/entur/chouette2)
+
 
 ## Data validation tool
-**Greenlight - The Data4PT Validation tool**
-  - *Description:* Validating NeTEx data.
-  - *Profile:* All.
-  - *GitHub Repository:* https://github.com/ITxPT/DATA4PTTools
+| **Tool Name** | **Description** | **Profile** | **Repository URL** |
+| --- | --- | --- | --- |
+| **Greenlight - The Data4PT Validation tool** | Validating NeTEx data. | All | [https://github.com/ITxPT/DATA4PTTools](https://github.com/ITxPT/DATA4PTTools) |
+| **XMLlint** | XML syntax validation, XSD schema validation and constraint checking. | All | [http://www.xmlsoft.org/](http://www.xmlsoft.org/) |
 
-**XMLlint**
-   - *Description:* XML syntax validation, XSD schema validation and constraint checking.ns.
-   - *Profile:* All.
-   - *Gitlab Repository:* http://www.xmlsoft.org/
 # Mapping & conversion
 ## Conversion of NeTEx between other formats
 When it comes to converting NeTEx data to other formats or vice versa, various tools are available to assist in this process. These tools facilitate the transformation of public transport data between different standards and formats. Here are some notable mapping and conversion tools for NeTEx data:
 
-**netex-protobuf**
-   - *Description:* netex-protobuf is a converter designed to transform NeTEx data into the Protobuf format.
-   - *Profile:* Suitable for various NeTEx profiles.
-   - *GitHub Repository:* [netex-protobuf on GitHub](https://github.com/entur/netex-protobuf)
+| **Tool Name**    | **Description**                                                                                   | **Profile**                              | **GitHub Repository**                                   |
+| ----------------- | ------------------------------------------------------------------------------------------------- | ---------------------------------------- | ------------------------------------------------------- |
+| **netex-protobuf**    | netex-protobuf is a converter designed to transform NeTEx data into the Protobuf format.        | Suitable for various NeTEx profiles.    | [netex-protobuf on GitHub](https://github.com/entur/netex-protobuf) |
+| **gtfs2netexfr**     | gtfs2netexfr is a specialized tool for exporting GTFS (General Transit Feed Specification) data into NeTEx format, with a focus on the French profile. | French NeTEx profile. | [gtfs2netexfr on GitHub](https://github.com/CanalTP/transit_model/tree/master/gtfs2netexfr) |
+| **hastus**            | Giro Hastus OIG script to export NeTEx from a system, in addition can export crew operations.    | Dutch and Nordic NeTEx profiles.       | [hastus on GitHub](https://github.com/skinkie/hastus)    |
+| **Chimera**           | Chimera is a framework for semantic data transformation pipelines. A converter between GTFS and NeTEx has been implemented adopting an intermediate Transmodel representation. | Nordic (ready), EPIP/Italian (ongoing). | [Chimera on GitHub](https://github.com/cefriel/chimera)  |
 
-**gtfs2netexfr**
-   - *Description:* gtfs2netexfr is a specialized tool for exporting GTFS (General Transit Feed Specification) data into NeTEx format, with a focus on the French profile.
-   - *Profile:* French NeTEx profile.
-   - *GitHub Repository:* [gtfs2netexfr on GitHub](https://github.com/CanalTP/transit_model/tree/master/gtfs2netexfr)
-
-**hastus**
-   - *Description:* Giro Hastus OIG script to export NeTEx from a system, in addition can export crew operations.
-   - *Profile:* Dutch and Nordic NeTEx profiles.
-   - *GitHub Repository:* [hastus on GitHub](https://github.com/skinkie/hastus)
-
-**Chimera**
-   - *Description:* Chimera is a framework for semantic data transformation pipelines. A converter between GTFS and NeTEx has been implemented adopting an intermediate Transmodel representation.
-   - *Profile:* Nordic (ready), EPIP/Italian (ongoing).
-   - *GitHub Repository:* [Chimera on GitHub](https://github.com/cefriel/chimera)
 
 These mapping and conversion tools empower users to seamlessly transfer NeTEx data to various formats, facilitating interoperability and data exchange within the public transport domain.
 
