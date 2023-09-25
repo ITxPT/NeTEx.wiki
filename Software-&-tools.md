@@ -1,5 +1,10 @@
 # Data production & quality
 ## Data validation tool
+**Green light**
+  - *Description:* Validating NeTEx files.
+  - *Profile:* All.
+  - *Gitlab Repository:* https://github.com/ITxPT/DATA4PTTools
+
 **XMLlint**
    - *Description:* XML syntax validation, XSD schema validation and constraint checking.ns.
    - *Profile:* All.
