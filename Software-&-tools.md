@@ -13,22 +13,22 @@
 ## Conversion of NeTEx between other formats
 When it comes to converting NeTEx data to other formats or vice versa, various tools are available to assist in this process. These tools facilitate the transformation of public transport data between different standards and formats. Here are some notable mapping and conversion tools for NeTEx data:
 
-1. **netex-protobuf**
+**netex-protobuf**
    - *Description:* netex-protobuf is a converter designed to transform NeTEx data into the Protobuf format.
    - *Profile:* Suitable for various NeTEx profiles.
    - *GitHub Repository:* [netex-protobuf on GitHub](https://github.com/entur/netex-protobuf)
 
-2. **gtfs2netexfr**
+**gtfs2netexfr**
    - *Description:* gtfs2netexfr is a specialized tool for exporting GTFS (General Transit Feed Specification) data into NeTEx format, with a focus on the French profile.
    - *Profile:* French NeTEx profile.
    - *GitHub Repository:* [gtfs2netexfr on GitHub](https://github.com/CanalTP/transit_model/tree/master/gtfs2netexfr)
 
-3. **hastus**
+**hastus**
    - *Description:* Giro Hastus OIG script to export NeTEx from a system, in addition can export crew operations.
    - *Profile:* Dutch and Nordic NeTEx profiles.
    - *GitHub Repository:* [hastus on GitHub](https://github.com/skinkie/hastus)
 
-4. **Chimera**
+**Chimera**
    - *Description:* Chimera is a framework for semantic data transformation pipelines. A converter between GTFS and NeTEx has been implemented adopting an intermediate Transmodel representation.
    - *Profile:* Nordic (ready), EPIP/Italian (ongoing).
    - *GitHub Repository:* [Chimera on GitHub](https://github.com/cefriel/chimera)
