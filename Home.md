@@ -1,8 +1,8 @@
 THe wiki covers the following topics:
 1. [What is NeTEx](https://github.com/TuThoThai/NeTEx/wiki/Home)
-2. [Release history](https://github.com/TuThoThai/NeTEx/wiki/Release_history)
+2. [Release history](https://github.com/TuThoThai/NeTEx/wiki/Release-history)
 3. [Using NeTEx](https://github.com/TuThoThai/NeTEx/wiki/Using_NeTEx)
-4. [Software & tools](https://github.com/TuThoThai/NeTEx/wiki/Software_&_tools)
+4. [Software & tools](https://github.com/TuThoThai/NeTEx/wiki/Software-&-tools)
 5. [References](https://github.com/TuThoThai/NeTEx/wiki/References)
 
 # What is NeTEx?
