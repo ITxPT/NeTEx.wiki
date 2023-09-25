@@ -112,3 +112,5 @@ When working with NeTEx data in Java, you can generate Java classes from NeTEx X
 - **GitHub Repository:** [netex-parser-java on GitHub](https://github.com/entur/netex-parser-java)
 
 Please refer to the respective GitHub repositories for detailed documentation, usage examples, and installation instructions for these Java libraries.
+
+### Python code
