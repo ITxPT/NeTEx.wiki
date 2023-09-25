@@ -11,7 +11,7 @@ However, the above-mentioned tools work fine if you use them together with an ad
 
 If you wish to try out this reduced XSD, you can download it at [https://data4pt.org/NeTEx/GraphicKit/XSD_reduced.zip](https://data4pt.org/NeTEx/GraphicKit/XSD_reduced.zip).
 
-**Using the Microsoft tool**
+#### Using the Microsoft tool
 
 1. Get the zipped XSD.
 2. Extract the ZIP to a folder.
@@ -21,7 +21,7 @@ If you wish to try out this reduced XSD, you can download it at [https://data4pt
 6. Execute the following command (you may have to adapt the path to `xsd.exe`):
 
 
-**Using the MGANSS tool**
+#### Using the MGANSS tool
 
 1. Get the zipped XSD.
 2. Extract the ZIP to a folder.
@@ -32,5 +32,21 @@ If you wish to try out this reduced XSD, you can download it at [https://data4pt
 `C:\MGANSS\XmlSchemaClassGenerator.Console.exe NeTEx_publication_reduced-NoConstraint.xsd -n http://www.opengis.net/gml/3.2=gml-v`
 
 ### Java code
+
+When working with NeTEx data in Java, you can generate Java classes from NeTEx XSD using various tools and libraries. This section will introduce you to the tools and libraries available for Java development with NeTEx.
+
+#### netex-java-model
+
+- **Description:** The *netex-java-model* is a Java library that provides NeTEx XML bindings for Java, including additional support for mapping temporal types to native Java objects.
+- **GitHub Repository:** [netex-java-model on GitHub](https://github.com/entur/netex-java-model)
+
+#### netex-parser-java
+
+- **Description:** The *netex-parser-java* is a Java library designed for parsing NeTEx files and providing the ability to lookup entities within an index.
+- **GitHub Repository:** [netex-parser-java on GitHub](https://github.com/entur/netex-parser-java)
+
+Please refer to the respective GitHub repositories for detailed documentation, usage examples, and installation instructions for these Java libraries.
+
+
 # Mapping & conversion
 # Others 
