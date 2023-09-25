@@ -23,5 +23,6 @@ As a developer, you play a vital role in the NeTEx environment. You create and m
 
 ## Upcoming work
 
-| 1.3.0          | Dec. 2023     | Upcoming release   ⏳                                                                                        |
-
+| Release Number | Release Date  | Description          |                                                                       
+| -------------- | ------------- | -------------------- |
+| 1.3.0          | Dec. 2023     | Upcoming release  ⏳|                                                                                                                                                                        
