@@ -25,7 +25,6 @@ When it comes to converting NeTEx data to other formats or vice versa, various t
 
 These mapping and conversion tools empower users to seamlessly transfer NeTEx data to various formats, facilitating interoperability and data exchange within the public transport domain.
 
-## Mapping
 # Others 
 
 ## Building code from NeTEx XSD
