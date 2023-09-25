@@ -3,7 +3,7 @@
 **Greenlight - The Data4PT Validation tool**
   - *Description:* Validating NeTEx files.
   - *Profile:* All.
-  - *GitHUb Repository:* https://github.com/ITxPT/DATA4PTTools
+  - *GitHub Repository:* https://github.com/ITxPT/DATA4PTTools
 
 **XMLlint**
    - *Description:* XML syntax validation, XSD schema validation and constraint checking.ns.
