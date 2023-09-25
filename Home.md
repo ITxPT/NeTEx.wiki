@@ -1,8 +1,9 @@
 THe wiki covers the following topics:
 1. What is NeTEx
-2. Using NeTEx
-3. Software & tools 
-4. References
+2. Release history
+3. Using NeTEx
+4. Software & tools 
+5. References
 
 # What is NeTEx?
 **NeTEx: Bridging the Gap in Transport Data**
@@ -19,7 +20,7 @@ NeTEx simplifies the process of communication and data sharing in the realm of p
 
 As a developer, you play a vital role in the NeTEx environment. You create and manage the NeTEx language for computer systems. This language helps various transportation stakeholders communicate effectively. It's the backbone of modern web services and supports a wide range of passenger information and operational applications. 
 
-## Releases
+
 ## Upcoming work
 
 
