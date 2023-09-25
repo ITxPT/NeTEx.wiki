@@ -1,4 +1,9 @@
 # Data production & quality
+## Data validation tool
+**XMLlint**
+   - *Description:* XML syntax validation, XSD schema validation and constraint checking.ns.
+   - *Profile:* All.
+   - *Gitlab Repository:* http://www.xmlsoft.org/
 # Mapping & conversion
 ## Conversion of NeTEx between other formats
 When it comes to converting NeTEx data to other formats or vice versa, various tools are available to assist in this process. These tools facilitate the transformation of public transport data between different standards and formats. Here are some notable mapping and conversion tools for NeTEx data:
