@@ -1,8 +1,6 @@
 # Data production & quality
 # Mapping & conversion
 
-## Mapping and Conversion Tools for NeTEx Data
-
 When it comes to converting NeTEx data to other formats or vice versa, various tools are available to assist in this process. These tools facilitate the transformation of public transport data between different standards and formats. Here are some notable mapping and conversion tools for NeTEx data:
 
 1. **netex-protobuf**
