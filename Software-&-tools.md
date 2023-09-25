@@ -1,4 +1,7 @@
 # Data production & quality
+# Mapping & conversion
+# Others 
+
 ## Building code from NeTEx XSD
 ### C# code
 It is possible to create C# classes in different ways.
@@ -46,7 +49,3 @@ When working with NeTEx data in Java, you can generate Java classes from NeTEx X
 - **GitHub Repository:** [netex-parser-java on GitHub](https://github.com/entur/netex-parser-java)
 
 Please refer to the respective GitHub repositories for detailed documentation, usage examples, and installation instructions for these Java libraries.
-
-
-# Mapping & conversion
-# Others 
