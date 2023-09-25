@@ -1,5 +1,32 @@
 # Data production & quality
 # Mapping & conversion
+
+## Mapping and Conversion Tools for NeTEx Data
+
+When it comes to converting NeTEx data to other formats or vice versa, various tools are available to assist in this process. These tools facilitate the transformation of public transport data between different standards and formats. Here are some notable mapping and conversion tools for NeTEx data:
+
+1. **netex-protobuf**
+   - *Description:* netex-protobuf is a powerful converter designed to transform NeTEx data into the Protobuf format, offering compatibility with various profiles.
+   - *Profile:* Suitable for various NeTEx profiles.
+   - *GitHub Repository:* [netex-protobuf on GitHub](https://github.com/entur/netex-protobuf)
+
+2. **gtfs2netexfr**
+   - *Description:* gtfs2netexfr is a specialized tool for exporting GTFS (General Transit Feed Specification) data into NeTEx format, with a focus on the French profile.
+   - *Profile:* French NeTEx profile.
+   - *GitHub Repository:* [gtfs2netexfr on GitHub](https://github.com/CanalTP/transit_model/tree/master/gtfs2netexfr)
+
+3. **hastus**
+   - *Description:* hastus is a script developed by Giro Hastus OIG that not only exports NeTEx data from systems but also has the capability to export crew operations data, making it a versatile tool for Dutch and Nordic profiles.
+   - *Profile:* Dutch and Nordic NeTEx profiles.
+   - *GitHub Repository:* [hastus on GitHub](https://github.com/skinkie/hastus)
+
+4. **Chimera**
+   - *Description:* Chimera is a robust framework for semantic data transformation pipelines. It features a converter that bridges the gap between GTFS and NeTEx by adopting an intermediate Transmodel representation. While it's ready for Nordic profiles, ongoing efforts are being made to support the EPIP/Italian profile as well.
+   - *Profile:* Nordic (ready), EPIP/Italian (ongoing).
+   - *GitHub Repository:* [Chimera on GitHub](https://github.com/cefriel/chimera)
+
+These mapping and conversion tools empower users to seamlessly transfer NeTEx data to various formats, facilitating interoperability and data exchange within the public transport domain.
+
 # Others 
 
 ## Building code from NeTEx XSD
