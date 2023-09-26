@@ -6,7 +6,7 @@
 5. [References](https://github.com/TuThoThai/NeTEx/wiki/References)
 
 # What is NeTEx? ℹ️
-![NeTEx](https://data4pt-project.eu/wp-content/uploads/2020/06/NeTEx.png)
+![NeTEx](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFQQTgpwFvMLIDMf5VhwY107hkQBQo3f4i-Q&usqp=CAU)
 
 ## NeTEx: Bridging the Gap in Transport Data
 
