@@ -6,15 +6,18 @@
 5. [References](https://github.com/TuThoThai/NeTEx/wiki/References)
 
 # What is NeTEx? ℹ️
+![NeTEx](https://www.google.com/url?sa=i&url=https%3A%2F%2Fdata4pt-project.eu%2Fdata-models%2Fnetex%2F&psig=AOvVaw3bV3ELWpLTqbLL9GsSf87X&ust=1695814000035000&source=images&cd=vfe&opi=89978449&ved=0CBAQjRxqFwoTCNj4-LeVyIEDFQAAAAAdAAAAABAE)
 ## NeTEx: Bridging the Gap in Transport Data
 
 In addition of being a data format, NeTEx is also the bridge that connects developers and the world of public transportation. Developed under the guidance of CEN (Comité Européen de Normalisation), NeTEx simplifies and harmonizes the exchange of essential passenger information across Europe. 
 
 **NeTEx in a Nutshell**
 
-NeTEx serves as a common language that facilitates the seamless exchange of public transportation information among different computer systems. It acts as a bridge, enabling the smooth sharing of details related to bus stops, routes, timetables, fares, and operational data. 
+🌐 **Common Language**: NeTEx serves as a common language, making it easier to exchange public transportation information among different computer systems.
 
-NeTEx simplifies the process of communication and data sharing in the realm of public transportation, promoting interoperability and enhancing the accessibility of essential information. 
+🚌 **Seamless Sharing**: It acts as a bridge, enabling the smooth sharing of bus stop details, routes, timetables, fares, and operational data.
+
+🤝 **Promoting Interoperability**: NeTEx simplifies communication and data sharing in the realm of public transportation, promoting interoperability and enhancing the accessibility of essential information.
 
 ## The Developer's Role
 
