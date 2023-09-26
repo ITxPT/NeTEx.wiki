@@ -29,8 +29,10 @@ When it comes to converting NeTEx data to other formats or vice versa, various t
 | **hastus**            | Giro Hastus OIG script to export NeTEx from a system, in addition can export crew operations.    | Dutch and Nordic NeTEx profiles.       | [hastus on GitHub](https://github.com/skinkie/hastus)    |
 | **Chimera**           | Chimera is a framework for semantic data transformation pipelines. A converter between GTFS and NeTEx has been implemented adopting an intermediate Transmodel representation. | Nordic (ready), EPIP/Italian (ongoing). | [Chimera on GitHub](https://github.com/cefriel/chimera)  |
 
+## Canonical Mapping
 
-These mapping and conversion tools empower users to seamlessly transfer NeTEx data to various formats, facilitating interoperability and data exchange within the public transport domain.
+For developers looking to achieve enhanced interoperability and seamless integration of shared mobility data feeds, the NeTEx Mapping Solution is a useful resource. Developed through collaboration between the EU-funded DATA4PT project and MobilityData experts, this solution plays a pivotal role in the evolving landscape of the NeTEx standard:
+https://data4pt.org/w/images/5/5b/Canonical_mapping_-_NeTEx_and_SIRI_new_modes_with_GBFS.pdf
 
 # Others 
 | Name of the Tool         | Description                               | URL                                        |
