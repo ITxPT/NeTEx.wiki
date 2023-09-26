@@ -6,7 +6,8 @@
 5. [References](https://github.com/TuThoThai/NeTEx/wiki/References)
 
 # What is NeTEx? ℹ️
-![NeTEx](https://www.google.com/url?sa=i&url=https%3A%2F%2Fdata4pt-project.eu%2Fdata-models%2Fnetex%2F&psig=AOvVaw3bV3ELWpLTqbLL9GsSf87X&ust=1695814000035000&source=images&cd=vfe&opi=89978449&ved=0CBAQjRxqFwoTCNj4-LeVyIEDFQAAAAAdAAAAABAE)
+![NeTEx](https://data4pt-project.eu/wp-content/uploads/2020/06/NeTEx.png)
+
 ## NeTEx: Bridging the Gap in Transport Data
 
 In addition of being a data format, NeTEx is also the bridge that connects developers and the world of public transportation. Developed under the guidance of CEN (Comité Européen de Normalisation), NeTEx simplifies and harmonizes the exchange of essential passenger information across Europe. 
