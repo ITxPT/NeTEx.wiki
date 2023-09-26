@@ -22,7 +22,7 @@ In addition of being a data format, NeTEx is also the bridge that connects devel
 
 ## The Developer's Role
 
-As a developer, you play a vital role in the NeTEx environment. You create and manage the NeTEx language for computer systems. This language helps various transportation stakeholders communicate effectively. It's the backbone of modern web services and supports a wide range of passenger information and operational applications. 
+As a developer, you play a vital role in the NeTEx environment. You create, managed, and/or consume files that are using NeTEx format within the transportation industry. Inasmuch, you are supporting better interoperability and seamless travel for all via a wide range of passenger information and operational applications. This GitHub is designed for you to use and understand NeTEx, but also share feedback, and/or get involved in the changes.
 
 
 ## Upcoming work
