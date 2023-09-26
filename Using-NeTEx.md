@@ -1,3 +1,5 @@
+# How to use XSD scheme
+# How to use example files
 # Published profiles
 
 | Profile Name    | NeTEx EPIP Based | NeTEx EPIP Compatible | Documentation                                           |
