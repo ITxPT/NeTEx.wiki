@@ -1,4 +1,4 @@
-# Published profiles {#published_profiles}
+# Published profiles
 
 | Profile Name    | NeTEx EPIP Based | NeTEx EPIP Compatible | Documentation                                           |
 |-----------------|-------------------|-----------------------|--------------------------------------------------------|
@@ -41,7 +41,7 @@ Building a National Profile for NeTEx involves a structured process to ensure co
 ## 📚 Additional Resources
 
 - For a comprehensive understanding of NeTEx and the European Passenger Information Profile, check out the [NeTEx wiki](https://data4pt.org/w/index.php?title=NeTEX).
-- If you're curious about already published profiles, head over to the [Presentation of Published Profiles](#published_profiles) section.
+- If you're curious about already published profiles, head over to the [Presentation of Published Profiles](#Published-profiles) section.
 - Developers, don't miss the [Tools for Developers](https://github.com/TuThoThai/NeTEx/wiki/Software-&-tools) section, where you'll find the tools you need for your NeTEx development.
 
 # Upcoming profil
