@@ -44,7 +44,11 @@ Building a National Profile for NeTEx involves a structured process to ensure co
 - If you're curious about already published profiles, head over to the [Presentation of Published Profiles](#Published-profiles) section.
 - Developers, don't miss the [Tools for Developers](https://github.com/TuThoThai/NeTEx/wiki/Software-&-tools) section, where you'll find the tools you need for your NeTEx development.
 
-# Upcoming profil
+# Upcoming profiles 📅
 
-- EPIAP
-- Fairs
+Below is a list of upcoming profiles that are currently in development or planning stages:
+
+| Abbreviation | Full Name                                     | Description                                                                                             | Estimated Date of Publication |
+| ------------ | -------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------ |
+| EPIAP        | European Passenger Information Accessibility Profile | Accessibility Information about the network | End of 2023                     |
+| Fare         | Fare Information                             | Comprehensive representation of all information related to Fare in a public transport system          | 2024                           |
