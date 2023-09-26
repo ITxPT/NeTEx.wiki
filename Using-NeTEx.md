@@ -1,4 +1,4 @@
-# Published profiles
+# Published profiles {#published_profiles}
 
 | Profile Name    | NeTEx EPIP Based | NeTEx EPIP Compatible | Documentation                                           |
 |-----------------|-------------------|-----------------------|--------------------------------------------------------|
@@ -14,7 +14,36 @@
 | Irish           |                   |                       | [Irish profile](https://netex.ie/) |
 
 More information on the published profiles can be found on the [Data4PT wiki](https://data4pt.org/w/index.php?title=NeTEX)
-# How to build a national profile
+# How to build a national profile 🚀
+
+Building a National Profile for NeTEx involves a structured process to ensure compliance and interoperability with the European Passenger Information Profile (EPIP). Below are the essential steps to guide you through the process:
+
+1. **Explore the European Passenger Information Profile (EPIP)**
+
+   - Begin by exploring the [European Passenger Information Profile (EPIP)](https://data4pt-project.eu/providing-netex-as-open-data-on-a-national-access-point-nap/). Familiarize yourself with the EPIP standards and requirements.
+
+2. **Identify Missing Information**
+
+   - Examine your national data and identify any information that is not covered by the EPIP but is essential for your national profile. This may include specific data elements or formatting requirements.
+
+3. **Add to the EPIP Profile**
+
+   - Extend the EPIP profile to include the missing information identified in the previous step. Ensure that the additions align with the principles and structure of the EPIP.
+
+4. **Share with NeTEx Experts for Review/Input**
+
+   - Collaborate with NeTEx experts and the community. Share your modified profile for review and input. Consider using the [NeTEx GitHub repository](https://github.com/NeTEx-CEN/NeTEx) or relevant discussion forums for feedback.
+
+5. **Publish & Disseminate**
+
+   - Once your national profile is reviewed and refined, publish it in a suitable format. Ensure that it is accessible to relevant stakeholders and can be integrated into NeTEx systems.
+
+## 📚 Additional Resources
+
+- For a comprehensive understanding of NeTEx and the European Passenger Information Profile, check out the [NeTEx wiki](https://data4pt.org/w/index.php?title=NeTEX).
+- If you're curious about already published profiles, head over to the [Presentation of Published Profiles](#published_profiles) section.
+- Developers, don't miss the [Tools for Developers](https://github.com/TuThoThai/NeTEx/wiki/Software-&-tools) section, where you'll find the tools you need for your NeTEx development.
+
 # Upcoming profil
 
 - EPIAP
