@@ -30,6 +30,9 @@ When it comes to converting NeTEx data to other formats or vice versa, various t
 These mapping and conversion tools empower users to seamlessly transfer NeTEx data to various formats, facilitating interoperability and data exchange within the public transport domain.
 
 # Others 
+| Name of the Tool         | Description                               | URL                                        |
+|--------------------------|-------------------------------------------|--------------------------------------------|
+| OpenTripPlanner  | Multi-modal transit planner with real-time updates and open data. | https://github.com/entur/OpenTripPlanner |
 
 ## Building code from NeTEx XSD
 ### C# code
