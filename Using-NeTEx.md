@@ -13,6 +13,7 @@
 | UK              |                   | ✅                    | [UK profile](http://netex.uk/farexchange/) |
 | Irish           |                   |                       | [Irish profile](https://netex.ie/) |
 
+More information on the published profiles can be found on the [Data4PT wiki](https://data4pt.org/w/index.php?title=NeTEX)
 # How to build a national profile
 # Upcoming profil
 
