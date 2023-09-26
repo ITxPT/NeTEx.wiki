@@ -5,7 +5,7 @@ THe wiki covers the following topics:
 4. [Software & tools](https://github.com/TuThoThai/NeTEx/wiki/Software-&-tools)
 5. [References](https://github.com/TuThoThai/NeTEx/wiki/References)
 
-# What is NeTEx?
+# What is NeTEx? ℹ️
 ## NeTEx: Bridging the Gap in Transport Data
 
 In addition of being a data format, NeTEx is also the bridge that connects developers and the world of public transportation. Developed under the guidance of CEN (Comité Européen de Normalisation), NeTEx simplifies and harmonizes the exchange of essential passenger information across Europe. 
