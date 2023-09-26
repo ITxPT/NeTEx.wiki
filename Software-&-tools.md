@@ -15,8 +15,6 @@
 | **Greenlight - The Data4PT Validation tool** | Validating NeTEx data. | All | [https://github.com/ITxPT/DATA4PTTools](https://github.com/ITxPT/DATA4PTTools) |
 | **NeTEx validator java** | Validation library for NeTEx data, analyzing and reporting schema compliance. | Nordic | https://github.com/entur/netex-validator-java |
 | **Antu** | Validate NeTEx datasets against the [Nordic NeTEx Profile](https://enturas.atlassian.net/wiki/spaces/PUBLIC/pages/728891481/Nordic+NeTEx+Profile). | Nordic | https://github.com/entur/antu |
-| **Damu** | Converts NeTEX datasets into GTFS datasets| Nordic | https://github.com/entur/damu |
-| **NeTEx to GTFS converter Java** | Converts NeTEX datasets into GTFS datasets. | Nordic |https://github.com/entur/netex-gtfs-converter-java|
 
 # Mapping & conversion 🛠️
 ## Conversion of NeTEx between other formats
@@ -28,6 +26,8 @@ When it comes to converting NeTEx data to other formats or vice versa, various t
 | **gtfs2netexfr**     | gtfs2netexfr is a specialized tool for exporting GTFS (General Transit Feed Specification) data into NeTEx format, with a focus on the French profile. | French NeTEx profile. | [gtfs2netexfr on GitHub](https://github.com/CanalTP/transit_model/tree/master/gtfs2netexfr) |
 | **hastus**            | Giro Hastus OIG script to export NeTEx from a system, in addition can export crew operations.    | Dutch and Nordic NeTEx profiles.       | [hastus on GitHub](https://github.com/skinkie/hastus)    |
 | **Chimera**           | Chimera is a framework for semantic data transformation pipelines. A converter between GTFS and NeTEx has been implemented adopting an intermediate Transmodel representation. | Nordic (ready), EPIP/Italian (ongoing). | [Chimera on GitHub](https://github.com/cefriel/chimera)  |
+| **Damu** | Converts NeTEX datasets into GTFS datasets| Nordic | https://github.com/entur/damu |
+| **NeTEx to GTFS converter Java** | Converts NeTEX datasets into GTFS datasets. | Nordic |https://github.com/entur/netex-gtfs-converter-java|
 
 ## Canonical Mapping
 
@@ -37,7 +37,7 @@ https://data4pt.org/w/images/5/5b/Canonical_mapping_-_NeTEx_and_SIRI_new_modes_w
 # Others 🧰 
 | Name of the Tool         | Description                               | URL                                        |
 |--------------------------|-------------------------------------------|--------------------------------------------|
-| OpenTripPlanner  | Multi-modal transit planner with real-time updates and open data. | https://github.com/entur/OpenTripPlanner |
+| OpenTripPlanner  | Timetable and shortest path journey planner supporting reading various input formats including GTFS and NeTEx. | https://github.com/entur/OpenTripPlanner |
 
 ## Building code from NeTEx XSD
 ### C# code #️⃣
