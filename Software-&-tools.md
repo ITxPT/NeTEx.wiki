@@ -34,13 +34,13 @@ When it comes to converting NeTEx data to other formats or vice versa, various t
 For developers looking to achieve enhanced interoperability and seamless integration of shared mobility data feeds, the NeTEx Mapping Solution is a useful resource. Developed through collaboration between the EU-funded DATA4PT project and MobilityData experts, this solution plays a pivotal role in the evolving landscape of the NeTEx standard:
 https://data4pt.org/w/images/5/5b/Canonical_mapping_-_NeTEx_and_SIRI_new_modes_with_GBFS.pdf
 
-# Others 
+# Others 🧰 
 | Name of the Tool         | Description                               | URL                                        |
 |--------------------------|-------------------------------------------|--------------------------------------------|
 | OpenTripPlanner  | Multi-modal transit planner with real-time updates and open data. | https://github.com/entur/OpenTripPlanner |
 
 ## Building code from NeTEx XSD
-### C# code
+### C# code #️⃣
 It is possible to create C# classes in different ways.
 
 There are many tools out there, but for instance, you could use the Microsoft `xsd.exe` tool or the `mganss/XMLSchemaClassGenerator` tool available on Github at [https://github.com/mganss/XmlSchemaClassGenerator](https://github.com/mganss/XmlSchemaClassGenerator).
@@ -71,7 +71,7 @@ If you wish to try out this reduced XSD, you can download it at [https://data4pt
 
 `C:\MGANSS\XmlSchemaClassGenerator.Console.exe NeTEx_publication_reduced-NoConstraint.xsd -n http://www.opengis.net/gml/3.2=gml-v`
 
-### Java code
+### Java code ☕️
 
 When working with NeTEx data in Java, you can generate Java classes from NeTEx XSD using various tools and libraries. This section will introduce you to the tools and libraries available for Java development with NeTEx.
 
@@ -83,4 +83,4 @@ netex-parser-java   | The *netex-parser-java* is a Java library designed for par
 
 Please refer to the respective GitHub repositories for detailed documentation, usage examples, and installation instructions for these Java libraries.
 
-### Python code
+### Python code 🐍
