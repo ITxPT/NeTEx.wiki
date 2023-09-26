@@ -75,15 +75,11 @@ If you wish to try out this reduced XSD, you can download it at [https://data4pt
 
 When working with NeTEx data in Java, you can generate Java classes from NeTEx XSD using various tools and libraries. This section will introduce you to the tools and libraries available for Java development with NeTEx.
 
-**netex-java-model**
+**Tool Name**       | **Description**                                                                                       | **GitHub Repository**                                     
+---------------------|-------------------------------------------------------------------------------------------------------|-----------------------------------------------------------
+netex-java-model    | The *netex-java-model* is a Java library that provides NeTEx XML bindings for Java, including additional support for mapping temporal types to native Java objects. | https://github.com/entur/netex-java-model
+netex-parser-java   | The *netex-parser-java* is a Java library designed for parsing NeTEx files and providing the ability to lookup entities within an index.              | https://github.com/entur/netex-parser-java
 
-- **Description:** The *netex-java-model* is a Java library that provides NeTEx XML bindings for Java, including additional support for mapping temporal types to native Java objects.
-- **GitHub Repository:** [netex-java-model on GitHub](https://github.com/entur/netex-java-model)
-
-**netex-parser-java**
-
-- **Description:** The *netex-parser-java* is a Java library designed for parsing NeTEx files and providing the ability to lookup entities within an index.
-- **GitHub Repository:** [netex-parser-java on GitHub](https://github.com/entur/netex-parser-java)
 
 Please refer to the respective GitHub repositories for detailed documentation, usage examples, and installation instructions for these Java libraries.
 
