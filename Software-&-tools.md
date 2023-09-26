@@ -1,4 +1,4 @@
-# Data production & quality
+# Data production & quality 📊
 ## Editing /Management & visualization tools 
 
 | **Tool Name** | **Availability** | **Description** | **Profile** | **License**    | **URL** |
@@ -18,7 +18,7 @@
 | **Damu** | Converts NeTEX datasets into GTFS datasets| Nordic | https://github.com/entur/damu |
 | **NeTEx to GTFS converter Java** | Converts NeTEX datasets into GTFS datasets. | Nordic |https://github.com/entur/netex-gtfs-converter-java|
 
-# Mapping & conversion
+# Mapping & conversion 🛠️
 ## Conversion of NeTEx between other formats
 When it comes to converting NeTEx data to other formats or vice versa, various tools are available to assist in this process. These tools facilitate the transformation of public transport data between different standards and formats. Here are some notable mapping and conversion tools for NeTEx data:
 
