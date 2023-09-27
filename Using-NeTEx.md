@@ -22,7 +22,7 @@ Building a National Profile for NeTEx involves a structured process to ensure co
 
 1. **Explore the European Passenger Information Profile (EPIP)**
 
-   - Begin by exploring the [European Passenger Information Profile (EPIP)](https://data4pt-project.eu/providing-netex-as-open-data-on-a-national-access-point-nap/). Familiarize yourself with the EPIP standards and requirements.
+   - Begin by exploring the [European Passenger Information Profile (EPIP)](https://github.com/NeTEx-CEN/NeTEx-Profile-EPIP). Familiarize yourself with the EPIP standards and requirements.
 
 2. **Identify Missing Information**
 
