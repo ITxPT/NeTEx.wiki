@@ -43,3 +43,66 @@ For each NeTEx-XML  release  the top level directory contains:
             \schema\1.00\examples\ws_siri_request\...
 
 ## Referencing NeTEx Schema in NeTEx XML documents
+
+An NeTEx XML document contains data marked up with XML tags that conform to a given version of the NeTEx schema.
+
+The schema to use to validate the document is given by the `xsi:schemaLocation` attribute in the document header. For example, `publication.xsd` in the following excerpt.
+
+```xml
+        <?xml version="1.0" encoding="UTF-8"?>
+        <PublicationDelivery xmlns="http://www.netex.org.uk/netex" 
+                             xmlns:gml="http://www.opengis.net/gml/3.2" 
+                             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+                             xmlns:siri="http://www.siri.org.uk/siri" version="1.0" 
+                  xsi:schemaLocation="http://www.netex.org.uk/netex ../../../xsd/NeTEx_publication.xsd">  
+	    <PublicationTimestamp>20209-12-17T09:30:46.0Z</PublicationTimestamp>
+	    <ParticipantRef>SYS001</ParticipantRef>
+	    <dataObjects>
+		<CompositeFrame version="any" id="op:10000">
+		     ::::: contents				
+		</CompositeFrame>
+	    </dataObjects>
+        </PublicationDelivery>
+```
+## Schema locations
+The schema location may be 
+1. Relative to the document's location - as above.
+2. An absolute reference (Eg _http://mystuff.eu/schemas_),
+3. Mediated by an XML catalogue or other tool configuration mechanism to resolve schema references.
+ 
+# Ensuring Compatibility in NeTEx Schema Evolution
+
+When developing new versions of software, it's highly desirable to maintain **backward compatibility**, which means that the software should **still work with older data artifacts**, such as XML documents created under previous versions. NeTEx schema evolution aims to support compatibility with previous versions.
+
+## Guidelines for Compatibility
+
+In the context of XML schema, several considerations apply to ensuring compatibility.
+
+### The following changes break strict compatibility of XML documents, that is to say,  may cause a document that previously validated to  fail validation.
+
+- Changing the names of existing elements or attributes.
+- Changing the values of existing enumerations (e.g., correcting typos).
+- Changing the default value for an attribute.
+- Deleting an existing tag.
+- Deleting an existing attribute.
+- Changing the order of existing elements.
+- Reducing the cardinality of an existing element.
+- Making an optional element mandatory.
+- Making the definitions of a data type stricter (e.g., requiring a name to begin with "X").
+
+### The following does not break strict compatibility, but changes the semantics of the interpretation.
+- Adding a default value for an attribute.
+
+### The following changes do not break backwards compatibility of XML documents (but may require am updated binding)
+
+- Adding new tags or elements.
+- Adding new enumeration values to an existing element.
+- Changing comments on elements.
+- Adding an XML group to organize elements in the existing sequence.
+- Increasing the cardinality of an existing element.
+- Making a mandatory element optional (unless this introduces ambiguity with succeeding elements).
+- Replacing a choice with an element whose substitution group covers all the choice elements.
+
+## Deprecated Changes
+
+Certain changes that break strict compatibility, such as correcting the spelling of an enumeration or dropping an element or attribute, can be done in a backward-compatible way by retaining the old element or value with a "deprecated" status. The deprecated value may be dropped after a while at an appropriate major release.
