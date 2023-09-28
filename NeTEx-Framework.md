@@ -131,7 +131,7 @@ A CODESPACE is specified as a path expression using internet domains that have a
 
 ### Example
 
-Here's an example that demonstrates the declaration of two CODESPACES in a [VERSION FRAME], with one set as the default for the frame:
+Here's an example that demonstrates the declaration of two CODESPACEs in a **VERSION FRAME**, with one set as the default for the frame:
 
 ```xml
 <CompositeFrame version="3.0" id="epd:UK:FYOR:CompositeFrame-UK_PI_LINE_OFFER:FYOR@26"
