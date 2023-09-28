@@ -78,7 +78,7 @@ When developing new versions of software, it's highly desirable to maintain **ba
 
 In the context of XML schema, several considerations apply to ensuring compatibility.
 
-### The following changes break strict compatibility of XML documents, that is to say,  may cause a document that previously validated to  fail validation.
+### The following changes can break strict XML document compatibility, causing previously valid documents to fail validation
 
 - Changing the names of existing elements or attributes.
 - Changing the values of existing enumerations (e.g., correcting typos).
@@ -90,7 +90,8 @@ In the context of XML schema, several considerations apply to ensuring compatibi
 - Making an optional element mandatory.
 - Making the definitions of a data type stricter (e.g., requiring a name to begin with "X").
 
-### The following does not break strict compatibility, but changes the semantics of the interpretation.
+### The following change does not break strict compatibility, but changes the semantics of the interpretation.
+
 - Adding a default value for an attribute.
 
 ### The following changes do not break backwards compatibility of XML documents (but may require am updated binding)
