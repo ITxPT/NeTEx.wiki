@@ -136,7 +136,7 @@ For an XML document to be NeTEx-conformant, it must include a reference to the r
 
 XML document validation is the process of verifying a given XML document against its schema to ensure its correctness. For a document to be considered correct:
 
-| Validation Requirement                                           | Validation Status   |
+| Validation Requirement                                           | Status   |
 |-----------------------------------------------------------------|---------------------|
 | It must be well-formed, adhering to the basic rules of XML syntax.                  | ✅                 |
 | It should conform to the NeTEx XML Schema, following the specific structure and data types defined in the schema. | ✅                 |
@@ -148,7 +148,7 @@ Validation is typically performed using automated tools.
 # Well Formed XML
 Well-formed XML is XML that meets the basic  syntax rules for XML as laid down in teh EW3C specification. 
 
-| Syntax Rule                                       | Validation Status   |
+| Syntax Rule                                       | Status   |
 |--------------------------------------------------|---------------------|
 | Base data types (dates, numbers, strings, booleans) must have correct formats. | ✅                 |
 | All data elements must be enclosed within tags, starting with '<' and ending with '>'. | ✅                 |
@@ -193,7 +193,7 @@ In a **NeTEx Xml document**, each entity is considered a versioned instance. Thi
 
 A convention in NeTEx allows "any" to be used as a version id when no specific version is intended.
 
-## Examples
+### Examples
 
 Here are some examples illustrating unique IDs for various entities in NeTEx:
 
@@ -224,4 +224,86 @@ Here are some examples illustrating unique IDs for various entities in NeTEx:
 ```xml
      <Country id="uk" province-UK-WLS">  :::: </Country>
      <Codespace id="epip_cs"  ">  :::: </Codespace>
+```
+
+## Referential Integrity Constraints
+
+In NeTEx, referential integrity constraints are enforced through a uniform **`VersionRef`** mechanism used to reference entities uniquely within a document. Each reference can be viewed as the serialization of an association relationship from the representational model. There is generally a referential integrity constraint for each distinct element class.
+
+Here are some key points about referential integrity constraints:
+
+- Each reference has two key attributes: **ref** and **version**.
+- References to versioned children have key attributes: **ref**, **version**, and **order**.
+
+There are two special cases:
+
+- References to a `Codespace` have a single key attribute: **ref**.
+- References to a `Country` have two key attributes: **ref** and **province**.
+
+In practice, referential integrity constraints are only validated when the key is fully specified:
+
+- If the **version** attribute is present in the reference, it will be validated.✅
+- If the **version** attribute is missing, the reference will not be validated. ❌
+
+This approach allows for distinguishing between internal references (within the same **NeTEx XML document**) and external references (in a separate document). It provides flexibility in managing references based on specific use cases.
+
+## Examples
+### Example - Validated reference
+
+The following example example shows  a `ServiceLink` that references two different `ScheduledStopPoint` of a specified version. 
+
+```xml
+   <scheduledStopPoints>
+		<ScheduledStopPoint version="001"  id="mybus:SSP0001">
+			<Name>Museum</Name> 
+		</ScheduledStopPoint>
+
+		<ScheduledStopPoint version="001"  id="mybus:SSP0002">
+			<Name>Bahnhof</Name> 
+		</ScheduledStopPoint>
+   </scheduledStopPoints>
+   <serviceLinks>
+		<ServiceLink version="002"  id="mybus:SSP0001+SSP0002">
+			<Distance>1.12</Distance>
+			<FromPointRef version="001" ref="mybus:SSP0001"/>
+			<ToPointRef version="001" ref="mybus:SSP000B"/>
+		</ServiceLink>
+   </serviceLinks>
+```
+### Example - Unvalidated (External) reference;   no version indicated
+
+The following  example shows the same link using   **unvalidated** references.
+
+ ```xml
+   <serviceLinks>
+		<ServiceLink version="002"  id="mybus:SSP0001+SSP0002">
+			<Distance>1.12</Distance>
+			<FromPointRef ref="mybus:SSP0001"/>
+			<ToPointRef   ref="mybus:SSP0002"/>
+		</ServiceLink>
+   </serviceLinks>
+```
+### Example - Unvalidated (External) reference;  with version indicated
+
+Sometimes it is useful to indicate a version on an external reference. This can be done using the auxilliary **`versionRef`** attribute. 
+The following example shows the same link using **unvalidated** external  references.
+
+```xml
+   <serviceLinks>
+		<ServiceLink version="002"  id="mybus:SSP0001+SSP0002">
+			<Distance>1.12</Distance>
+			<FromPointRef  versionRef="001"  ref="mybus:SSP0001"/>
+			<ToPointRef   versionRef="001" ref="mybus:SSP0002"/>
+		</ServiceLink>
+</serviceLinks>
+```
+## Further Points
+
+### Separate instance versions
+It is possible to have two  separate versions of the same entity in the same NeTEx Xml document.
+For example, the following is allowed
+
+```xml
+  <ScheduledStopStopPoint id="A" version="001">  <:::: </ScheduledStopStopPoint>
+  <ScheduledStopStopPoint id="A" version="002">  :::: </ScheduledStopStopPoint>
 ```
