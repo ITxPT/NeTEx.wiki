@@ -1,0 +1,133 @@
+# NeTEx XML Document Structure
+
+A **NeTEx XML document** is a computer file containing XML data that adheres to the **NeTEx schema**. It must have a root **`PublicationDelivery`**  element that indicates the schema and version to which the document conforms. The document can then be validated against the schema to ensure correctness, meaning it is well-formed XML that conforms to the NeTEx schema and satisfies key referential integrity constraints specified by the NeTEx XML Schema.
+
+## Structure of the **PublicationDelivery** Element
+
+The **`PublicationDelivery`** element consists of two sections:
+
+### 1. Header
+
+The header contains a timestamp and an optional **`PublicationRequest`** element that describes the document's contents.
+
+### 2. Payload
+
+The payload includes a **`dataObjects`** tag, within which the "payload" content of the document is structured. This content is organized using tags from the NeTEx schema in the prescribed order and format. In most cases, **`VersionFrames`** are used as the top-level elements to group related content.
+
+## Example
+
+Here's an example of a **`PublicationDelivery`** element with a header and a payload containing a **COMPOSITE FRAME** that includes several other frames of different types (detailed contents not shown):
+
+```xml
+ 
+<PublicationDelivery version="ntx:1.1"
+	xsi:schemaLocation=http://www.netex.org.uk/netex NeTEx_publication.xsd
+	xmlns="http://www.netex.org.uk/netex"
+	xmlns:xlink="http://www.w3.org/1999/xlink"
+	xmlns:ifopt="http://www.ifopt.org.uk/ifopt"
+	xmlns:gml=http://www.opengis.net/gml/3.2
+	xmlns:core=http://www.govtalk.gov.uk/core
+	xmlns:siri=http://www.siri.org.uk/siri
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<!--==== HEADER ==== -->
+		<PublicationTimestamp>2001-12-17T09:30:47.0Z</PublicationTimestamp>
+		<ParticipantRef>mysis:SYS001</ParticipantRef>
+		<PublicationRequest version="1.0">
+			<RequestTimestamp>2001-12-17T09:30:47.0Z</RequestTimestamp>
+			<topics>
+				<NetworkFrameTopic>
+					<Current/>
+					<NetworkFilterByValue>
+						<objectReferences>
+							<TypeOfFrameRef ref="fxc:UK_PI_LINE_OFFER" versionRef="1.0" /> 
+							<OperatorRef version="1.0" ref="noc:METR"/>
+							<LineRef ref="mb:Line@1"/> 
+						</objectReferences>
+						<places>
+							<CountryRef ref="uk" refPrincipality="iso1366-2:GB-ENG"/>
+							<TopographicPlaceRef
+								 ref="nptgLocality:E0054812">Crawley<’TopographicPlaceRef>
+						</places> 
+				</NetworkFilterByValue>
+			</NetworkFrameTopic>
+		</topics>
+		</PublicationRequest>
+		<!--==== PAYLOAD ==== -->
+		<dataObjects>
+			<CompositeFrame version="3.0" id="epd:UK: METR:CompositeFrame_UK_PI_LINE_OFFER:Line-1:mb”
+						reponsibilityetRef="mb:timetable_data"/>
+				<ValidBetween>
+					<FromDate>2019-01-01T09:02:30.0Z</FromDate>
+					<ToDate>2020-01:01T00:02:30.0Z</ToDate>
+				</ValidBetween>
+				<TypeOfFrameRef ref="fxc:UK_PI_LINE_OFFER" versionRef="1.0" />
+				<codespaces>
+					<Codespace id="mb_data">
+						<Xmlns>mb</Xmlns>
+						<XmlnsUrl>http://www.metrobus.co.uk/</XmlnsUrl>
+						<Description>Metrobus data</Description>
+					</Codespace>		
+					<CodespaceRef id="fxc_metadata">fxc</CodespaceRef>
+					<CodespaceRef id="epip_data">epd</CodespaceRef>
+				</codespaces>
+				<FrameDefaults>
+					<DefaultResponsibilitySetRef ref="mb:timetable_data"/>
+					<DefaultCodespaceRef ref="fxc_data"/>
+				</FrameDefaults
+				<frames>
+					<SiteFrame version="2.1" id="epd:UK:METR:SiteFrame_UK_PI_STOP:Line@1:mb">
+						<TypeOfFrameRef ref="fxc:UK_PI_STOP" versionRef="1.0" />
+							<prerequisites>
+								<ResourceFrameRef version="any" ref="epd:UK:METR:ResourceFrame_UK_PI_COMMON:Line@1"/>
+							</prerequisites>
+
+						::::: Etc., etc., Specific Frame contents :::::
+					</SiteFrame>
+
+					<ServiceFrame version="2.1" id=“epd:UK:METR:ServiceFrame_UK_PI_NETWORK:Line@1:mb">
+						<TypeOfFrameRef ref="fxc:UK_PI_NETWORK" versionRef="1.0" />
+						::::: Etc., etc., Specific Frame contents :::::
+					</ServiceFrame>
+
+					<TimetableFrame version="2.4" id="epd:UK:METR:TimetableFrame_UK_PI_TIMETABLE:Line@1:mb”>
+						<TypeOfFrameRef ref="fxc:UK_PI_TIMETABLE" versionRef="1.0" />
+							<prerequisites>
+							<ServiceCalendarFrameRef version="any" ref=”epd:UK:METR::ServiceCalendarFrame_UK_PI_CALENDAR:Line@1:mb-"/>
+							</prerequisites>
+
+						::::: Etc., etc., Specific Frame contents :::::
+					</TimetableFrame>
+
+	                                <ServiceCalendarFrame version="1.6" id="epd:UK:METR:ServiceCalendarFrame_UK_PI_CALENDAR:Line@1”>
+						<TypeOfFrameRef ref="fxc:UK_PI_CALENDAR" versionRef="1.0" />
+						::::: Etc., etc., Specific Frame contents :::::
+					</serviceCalendarFrame >
+
+					<ResourceFrame version="1.6" id="epd:UK:METR:ResourceFrame_UK_PI_COMMON:Line@1:mb”>
+						<TypeOfFrameRef ref="fxc:UK_PI_COMMON" versionRef="1.0" />
+						::::: Etc., etc., Specific Frame contents :::::
+					</ResourceFrame>
+
+					<ResourceFrame version="1.0" id="fxc:UK:DFT:ResourceFrame_UK_PI_METADATA:FXC">
+						<TypeOfFrameRef ref="fxc:UK_PI_METADATA" versionRef="1.0" />
+						::::: Etc., etc., Specific Frame contents :::::
+					</ResourceFrame>
+				</frames>
+			</CompositeFrame>
+	</dataObjects>
+</PublicationDelivery
+   
+```
+# NeTEx Schema Overview
+
+NeTEx is provided as a [W3C XML schema](https://www.w3.org/standards/xml/schema), defined using .xsd files. This schema serves a dual purpose: it can validate NeTEx-conformant XML documents and automatically generate bindings for [[software tools that utilize NeTEx data | NeTEx Software]].
+
+## Key Points About the NeTEx Schema
+
+- The NeTex schema is modularized into several small W3C .xsd files, each corresponding to a package in the NeTEx UML design model.
+- The [[Directory Structure | NeTEx Directory Structure]] organizes these packages within folders, aligning with the design model parts.
+- To browse or edit the NeTEx Schema, we recommend using a fully featured [[XML editor | XML Editors]] that can integrate the separate subfiles into an easily navigable visualization.
+
+## Referencing the NeTEx Schema in XML Documents
+
+For an XML document to be NeTEx-conformant, it must include a reference to the root schema file (usually __netex_publication.xsd__).
