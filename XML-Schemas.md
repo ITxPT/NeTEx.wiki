@@ -172,3 +172,56 @@ An XML document is considered conformant if it successfully validates against it
 - Values for enumerations must be one of the allowed values.
 - Data types must satisfy their specified format, e.g., date, time, boolean, integer, URI, etc.
 
+# Ensuring Integrity in NeTEx XML Schema
+
+XML schemas often include constraints to ensure the elements within a document maintain integrity. Two critical aspects of integrity are:
+
+* **Key Uniqueness**: Ensuring that a specific identifier is unique within the document.
+* **Referential Integrity**: Ensuring that references to other elements are valid, meaning the referenced elements are declared elsewhere in the document.
+
+## Implementing Integrity Rules in NeTEx
+
+In NeTEx, referential integrity constraints are applied at the root document, typically within the file **netexPublication.xsd**.
+
+## Key Constraints
+
+In a **NeTEx Xml document**, each entity is considered a versioned instance. This means that the combination of its **`id`** and **`version`** attributes must be unique within the document. Key constraints are defined as follows:
+
+- Most **`DataManagedObject`** are required to be unique within their XML element class and **version** (e.g., `Line`, `ScheduledStopPoint`).
+- Certain first-class NeTEx entities are expected to be unique within their XML element superclass, for example, ADDRESS / POSTAL ADDRESS / ROAD ADDRESS (details to be added).
+- NeTEx **`VersionedChild`** must be unique within their XML element class and **order** number.
+
+A convention in NeTEx allows "any" to be used as a version id when no specific version is intended.
+
+## Examples
+
+Here are some examples illustrating unique IDs for various entities in NeTEx:
+
+**Unique ids for  versions of  first class entities `Line` and `ScheduledStopStopPoint`**
+
+```xml
+<Line id="X43A" version="any">  :::: </Line>
+<Line id="X22" version="any">  :::: </Line>
+
+<ScheduledStopStopPoint id="A" version="any">  :::: </ScheduledStopStopPoint>
+<ScheduledStopStopPoint id="B" version="any">  :::: </ScheduledStopStopPoint>
+<ScheduledStopStopPoint id="C" version="any">  :::: </ScheduledStopStopPoint>
+
+```
+
+**Unique ids for  versions of  a `ServicePattern` and three child entity instances `StopPointInPattern`.**
+
+```xml
+  <ServicePattern id="foo" version="any">
+     <StopPointInPattern id="foo" version="any" order="1">   <ScheduledStopStopPointRef  ref="A" version="any"/>  </StopPointInPattern>
+     <StopPointInPattern id="foo" version="any" order="2">  <ScheduledStopStopPointRef  ref="B" version="any"/>  </StopPointInPattern>
+     <StopPointInPattern id="foo" version="any" order="3>   <ScheduledStopStopPointRef  ref="C" version="any"/>  </StopPointInPattern>
+  <ServicePattern>
+```
+
+**Unique ids for  versions of  a `Country` and a `Codespace`.**
+
+```xml
+     <Country id="uk" province-UK-WLS">  :::: </Country>
+     <Codespace id="epip_cs"  ">  :::: </Codespace>
+```
