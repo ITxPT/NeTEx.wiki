@@ -1,12 +1,49 @@
+
+# Versioning
+
+## Historical Versioning
+
+Historically, NeTEx has used an informal point release system, with major releases indicated by a major number (e.g., v1.0) and interim releases indicated by a subnumber (e.g., v1.12). Major releases have accompanied each CEN version of the specification. Interim releases are mostly small, backwards-compatible fixes. The release number is used in the directory structure to allow hosting multiple versions on the same computer simultaneously.
+
+There are separate subdirectories for each release:
+
+| Release Directory            | Release Date        | Description                            |
+|-----------------------------|---------------------|----------------------------------------|
+| `\GitHub\NeTEx\schema\1.11\` | Jan 2015            | Minor corrections to WSDL              |
+| `\GitHub\NeTEx\schema\1.10\` | August 2018         | Version 1 minor changes                |
+| `\GitHub\NeTEx\schema\1.00\` | August 2018         | Version 1                              |
+
+## Semantic Versioning
+
+Starting from September 2020, the NeTEx schema follows the more formal [Semantic Versioning model](https://semver.org/). The version numbers adhere to the following rules:
+
+Given a version number MAJOR.MINOR.PATCH, increment the:
+
+| Version Type            | Reason                                               |
+|-------------------------|------------------------------------------------------------|
+| MAJOR            | Incompatible API changes; typically coincides with new CEN Specifications. |
+| MINOR          | Add functionality in a backward-compatible manner.       |
+| PATCH           | Make backward-compatible bug fixes.                        |
+
+
+## Applying Semantic Versioning to NeTEx Modules
+
+The NeTEx schema is modular, meaning changes to one module, such as a fares package, will not affect other modules like a timetable package, and vice versa. Thus, even if there is a change requiring a MAJOR increment overall, it may not affect the backward compatibility of most applications. For example, if a MAJOR change is made in a fares package, timetable documents remain unaffected. To provide a broad indication of this impact, version numbers are also assigned to the major submodels of NeTEx that may be incremented independently: **Network**, **Timetable**, and **Fares**.
+
+For example, if the packages are all originally at the same level:
+```
+NeTEx 2.2.4 (Network 2.1.2, Timetable 2.2.4, Fares 2.2.1)
+```
+And just the Fares package has a MAJOR change, only the Overall version and the Fare version need to increment:
+```
+NeTEx 3.1.1 (Network 2.1.2, Timetable 2.2.4, Fares 3.1.1)
+```
 # Release history
 
 ## Version 1.2.2 - Revised to add New Modes
 The Part 1, Part 2, & Part 3 Schemas include   corrections and enhancements since the issue of the Version 1.2 CEN Specification documents for NeTEx. 
 A new Part5 is added for new modes, with examples 
 The new Part 5 CEN Specification document describes the additions and changes.
-
-
-     
 
 
 ### 2021.09.01  NewModes: CommentAction Add __PoolOfVehicles__.
