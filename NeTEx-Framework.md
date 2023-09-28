@@ -1,4 +1,4 @@
-# NeTEx Data Organization
+# Version Frame
 
 In a NeTEx XML Document, NeTEx data is organized within containers known as **VERSION FRAMEs**. These version frames serve as structured repositories for various types of related data elements within specific functional areas.
 
@@ -92,14 +92,18 @@ A **Transmodel** is defined as a collection of **VERSIONs** that all reference t
 
 Frames may have dependencies on other frames. Key points regarding frame organization include:
 
-- Frames of any type can appear in any order within a [NeTEx XML document](#netex-xml-document).
-- Multiple instances of the same type of frame may exist within a [CompositeFrame](#compositeframe).
+- Frames of any type can appear in any order within a **NeTEx XML document**.
+- There may be more than one instance of a given type of frame within a **`CompositeFrame`**.
 
 ### Frame Defaults
 
-Frames can have various default values that apply to all their content elements unless overridden individually. For example, defaults can include the [Codespace](#codespace) and the currency used for financial amounts. Frames may also be classified with a [TypeOfFrame](#typeofframe), which is useful for indicating the specific [NeTExProfile](#netexprofile) being used.
+Frames can have various default values that apply to all their content elements unless overridden individually. For example, defaults can include the **Codespace** and the currency used for financial amounts. Frames may also be classified with a `TypeOfFrame`, which is useful for indicating the specific `NeTExProfile` being used.
 
 ## Tips & Hints
 
 - It's recommended to place default values on the frame rather than repeating them for each individual element.
-- Consider specifying an overall [ValidityCondition](#validitycondition), typically a specific [ValidBetween](#validbetween) condition on a [CompositeFrame](#compositeframe), to indicate that all the data within it is subject to the same condition. Note that this overall frame condition should not be confused with any **contentValidityConditions** for the frame, as these declare shared conditions used by multiple specific elements within the frame, but do not necessarily apply to all elements in the frame.
+- Consider specifying an overall **`ValidityCondition`**, typically a specific **`ValidBetween`** condition on a **`CompositeFrame`**, to indicate that all the data within it is subject to the same condition. Note that this overall frame condition should not be confused with any **`contentValidityConditions`** for the frame, as these declare shared conditions used by multiple specific elements within the frame, but do not necessarily apply to all elements in the frame.
+
+
+
+# Codespaces
