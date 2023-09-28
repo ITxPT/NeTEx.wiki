@@ -24,8 +24,7 @@ In addition of being a data format, NeTEx is also the bridge that connects devel
 
 As a developer, you play a vital role in the NeTEx environment. You create, managed, and/or consume files that are using NeTEx format within the transportation industry. Inasmuch, you are supporting better interoperability and seamless travel for all via a wide range of passenger information and operational applications. This GitHub is designed for you to use and understand NeTEx, but also share feedback, and/or get involved in the changes.
 
-
-## Upcoming work
+# Upcoming work
 
 | Release Number | Release Date  | Description          |                                                                       
 | -------------- | ------------- | -------------------- |
