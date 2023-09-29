@@ -1,5 +1,27 @@
-# How to use XSD scheme
 # How to use example files
+Examples can be found in the root directory `\schema\1.00\examples\...`
+
+## Functions
+|Name| Description| link to example|
+|----|------------|-----|
+|calendar|        |[Link to calendar](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/calendar)|
+|fares|        |[Link to fares](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/fares)|
+|grouping|        |[Link to grouping](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/grouping)|
+|newModes|        |[Link to newModes](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/newModes)|
+|patterns|        |[Link to patterns](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/patterns)|
+|pointOfInterest|        |[Link to pointOfInterest](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/pointOfInterest)|
+|simpleNetwork|        |[Link to simpleNetwork](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/simpleNetwork)|
+|site|        |[Link to site](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/site)|
+|stopPlace|        |[Link to stopPlace](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/stopPlace)|
+|timetable|        |[Link to timetable](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/timetable)|
+|validityCondition|        |[Link to validityCondition](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/validityCondition)|
+|variant|        |[Link to patterns](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/variant)|
+|vehicleSchedule|        |[Link to vehicleSchedule](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/vehicleSchedule)|
+|versioning|        |[Link to patterns](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/versioning)|
+
+
+## Standards
+
 # Published profiles
 
 | Profile Name    | NeTEx EPIP Based | NeTEx EPIP Compatible | Documentation                                           |
