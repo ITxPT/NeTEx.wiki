@@ -1,6 +1,6 @@
 # How to use example files
 These examples are for you to understand how to represent public transport information using NeTEx. The files are classified into 3 categories:
-* [Sunctions](https://github.com/TuThoThai/NeTEx/wiki/Using-NeTEx#functions), for a specific functional representation
+* [Functions](https://github.com/TuThoThai/NeTEx/wiki/Using-NeTEx#functions), for a specific functional representation
 * [Standards](https://github.com/TuThoThai/NeTEx/wiki/Using-NeTEx#standards), as for how to represent the information from a given standard into NeTEx
 * [Profiles](https://github.com/TuThoThai/NeTEx/wiki/Using-NeTEx#profiles), for information found in a given profile of NeTEx
 
@@ -29,26 +29,26 @@ Examples can be found in the root directory `\schema\1.00\examples\...`
 
 |Name| Description| link to example|
 |----|------------|-----|
-|era_uic|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/era_uic)|
-|fxc|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/fxc)|
-|gbfs|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/gbfs)|
-|gtfs|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/gtfs)|
-|neptune|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/neptune)|
-|noptis|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/noptis)|
-|tap_tsi|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/tap_tsi)|
-|txc|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/txc)|
-|vdv452|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/vdv452)|
+|era_uic|Based on information found in feeds expressed in standards promoted by ERA & UIC (Rail)|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/era_uic)|
+|fxc|Based on information from the UK Fare Exchange profile|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/fxc)|
+|gbfs|Based on information found in feeds expressed in GBFS|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/gbfs)|
+|gtfs|Based on information found in feeds expressed in GTFS|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/gtfs)|
+|neptune|Based on information found in feeds expressed in Neptune|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/neptune)|
+|noptis|Based on information found in feeds expressed in Noptis|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/noptis)|
+|tap_tsi|Based on information found in feeds expressed in TAP-TSI|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/tap_tsi)|
+|txc|Based on information found in feeds expressed in TransXChange|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/txc)|
+|vdv452|Based on information found in feeds expressed in VDV452|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/vdv452)|
 
 
 ## Profiles
 
 |Name| Description| link to example|
 |----|------------|-----|
-|epiap|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/epiap)|
-|epip|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/epip)|
-|norway|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/norway)|
-|nta|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/nta)|
-|tfl|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/tfl)|
+|epiap|European Passenger Information Accessibility Profile|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/epiap)|
+|epip|European Passenger Information Profile|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/epip)|
+|norway|Profile defined by Norway|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/norway)|
+|nta|Profile defined by the National Transport Authority (Ireland)|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/nta)|
+|tfl|Profile defined by Transport for London (UK)|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/tfl)|
 
 # Published profiles
 
