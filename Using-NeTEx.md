@@ -1,8 +1,8 @@
 # How to use example files
 These examples are for you to understand how to represent public transport information using NeTEx. The files are classified into 3 categories:
-* Functions, for a specific functional representation
-* Standards, as for how to represent the information from a given standard into NeTEx
-* Profiles, for information found in a given profile of NeTEx
+* [Sunctions](https://github.com/TuThoThai/NeTEx/wiki/Using-NeTEx#functions), for a specific functional representation
+* [Standards](https://github.com/TuThoThai/NeTEx/wiki/Using-NeTEx#standards), as for how to represent the information from a given standard into NeTEx
+* [Profiles](https://github.com/TuThoThai/NeTEx/wiki/Using-NeTEx#profiles), for information found in a given profile of NeTEx
 
 Examples can be found in the root directory `\schema\1.00\examples\...`
 
