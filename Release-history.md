@@ -22,7 +22,7 @@ Given a version number MAJOR.MINOR.PATCH, increment the:
 | Version Type            | Reason                                               |
 |-------------------------|------------------------------------------------------------|
 | MAJOR            | Incompatible API changes; typically coincides with new CEN Specifications. |
-| MINOR          | Add functionality in a [backward-compatible](#Guidelines-for-Compatibility) manner.       |
+| MINOR          | Add functionality in a [backward-compatible](https://github.com/TuThoThai/NeTEx/wiki/Structure-And-Compatibility#ensuring-compatibility-in-netex-schema-evolution) manner.       |
 | PATCH           | Make backward-compatible bug fixes.                        |
 
 
