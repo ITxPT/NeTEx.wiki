@@ -2,7 +2,7 @@
 
 The NeTEx XML schema is modularized into small W3C .xsd files, each corresponding to a package in the NeTEx UML design model. A directory structure organizes the packages in folders according to the design model parts.
 
-A modular schema allows the selective use of just the required elements and isolates any changes to just the affected components. However, it means that the semantics are distributed over many files. In order to browse and edit the schema, the use of an [[XML editor| XMLeditors]] such as *XmlSpy* or *Oxygen* is strongly recommended.
+A modular schema allows the selective use of just the required elements and isolates any changes to just the affected components. However, it means that the semantics are distributed over many files. In order to browse and edit the schema, the use of an [XML editor](https://github.com/TuThoThai/NeTEx/wiki/Software-&-tools#xml-editors) such as *XmlSpy* or *Oxygen* is strongly recommended.
 
 ## Folders
 
