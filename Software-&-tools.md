@@ -40,8 +40,8 @@ Here are some specific tools:
 ## Conversion of NeTEx between other formats
 When it comes to converting NeTEx data to other formats or vice versa, various tools are available to assist in this process. These tools facilitate the transformation of public transport data between different standards and formats. Here are some notable mapping and conversion tools for NeTEx data:
 
-| **Tool Name**    | **Description**                                                                                   | **Profile**                              | **GitHub Repository**                                   |
-| ----------------- | ------------------------------------------------------------------------------------------------- | ---------------------------------------- | ------------------------------------------------------- |
+| **Tool Name**    | **Description**   | **Profile** | **GitHub Repository**    |
+| ----------------- | ---------------- | ------------ | ----------------------- |
 | **netex-protobuf**    | netex-protobuf is a converter designed to transform NeTEx data into the Protobuf format.        | Suitable for various NeTEx profiles.    | [netex-protobuf on GitHub](https://github.com/entur/netex-protobuf) |
 | **gtfs2netexfr**     | gtfs2netexfr is a specialized tool for exporting GTFS (General Transit Feed Specification) data into NeTEx format, with a focus on the French profile. | French NeTEx profile. | [gtfs2netexfr on GitHub](https://github.com/CanalTP/transit_model/tree/master/gtfs2netexfr) |
 | **hastus**            | Giro Hastus OIG script to export NeTEx from a system, in addition can export crew operations.    | Dutch and Nordic NeTEx profiles.       | [hastus on GitHub](https://github.com/skinkie/hastus)    |
@@ -55,9 +55,14 @@ For developers looking to achieve enhanced interoperability and seamless integra
 https://data4pt.org/w/images/5/5b/Canonical_mapping_-_NeTEx_and_SIRI_new_modes_with_GBFS.pdf
 
 # Others 🧰 
+## Journey Planning Engine
+
+Able to use NeTEx format data source as input
+
 | Name of the Tool         | Description                               | URL                                        |
 |--------------------------|-------------------------------------------|--------------------------------------------|
 | OpenTripPlanner  | Timetable and shortest path journey planner supporting reading various input formats including GTFS and NeTEx. | https://github.com/entur/OpenTripPlanner |
+| OpenMove | |https://openmove.com/technology/trip-planning/ |
 
 ## Bindings
 
