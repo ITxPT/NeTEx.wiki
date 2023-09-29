@@ -1,6 +1,6 @@
 # Version Frame
 
-In a NeTEx XML Document, NeTEx data is organized within containers known as **VERSION FRAMEs**. These version frames serve as structured repositories for various types of related data elements within specific functional areas.
+In a [NeTEx XML Document](https://github.com/TuThoThai/NeTEx/wiki/XML-Schemas), NeTEx data is organized within containers known as **VERSION FRAMEs**. These version frames serve as structured repositories for various types of related data elements within specific functional areas.
 
 ## Types of VERSION FRAMEs
 
@@ -71,7 +71,7 @@ Here's an example of a simple  **`ServiceFrame`** containing a `Line` and two **
 ```
 ## Transmodel Definition
 
-A **Transmodel** is defined as a collection of **`Version`** that all reference the same **`DataSource`** and pertain to the same **`TypeOfFrame`**. It's important to note that a **FRAME** may be constrained by specific **`ValidityCondition`**.
+A **VERSION FRAME** is a set of **`Version`** referring to the same **`DataSource`** and belonging to the same **`TypeOfFrame`**. A **FRAME** may be restricted by **`ValidityCondition`**.
 
 ## Specific Frame Types
 
@@ -97,7 +97,7 @@ Frames may have dependencies on other frames. Key points regarding frame organiz
 
 ### Frame Defaults
 
-Frames can have various default values that apply to all their content elements unless overridden individually. For example, defaults can include the **Codespace** and the currency used for financial amounts. Frames may also be classified with a `TypeOfFrame`, which is useful for indicating the specific `NeTExProfile` being used.
+Frames can have various default values that apply to all their content elements unless overridden individually. For example, defaults can include the [**Codespace**](#Codespaces) and the currency used for financial amounts. Frames may also be classified with a `TypeOfFrame`, which is useful for indicating the specific `NeTExProfile` being used.
 
 ## Tips & Hints
 
