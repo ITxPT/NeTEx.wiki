@@ -138,9 +138,9 @@ XML document validation is the process of verifying a given XML document against
 
 | Validation Requirement                                           | Status   |
 |-----------------------------------------------------------------|---------------------|
-| It must be well-formed, adhering to the basic rules of XML syntax.                  | ✅                 |
-| It should conform to the NeTEx XML Schema, following the specific structure and data types defined in the schema. | ✅                 |
-| It must also satisfy any referential integrity constraints imposed by the NeTEx schema.   | ✅                 |
+| It must be [well-formed XML](#Well-Formed-XML), adhering to the basic rules of XML syntax.                  | ✅                 |
+| It should conform to the [NeTEx XML Schema](#NeTEx-Schema-Overview), following the specific structure and data types defined in the schema. | ✅                 |
+| It must also satisfy any referential [integrity constraints](#Ensuring-Integrity-in-NeTEx-XML-Schema) imposed by the NeTEx schema.   | ✅                 |
 
 
 Validation is typically performed using automated tools.
@@ -156,7 +156,7 @@ Well-formed XML is XML that meets the basic  syntax rules for XML as laid down i
 
 ## XML Document Conformance
 
-An XML document is considered conformant if it successfully validates against its schema. This validation encompasses the following checks, as well as adherence to any [[Xml Integrity rules | XmlIntegrityRules]]:
+An XML document is considered conformant if it successfully validates against its schema. This validation encompasses the following checks, as well as adherence to any [Xml Integrity rules](#Implementing-Integrity-Rules-in-NeTEx):
 
 ### Element Validation
 - Only permitted element tags are allowed (note that some tags may allow the embedding of other schemas).
