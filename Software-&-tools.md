@@ -83,4 +83,22 @@ netex-parser-java   | The *netex-parser-java* is a Java library designed for par
 
 Please refer to the respective GitHub repositories for detailed documentation, usage examples, and installation instructions for these Java libraries.
 
-### Python code 🐍
+# XML editors
+
+An **XML Editor** is a software tool that reads and validates XML data files, providing a Graphical User Interface (GUI) to visualize and edit XML schemas and documents.
+
+These tools serve two main purposes:
+
+- **Schema Definition**: They allow the definition of W3C schemas and Data Type Definitions (DTDs) to specify XML data structures for specific problem domains, such as public transport. W3C schema files typically end in _.xsd_, for example, _netex_publication.xsd_.
+
+- **Document Validation**: They help create and validate XML documents according to a given XML schema. XML instance document filenames usually end in _.xml_, like _myStops.xml_.
+
+XML editors are especially valuable when working with large data models like NeTEx, which require careful modularization for flexibility and maximum reuse. To effectively manage such schemas, a set of documents often needs to be assembled and interpreted as a whole. We strongly recommend using an XML editor to browse or work with XML schemas.
+
+## Some XML Editors
+Numerous XML editors are available, including commercial products like **XmlSpy** and **Oxygen**, as well as open-source options. You can find a comparison of XML editors at [Comparison_of_XML_editors](https://en.wikipedia.org/wiki/Comparison_of_XML_editors).
+
+
+
+
+
