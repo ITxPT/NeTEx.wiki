@@ -1,15 +1,31 @@
 # Data production & quality 📊
+An ecosystem of NeTEx XML tools is under development, including both open-source and commercial products.
+
 ## Editing /Management & visualization tools 
 
-| **Tool Name** | **Availability** | **Description** | **Profile** | **License**    | **URL** |
-| --- | --- | --- | --- | --- | --- |
-| **Nplan** | Available | Java backend / TypeScript frontend for create/edit/export of NeTEx data (Support both Timetable based and On-demand polygon based services) | Nordic | EUPL |  Backend: https://github.com/entur/uttu  Frontend: https://github.com/entur/enki |
-| **NSR** | Available | Java backend / JavaScript frontend for import/creation/edit/export for NeTEx stops data. (Act as a National Stops Register for the whole of Norway) | Nordic | EUPL | Backend: https://github.com/entur/tiamat Frontend: https://github.com/entur/abzu |
-| **Chouette** | Available | Java backend / Ruby frontend for import/validation/edit/export of NeTEx data. Highly modified version of the old AFIMB version of Chouette. NOTE: Legacy software not recommended for new implementations | Nordic |CeCIL -B|  Backend: https://github.com/entur/chouette Frontend: https://github.com/entur/chouette2 |
+These tools enable the creation, modification, storage, and exchange of transport data.
+
+### Open source
+
+| **Tool Name** | **Description** | **Profile** | **URL** |
+| --- | --- | --- | --- |
+| **Nplan** | Java backend / TypeScript frontend for create/edit/export of NeTEx data (Support both Timetable based and On-demand polygon based services) | Nordic | Backend: https://github.com/entur/uttu  Frontend: https://github.com/entur/enki |
+| **NSR** |  Java backend / JavaScript frontend for import/creation/edit/export for NeTEx stops data. (Act as a National Stops Register for the whole of Norway) | Nordic |  Backend: https://github.com/entur/tiamat Frontend: https://github.com/entur/abzu |
+| **Chouette** |  An open source Stop and Timetable data management package. | Nordic |  Backend: https://github.com/entur/chouette Frontend: https://github.com/entur/chouette2 |
+| **Blicksem** | |   |https://plannerstack-docs.readthedocs.io/en/latest/bliksem/schedules/ |
+
+### Commercial
 
 
-
+| **Tool Name** | **Description** | **Profile** |  **URL** |
+| --- | --- | --- | --- |
+| **Hogia** |  Public transport Data integration platform.  |  |  https://www.hogia.se/int/public-transport-system |
+| **Ito World** |  Public transport Data integration platform.  | |  https://www.itoworld.com/ito-transit-hub/ |
+| **IVU pool** | used for the [German national NAP](https://www.ivu.com/news/news/article/delfi-successfully-migrates-to-ivucloud.html).  |  |  |  https://www.ivu.com/ |
+| **Mentz Diva** |  Public transport Data integration platform.  |  | https://www.mentz.net/en/solutions/efa/data-integration/#funktionen_tab2 |
+| **Trapeze** | Public transport Data integration platform.  |   |  https://trapezegroup.co.uk/passenger-information/ |
 ## Data validation tool
+
 | **Tool Name** | **Description** | **Profile** | **Repository URL** |
 | --- | --- | --- | --- |
 | **Greenlight - The Data4PT Validation tool** | Validating NeTEx data. | All | [https://github.com/ITxPT/DATA4PTTools](https://github.com/ITxPT/DATA4PTTools) |
