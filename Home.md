@@ -1,9 +1,11 @@
 **This wiki covers the following topics:**
 1. [What is NeTEx](https://github.com/TuThoThai/NeTEx/wiki/Home)
-2. [Release history](https://github.com/TuThoThai/NeTEx/wiki/Release-history)
-3. [Using NeTEx](https://github.com/TuThoThai/NeTEx/wiki/Using-NeTEx)
-4. [Software & tools](https://github.com/TuThoThai/NeTEx/wiki/Software-&-tools)
-5. [References](https://github.com/TuThoThai/NeTEx/wiki/References)
+2. [NeTEx Framework](https://github.com/TuThoThai/NeTEx/wiki/NeTEx-Framework)
+3. [Release history](https://github.com/TuThoThai/NeTEx/wiki/Release-history)
+4. [XML Schemas](https://github.com/TuThoThai/NeTEx/wiki/XML-Schemas)
+5. [Using NeTEx](https://github.com/TuThoThai/NeTEx/wiki/Using-NeTEx)
+6. [Software & tools](https://github.com/TuThoThai/NeTEx/wiki/Software-&-tools)
+7. [References](https://github.com/TuThoThai/NeTEx/wiki/References)
 
 # What is NeTEx? ℹ️
 ![NeTEx](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFQQTgpwFvMLIDMf5VhwY107hkQBQo3f4i-Q&usqp=CAU)
