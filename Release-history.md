@@ -22,7 +22,7 @@ Given a version number MAJOR.MINOR.PATCH, increment the:
 | Version Type            | Reason                                               |
 |-------------------------|------------------------------------------------------------|
 | MAJOR            | Incompatible API changes; typically coincides with new CEN Specifications. |
-| MINOR          | Add functionality in a [backward-compatible](#Guidlines-for-Compatibility) manner.       |
+| MINOR          | Add functionality in a [backward-compatible](#Guidelines-for-Compatibility) manner.       |
 | PATCH           | Make backward-compatible bug fixes.                        |
 
 
