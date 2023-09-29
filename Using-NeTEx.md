@@ -1,43 +1,54 @@
 # How to use example files
+These examples are for you to understand how to represent public transport information using NeTEx. The files are classified into 3 categories:
+* Functions, for a specific functional representation
+* Standards, as for how to represent the information from a given standard into NeTEx
+* Profiles, for information found in a given profile of NeTEx
+
 Examples can be found in the root directory `\schema\1.00\examples\...`
 
 ## Functions
-|Name| Description| link to example|
+|Name| Description| link to example file|
 |----|------------|-----|
-|calendar|        |[Link to calendar](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/calendar)|
-|fares|        |[Link to fares](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/fares)|
-|grouping|        |[Link to grouping](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/grouping)|
-|newModes|        |[Link to newModes](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/newModes)|
-|patterns|        |[Link to patterns](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/patterns)|
-|pointOfInterest|        |[Link to pointOfInterest](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/pointOfInterest)|
-|simpleNetwork|        |[Link to simpleNetwork](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/simpleNetwork)|
-|site|        |[Link to site](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/site)|
-|stopPlace|        |[Link to stopPlace](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/stopPlace)|
-|timetable|        |[Link to timetable](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/timetable)|
-|validityCondition|        |[Link to validityCondition](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/validityCondition)|
-|variant|        |[Link to variant](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/variant)|
-|vehicleSchedule|        |[Link to vehicleSchedule](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/vehicleSchedule)|
-|versioning|        |[Link to versioning](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/versioning)|
+|calendar|Details the calendar of service|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/calendar)|
+|fares|Details fares information based on different rules|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/fares)|
+|grouping|Shows how to use `Grouping of entities`  in the same file|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/grouping)|
+|newModes|Details service information for a new mode (e.g., bike sharing)|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/newModes)|
+|patterns|Shows how to use `Journey Patterns`|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/patterns)|
+|pointOfInterest|Lists and describes Points of interests |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/pointOfInterest)|
+|simpleNetwork|Describes a simple public transport network|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/simpleNetwork)|
+|site|Detailed description of a `Point of Interest` that has complex internal structure|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/site)|
+|stopPlace|Lists and details characteristics of all the stops within a public transport network|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/stopPlace)|
+|timetable|Details the operating schedule of a public transport service|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/timetable)|
+|validityCondition|How to use `Validity Condition`|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/validityCondition)|
+|variant|Creates a variant on the multi-steps of a `Simple Network`|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/variant)|
+|vehicleSchedule|Details the schedule of a specific vehicle|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/vehicleSchedule)|
+|versioning|Multi-steps example on how to use `versioning`|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/versioning)|
 
 
 ## Standards
 
 |Name| Description| link to example|
 |----|------------|-----|
-|epiap|        |[Link to epiap](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/epiap)|
-|epip|        |[Link to epip](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/epip)|
-|era_uic|        |[Link to era_uic](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/era_uic)|
-|fxc|        |[Link to fxc](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/fxc)|
-|gbfs|        |[Link to gbfs](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/gbfs)|
-|gtfs|        |[Link to gtfs](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/gtfs)|
-|neptune|        |[Link to neptune](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/neptune)|
-|noptis|        |[Link to noptis](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/noptis)|
-|norway|        |[Link to norway](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/norway)|
-|nta|        |[Link to nta](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/nta)|
-|tap_tsi|        |[Link to tap_tsi](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/tap_tsi)|
-|tfl|        |[Link to tfl](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/tfl)|
-|txc|        |[Link to txc](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/txc)|
-|vdv452|        |[Link to vdv452](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/vdv452)|
+|era_uic|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/era_uic)|
+|fxc|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/fxc)|
+|gbfs|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/gbfs)|
+|gtfs|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/gtfs)|
+|neptune|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/neptune)|
+|noptis|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/noptis)|
+|tap_tsi|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/tap_tsi)|
+|txc|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/txc)|
+|vdv452|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/vdv452)|
+
+
+## Profiles
+
+|Name| Description| link to example|
+|----|------------|-----|
+|epiap|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/epiap)|
+|epip|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/epip)|
+|norway|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/norway)|
+|nta|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/nta)|
+|tfl|        |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/tfl)|
 
 # Published profiles
 
