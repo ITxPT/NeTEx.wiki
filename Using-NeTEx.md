@@ -15,9 +15,9 @@ Examples can be found in the root directory `\schema\1.00\examples\...`
 |stopPlace|        |[Link to stopPlace](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/stopPlace)|
 |timetable|        |[Link to timetable](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/timetable)|
 |validityCondition|        |[Link to validityCondition](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/validityCondition)|
-|variant|        |[Link to patterns](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/variant)|
+|variant|        |[Link to variant](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/variant)|
 |vehicleSchedule|        |[Link to vehicleSchedule](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/vehicleSchedule)|
-|versioning|        |[Link to patterns](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/versioning)|
+|versioning|        |[Link to versioning](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/versioning)|
 
 
 ## Standards
@@ -28,7 +28,7 @@ Examples can be found in the root directory `\schema\1.00\examples\...`
 |epip|        |[Link to epip](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/epip)|
 |era_uic|        |[Link to era_uic](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/era_uic)|
 |fxc|        |[Link to fxc](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/fxc)|
-|gbfs|        |[Link to epiap](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/gbfs)|
+|gbfs|        |[Link to gbfs](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/gbfs)|
 |gtfs|        |[Link to gtfs](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/gtfs)|
 |neptune|        |[Link to neptune](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/neptune)|
 |noptis|        |[Link to noptis](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/noptis)|
