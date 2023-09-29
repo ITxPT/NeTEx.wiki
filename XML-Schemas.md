@@ -128,6 +128,8 @@ NeTEx is provided as a [W3C XML schema](https://www.w3.org/standards/xml/schema)
 - The [Directory Structure](https://github.com/TuThoThai/NeTEx/wiki/Structure-And-Compatibility#netex-directory-structure) organizes these packages within folders, aligning with the design model parts.
 - To browse or edit the NeTEx Schema, we recommend using a fully featured [XML editor](https://github.com/TuThoThai/NeTEx/wiki/Software-&-tools#xml-editors) that can integrate the separate subfiles into an easily navigable visualization.
 
+_Note:_ XSD Schemas are used by [validators](https://github.com/TuThoThai/NeTEx/wiki/Software-&-tools#data-validation-tool) to qualify NeTEx feeds
+
 ## Referencing the NeTEx Schema in XML Documents
 
 For an XML document to be NeTEx-conformant, it must include a [reference](https://github.com/TuThoThai/NeTEx/wiki/Structure-And-Compatibility#referencing-netex-schema-in-netex-xml-documents) to the root schema file (usually __netex_publication.xsd__).
