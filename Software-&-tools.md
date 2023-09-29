@@ -21,10 +21,14 @@ These tools enable the creation, modification, storage, and exchange of transpor
 | --- | --- | --- | --- |
 | **Hogia** |  Public transport Data integration platform.  |  |  https://www.hogia.se/int/public-transport-system |
 | **Ito World** |  Public transport Data integration platform.  | |  https://www.itoworld.com/ito-transit-hub/ |
-| **IVU pool** | used for the [German national NAP](https://www.ivu.com/news/news/article/delfi-successfully-migrates-to-ivucloud.html).  |  |  |  https://www.ivu.com/ |
+| **IVU pool** | used for the [German national NAP](https://www.ivu.com/news/news/article/delfi-successfully-migrates-to-ivucloud.html).  |  |  https://www.ivu.com/ |
 | **Mentz Diva** |  Public transport Data integration platform.  |  | https://www.mentz.net/en/solutions/efa/data-integration/#funktionen_tab2 |
 | **Trapeze** | Public transport Data integration platform.  |   |  https://trapezegroup.co.uk/passenger-information/ |
 ## Data validation tool
+
+Any normal XML validator (e.g. Xerces) can be used to validate a NeTEx document against the NeTEx Schema. This will check data types, tags and tag order, and referential integrity
+
+Here are some specific tools:
 
 | **Tool Name** | **Description** | **Profile** | **Repository URL** |
 | --- | --- | --- | --- |
@@ -55,7 +59,10 @@ https://data4pt.org/w/images/5/5b/Canonical_mapping_-_NeTEx_and_SIRI_new_modes_w
 |--------------------------|-------------------------------------------|--------------------------------------------|
 | OpenTripPlanner  | Timetable and shortest path journey planner supporting reading various input formats including GTFS and NeTEx. | https://github.com/entur/OpenTripPlanner |
 
-## Building code from NeTEx XSD
+## Bindings
+
+A Binding provides a ready made interface for a specific programming language
+
 ### C# code #️⃣
 It is possible to create C# classes in different ways.
 
