@@ -143,7 +143,7 @@ XML document validation is the process of verifying a given XML document against
 | It must also satisfy any referential [integrity constraints](#Ensuring-Integrity-in-NeTEx-XML-Schema) imposed by the NeTEx schema.   | ✅                 |
 
 
-Validation is typically performed using automated tools.
+Validation is typically performed using automated tools such as [Data4PT validation tool](https://github.com/ITxPT/DATA4PTTools)
 
 ## Well Formed XML
 Well-formed XML is XML that meets the basic  syntax rules for XML as laid down in teh EW3C specification. 
