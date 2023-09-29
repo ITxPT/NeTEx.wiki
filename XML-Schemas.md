@@ -1,6 +1,6 @@
 # NeTEx XML Document Structure
 
-A **NeTEx XML document** is a computer file containing XML data that adheres to the **NeTEx schema**. It must have a root **`PublicationDelivery`**  element that indicates the schema and version to which the document conforms. The document can then be validated against the schema to ensure correctness, meaning it is well-formed XML that conforms to the NeTEx schema and satisfies key referential integrity constraints specified by the NeTEx XML Schema.
+A **NeTEx XML document** is a computer file containing XML data that adheres to the **NeTEx schema**. It must have a root **`PublicationDelivery`**  element that indicates the schema and version to which the document conforms. The document can then be [validated](#XML-Document-Validation-with-NeTEx) against the schema to ensure correctness, meaning it is [well-formed XML](#Well-Formed XML) that conforms to the NeTEx schema and satisfies key referential integrity constraints specified by the [NeTEx XML Schema](#NeTEx-Schema-Overview).
 
 ## Structure of the **PublicationDelivery** Element
 
