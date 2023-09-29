@@ -22,6 +22,23 @@ Examples can be found in the root directory `\schema\1.00\examples\...`
 
 ## Standards
 
+|Name| Description| link to example|
+|----|------------|-----|
+|epiap|        |[Link to epiap](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/epiap)|
+|epip|        |[Link to epip](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/epip)|
+|era_uic|        |[Link to era_uic](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/era_uic)|
+|fxc|        |[Link to fxc](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/fxc)|
+|gbfs|        |[Link to epiap](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/gbfs)|
+|gtfs|        |[Link to gtfs](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/gtfs)|
+|neptune|        |[Link to neptune](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/neptune)|
+|noptis|        |[Link to noptis](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/noptis)|
+|norway|        |[Link to norway](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/norway)|
+|nta|        |[Link to nta](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/nta)|
+|tap_tsi|        |[Link to tap_tsi](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/tap_tsi)|
+|tfl|        |[Link to tfl](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/tfl)|
+|txc|        |[Link to txc](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/txc)|
+|vdv452|        |[Link to vdv452](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/vdv452)|
+
 # Published profiles
 
 | Profile Name    | NeTEx EPIP Based | NeTEx EPIP Compatible | Documentation                                           |
