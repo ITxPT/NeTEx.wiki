@@ -39,7 +39,6 @@ Examples can be found in the root directory `\schema\1.00\examples\...`
 |txc|Based on information found in feeds expressed in TransXChange|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/txc)|
 |vdv452|Based on information found in feeds expressed in VDV452|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/vdv452)|
 
-
 ## Profiles
 
 |Name| Description| link to example|
@@ -50,7 +49,8 @@ Examples can be found in the root directory `\schema\1.00\examples\...`
 |nta|Profile defined by the National Transport Authority (Ireland)|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/nta)|
 |tfl|Profile defined by Transport for London (UK)|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/tfl)|
 
-# Published profiles
+# NeTEx national and EU minimum profiles inventory
+## Published profiles
 
 | Profile Name    | NeTEx EPIP Based | NeTEx EPIP Compatible | Documentation                                           |
 |-----------------|-------------------|-----------------------|--------------------------------------------------------|
