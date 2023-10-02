@@ -93,18 +93,18 @@ Examples can be found in the root directory `\schema\1.00\examples\...`
 
 | Data Categories                                      | Full NeTEx format | EPIP** | Austria | Denmark | France | Italy | Netherlands | Nordic | Portugal | Slovenia | UK  |
 |------------------------------------------------------|-------------------|--------|---------|---------|--------|-------|-------------|--------|----------|----------|-----|
-| LOS 2-1	Park & Ride stops  | ✅   |  || | ✅  | |  |  ✅  |  |  ✅  |  |
-| LOS 2-2	Bike sharing stations | ✅    |     |    |   | ✅   |  |  | ✅   |  |  ✅    |  ✅  |
-| LOS 2-3	Car-sharing stations       | ✅    |   |    |    | ✅   |    |      |  ✅      |  |  ✅   |    |
-|LOS 2-4	Publicly accessible refueling stations for petrol, diesel, CNG/LNG, hydrogen powered vehicles, charging stations for electric vehicles                         | ✅   |   | ✅ | ✅   | ✅  |    |   | ✅ |    | ✅   | ✅  |
-| LOS 2-5	Secure bike parking (such as locked bike garages) | ✅   |   | ✅   | ✅    | ✅  |     |           | ✅    |  |  ✅       |    |
-| LOS 2-6	Information service           | ✅                 |        | ✅        |          | ✅       |     |            | ✅ |    | ✅         |    |
-| LOS 2-7	Where and how to buy tickets for scheduled modes, demand responsive modes and car parking (all scheduled modes and demand-responsive incl. retail channels, fulfilment methods, payment methods)  | ✅                 |        |  ✅       |  |✅      |        |           |        |          | ✅       | ✅  |
-| LOS 2-8	Trip plans, auxiliary information, availability check  | ✅   | ✅       | ✅       | ✅         | ✅      | ✅   | ✅          | ✅    | ✅        | ✅       | ✅  |
-| LOS 2-9	Basic common standard fares (all scheduled modes)   | ✅   | ✅       | ✅       | ✅         | ✅      | ✅    | ✅          | ✅    |          | ✅                 | ✅  |
-| LOS 2-10	Fare network data (fare zones/stops and fare stages)  | ✅   | ✅       | ✅       | ✅         | ✅      |  ✅   | ✅       | ✅    | ✅        | ✅          | ✅  |
-| LOS 2-11	Standard fare structures (point to point including daily and weekly fares, zonal fares, flat fares)                        | ✅                 |         | ✅       |  not existent         | ✅       |     |  ✅          |  For connection links we use journeyplanner based on OSM map data, road, cycle and pedestrian network is based on OpenStreetMap        |          | ✅        |    ✅     |
-| LOS 2-12	Vehicle facilities such as classes of carriage, on-board Wi-Fi.                         | ✅                 |         | ✅       | ✅         |   ✅     |     |            |  ✅        |         |      ✅       |  |
+| LOS 2-1	Park & Ride stops  | ✅    |   |    |✅    | ✅   |    |      |  ✅      |  |  ✅   |    |
+| LOS 2-2	Bike sharing stations | ✅    |   |    |✅    | ✅   |    |      |  ✅      |  |  ✅   |    |
+| LOS 2-3	Car-sharing stations       | ✅    |   |    |✅    | ✅   |    |      |  ✅      |  |  ✅   |    |
+|LOS 2-4	Publicly accessible refueling stations for petrol, diesel, CNG/LNG, hydrogen powered vehicles, charging stations for electric vehicles                         | ✅   |   |  |    |   |    |   | Only charging stations for electric vehicles |    | ✅   |   |
+| LOS 2-5	Secure bike parking (such as locked bike garages) | ✅   |   |    | ✅    | ✅  |     |     | ✅    |  |  ✅   |    |
+| LOS 2-6	Information service           | ✅    |        |        |  ✅  | ✅  |     |      | ✅ |    | ✅         |    |
+| LOS 2-7	Where and how to buy tickets for scheduled modes, demand responsive modes and car parking (all scheduled modes and demand-responsive incl. retail channels, fulfilment methods, payment methods)  | ✅  |        |      |  |✅  |  |      |   ✅     |          |   ✅    |   |
+| LOS 2-8	Trip plans, auxiliary information, availability check  | ✅   |       |        |    | ✅      |    |           | ✅    |    | ✅       |  |
+| LOS 2-9	Basic common standard fares (all scheduled modes)   | ✅ |    |       |   |   ✅ |     |   ✅  |  ✅   |     |      ✅       | ✅ |
+| LOS 2-10	Fare network data (fare zones/stops and fare stages)  | ✅ |    |       |   |   ✅ |     |            |  ✅        |         |      ✅       | ✅ |
+| LOS 2-11	Standard fare structures (point to point including daily and weekly fares, zonal fares, flat fares)  | ✅ |    |       |   |   ✅ |     |            |  ✅        |         |      ✅       | ✅ |
+| LOS 2-12	Vehicle facilities such as classes of carriage, on-board Wi-Fi. | ✅ |    |       |   |   ✅ |     |            |  ✅        |         |      ✅       | ✅ |
 
 
 
