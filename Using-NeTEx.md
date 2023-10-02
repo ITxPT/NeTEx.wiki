@@ -65,29 +65,32 @@ Examples can be found in the root directory `\schema\1.00\examples\...`
 | UK              |                   | ✅                    | [UK profile](http://netex.uk/farexchange/) - [Introduction](http://netex.uk/farexchange/doc/uk_profile/DfT-NeTEx-1-Fares-Intro-2019.06.17-v0.09.pdf) - [Stop and Timetables](http://netex.uk/farexchange/doc/uk_profile/DfT-NeTEx-2-Base_Spec-2019.06.30-v0.14.pdf) - [Fares](http://netex.uk/farexchange/doc/uk_profile/DfT-NeTEx-3-Fares_Spec-2019.06.17-v0.17.pdf) |
 | Irish           |                   |                       | [Irish profile](https://netex.ie/) - [Profile Elements](http://netex.uk/netexie/doc/EIRE_NP/NTA-NeTEx-1-Spec-2020.08.12-v0.22.pdf) - [Profile Data Mappings](http://netex.uk/netexie/doc/EIRE_NP/NTA-NeTEx-2-Mappings-2020.08.06-v0.22.pdf)|
 
-## Data categories
+## LOS 1 Static data - Level of service 1
 
 | Data Categories                                      | Full NeTEx format | EPIP** | Austria | Denmark | France | Italy | Netherlands | Nordic | Portugal | Slovenia | UK  |
 |------------------------------------------------------|-------------------|--------|---------|---------|--------|-------|-------------|--------|----------|----------|-----|
-| LOS 1-1 Address identifiers (building number, street)  | ✅                |         |        |        | ✅      |     |           |  ✅      |   |  ✅        |    |
-| LOS 1-2 Topographic places (city, town, village, etc) | ✅                 |         |        |        | ✅      |     |           | ✅    |    |   ✅      |  ✅  |
-| LOS 1-3 Points of interest (transport-related)        | ✅                 |         |        |         | ✅      |     |           |  ✅      |  |  ✅        |    |
-| LOS 1-4 Operational Calendar                          | ✅                 |       | ✅       | ✅      | ✅       |    |           | ✅    |    | ✅       | ✅  |
+| LOS 1-1 Address identifiers (building number, street name, postcode)  | ✅                |         |        |        | ✅      |     |           |  ✅      |   |  ✅        |    |
+| LOS 1-2 Topographic places (city, town, village, suburb, administrative unit) | ✅                 |         |        |        | ✅      |     |           | ✅    |    |   ✅      |  ✅  |
+| LOS 1-3 Points of interest (related to transport information) to which people may wish to travel       | ✅                 |         |        |         | ✅      |     |           |  ✅      |  |  ✅        |    |
+| LOS 1-4 Operational Calendar, mapping day types to calendar dates                         | ✅                 |       | ✅       | ✅      | ✅       |    |           | ✅    |    | ✅       | ✅  |
 | LOS 1-5 Identified access nodes (all scheduled modes) | ✅                 |        | ✅       | ✅      | ✅       |     |           | ✅    |  |  ✅       |    |
-| LOS 1-6 Geometry/map layout of access nodes           | ✅                 |        | ✅        |          | ✅       |     |            | ✅ |    | ✅         |    |
-| LOS 1-7 Connection links and transfer times           | ✅                 |        |  ✅       |  |✅      |        |           |        |          | ✅       | ✅  |
-| LOS 1-8 Network topology and routes/lines             | ✅                 | ✅       | ✅       | ✅         | ✅      | ✅   | ✅          | ✅    | ✅        | ✅       | ✅  |
+| LOS 1-6 Geometry/map layout structure of access nodes (all scheduled modes)           | ✅                 |        | ✅        |          | ✅       |     |            | ✅ |    | ✅         |    |
+| LOS 1-7 Connection links where interchanges may be made, default transfer times between modes at interchanges           | ✅                 |        |  ✅       |  |✅      |        |           |        |          | ✅       | ✅  |
+| LOS 1-8 Network topology and routes/lines (topology)          | ✅                 | ✅       | ✅       | ✅         | ✅      | ✅   | ✅          | ✅    | ✅        | ✅       | ✅  |
 | LOS 1-9 Transport operators                            | ✅                 | ✅       | ✅       | ✅         | ✅      | ✅    | ✅          | ✅    |          | ✅                 | ✅  |
 | LOS 1-10 Timetables                                   | ✅                 | ✅       | ✅       | ✅         | ✅      |  ✅   | ✅       | ✅    | ✅        | ✅          | ✅  |
-| LOS 1-11 Planned interchanges                         | ✅                 |         | ✅       |  not existent         | ✅       |     |  ✅          |  For connection links we use journeyplanner based on OSM map data, road, cycle and pedestrian network is based on OpenStreetMap        |          | ✅        |    ✅     |
+| LOS 1-11 Planned interchanges between guaranteed scheduled services                         | ✅                 |         | ✅       |  not existent         | ✅       |     |  ✅          |  For connection links we use journeyplanner based on OSM map data, road, cycle and pedestrian network is based on OpenStreetMap        |          | ✅        |    ✅     |
 | LOS 1-12 Hours of operation                           | ✅                 |         | ✅       | ✅         |   ✅     |     |            |  ✅        |         |      ✅       |  |
 | LOS 1-13 Vehicles (low floor; wheelchair accessible)   | ✅                 |         | ✅       | ✅         |  ✅      |     | ✅          |  ✅        |         |    ✅       |   |
-| LOS 1-14 Accessibility of access nodes                 | ✅                 |         | ✅       | ✅         | ✅       |     |            |  ✅        |         |      ✅          |     |
-| LOS 1-15 Existence of assistance services             | ✅                 | ✅       |         | ✅         |  ✅      |     |           |   ✅       |          | ✅             |   |
+| LOS 1-14 Accessibility of access nodes, and paths within an interchange (such as existence of lifts, escalators)                | ✅                 |         | ✅       | ✅         | ✅       |     |            |  ✅        |         |      ✅          |     |
+| LOS 1-15 Existence of assistance services (such as existence of on-site assistance)             | ✅                 | ✅       |         | ✅         |  ✅      |     |           |   ✅       |          | ✅             |   |
 | LOS 1-16 Road network                                 | ✅                 |         |        |           |  ✅      |      |           |          |         |      ✅      |          |
-| LOS 1-17 Cycle network                                | ✅                 |         |        |           | ✅       |      |           |          |       |      ✅      |            |
-| LOS 1-18 Pedestrian network                           | ✅                 |         |        |           |   ✅     |      |           |          |         |    ✅        |        |
+| LOS 1-17 Cycle network (segregated cycle lanes, on-road shared with vehicles, on-path shared with pedestrians)                                | ✅                 |         |        |           | ✅       |      |           |          |       |      ✅      |            |
+| LOS 1-18 Pedestrian network and accessibility facilities                           | ✅                 |         |        |           |   ✅     |      |           |          |         |    ✅        |        |
 | Framework data                                        | ✅                 |         |         |           |       |      |            |          | ✅        |            |     |
+
+## LOS 2 Static data - Level of service 2
+
 
 
 More information on the published profiles can be found on the [Data4PT wiki](https://data4pt.org/w/index.php?title=NeTEX)
