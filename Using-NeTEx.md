@@ -83,7 +83,7 @@ Examples can be found in the root directory `\schema\1.00\examples\...`
 | LOS 1-12 Hours of operation                           | ✅                 |         | ✅       | ✅         |   ✅     |     |            |  ✅        |         |      ✅       |  |
 | LOS 1-13 Vehicles (low floor; wheelchair accessible)   | ✅                 |         | ✅       | ✅         |  ✅      |     | ✅          |  ✅        |         |    ✅       |   |
 | LOS 1-14 Accessibility of access nodes, and paths within an interchange (such as existence of lifts, escalators)                | ✅                 |         | ✅       | ✅         | ✅       |     |            |  ✅        |         |      ✅          |     |
-| LOS 1-15 Existence of assistance services (such as existence of on-site assistance)             | ✅                 | ✅       |         | ✅         |  ✅      |     |           |   ✅       |          | ✅             |   |
+| LOS 1-15 Existence of assistance services (such as existence of on-site assistance)             | ✅                 |        |         | ✅         |  ✅      |     |           |   ✅       |          | ✅             |   |
 | LOS 1-16 Road network                                 | ✅                 |         |        |           |  ✅      |      |           |          |         |      ✅      |          |
 | LOS 1-17 Cycle network (segregated cycle lanes, on-road shared with vehicles, on-path shared with pedestrians)                                | ✅                 |         |        |           | ✅       |      |           |          |       |      ✅      |            |
 | LOS 1-18 Pedestrian network and accessibility facilities                           | ✅                 |         |        |           |   ✅     |      |           |          |         |    ✅        |        |
@@ -104,11 +104,24 @@ Examples can be found in the root directory `\schema\1.00\examples\...`
 | LOS 2-9	Basic common standard fares (all scheduled modes)   | ✅ |    |       |   |   ✅ |     |   ✅  |  ✅   |     |      ✅       | ✅ |
 | LOS 2-10	Fare network data (fare zones/stops and fare stages)  | ✅ |    |       |   |   ✅ |     |            |  ✅        |         |      ✅       | ✅ |
 | LOS 2-11	Standard fare structures (point to point including daily and weekly fares, zonal fares, flat fares)  | ✅ |    |       |   |   ✅ |     |            |  ✅        |         |      ✅       | ✅ |
-| LOS 2-12	Vehicle facilities such as classes of carriage, on-board Wi-Fi. | ✅ |    |       |   |   ✅ |     |            |  ✅        |         |      ✅       | ✅ |
+| LOS 2-12	Vehicle facilities such as classes of carriage, on-board Wi-Fi. | ✅ |    |       | ✅  |   ✅ |     |            |  ✅        |         |      ✅       | ✅ |
+
+## LOS 3 Static data - Level of service 3
 
 
-
-More information on the published profiles can be found on the [Data4PT wiki](https://data4pt.org/w/index.php?title=NeTEX)
+| Data Categories                                      | Full NeTEx format | EPIP** | Austria | Denmark | France | Italy | Netherlands | Nordic | Portugal | Slovenia | UK  |
+|------------------------------------------------------|-------------------|--------|---------|---------|--------|-------|-------------|--------|----------|----------|-----|
+| LOS 3-1	Passenger classes (classes of user such as adult, child, student, veteran, impaired access and qualifying conditions and classes of travel such as 1st, 2nd.) | ✅    |   |    |   | ✅   |    |      |  ✅      |  |    |  ✅   |
+| LOS 3-2	Common fare products (access rights such as zone/point-to-point including daily and weekly tickets/single/return, eligibility of access, basic usage conditions such as validity period/operator/time of travel/interchanging, standard point to point fares prices for different point to point pairs including daily and weekly fares/zonal fare prices/flat fare prices) | ✅    |   |    |    | ✅   |    |      |  ✅      |  |     |  ✅  |
+| LOS 3-3	Special Fare Products: offers with additional special conditions such as promotional fares, group fares, season passes, aggregated products combining different products and add on products such as parking and travel, minimum stay   | ✅    |   |    |    | ✅   |    |      |  ✅      |  |     |  ✅ |
+| LOS 3-4	Basic commercial conditions such as refunding/replacing/exchanging/transferring and basic booking conditions such as purchase windows, validity periods, routing restrictions zonal sequence fares, minimum stay. | ✅    |   |    |    | ✅   |    |      |  ✅      |  |     |   |
+| LOS 3-5	How to pay tolls (incl. retail channels, fulfilment methods, payment methods)| ✅    |   |    |    | ✅   |    |    |    |  |     |   |
+| LOS 3-6	How to book car sharing, taxis, cycle hire etc. (incl. retail channels, fulfilment methods, payment methods) | ✅    |   |    |    |    |    |      |     |  |     |   |
+| LOS 3-7	Where how to pay for car parking, public charging stations for electric vehicles and refuelling points for CNG/LNG, hydrogen, petrol and diesel powered vehicles (incl. retail channels, fulfilment methods, payment methods) | ✅    |   |    |    | ✅   |    |    |    |  |     |   |
+| LOS 3-8	Detailed cycle network attributes (surface quality, side-by-side cycling, shared surface, on/off road, scenic route, ‘walk only’, turn or access restrictions (e.g. against flow of traffic) | ✅    |   |    |    |    |    |  ✅  |    |  |     |   |
+| LOS 3-9	Parameters needed to calculate an environmental factor such as carbon per vehicle type or passenger mile or per distance walked | ✅    |   |    |    |    |    |  ✅  |    |  |     |   |
+| LOS 3-10	Parameters such as fuel consumption needed to calculate cost| ✅    |   |    |    |    |    |  ✅  |    |  |     |   |
+| LOS 3-11	Estimated travel times by day type and time-band by transport mode/combination of transport modes | ✅    |   |    |    |    |    |  ✅  |    |  |     |   |
 # How to build a national profile 🚀
 
 Building a National Profile for NeTEx involves a structured process to ensure compliance and interoperability with the European Passenger Information Profile (EPIP). Below are the essential steps to guide you through the process:
