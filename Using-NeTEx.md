@@ -122,58 +122,58 @@ EPIP = European Passenger Information Profile
 
 | Data Categories   | EPIP| AT | DK | FR | IT | NL | Nordic (SE, NOR, DK, FIN)| PT | SI | GB |
 |-------------------|-----|----|----|----|----|----|--------------------------|----|----|----|
-| LOS 1-1 Address identifiers (building number, street name, postcode)                 |         |        |        | ✅      |     |           |  ✅      |   |  ✅        |    |
-| LOS 1-2 Topographic places (city, town, village, suburb, administrative unit)               |         |        |        | ✅      |     |           | ✅    |    |   ✅      |  ✅  |
-| LOS 1-3 Points of interest (related to transport information) to which people may wish to travel                  |         |        |         | ✅      |     |           |  ✅      |  |  ✅        |    |
-| LOS 1-4 Operational Calendar, mapping day types to calendar dates                   |       | ✅       | ✅      | ✅       |    |           | ✅    |    | ✅       | ✅  |
-| LOS 1-5 Identified access nodes (all scheduled modes)               |        | ✅       | ✅      | ✅       |     |           | ✅    |  |  ✅       |    |
-| LOS 1-6 Geometry/map layout structure of access nodes (all scheduled modes)                |        | ✅        |          | ✅       |     |            | ✅ |    | ✅         |    |
-| LOS 1-7 Connection links where interchanges may be made, default transfer times between modes at interchanges               |        |  ✅       |  |✅      |        |           |        |          | ✅       | ✅  |
-| LOS 1-8 Network topology and routes/lines (topology)  | ✅       | ✅       | ✅         | ✅      | ✅   | ✅          | ✅    | ✅        | ✅       | ✅  |
-| LOS 1-9 Transport operators       | ✅       | ✅       | ✅         | ✅      | ✅    | ✅          | ✅    |          | ✅                 | ✅  |
-| LOS 1-10 Timetables       | ✅       | ✅       | ✅         | ✅      |  ✅   | ✅       | ✅    | ✅        | ✅          | ✅  |
-| LOS 1-11 Planned interchanges between guaranteed scheduled services    |         | ✅       |  not existent         | ✅       |     |  ✅          |  For connection links we use journeyplanner based on OSM map data, road, cycle and pedestrian network is based on OpenStreetMap        |          | ✅        |    ✅     |
-| LOS 1-12 Hours of operation  |         | ✅       | ✅         |   ✅     |     |            |  ✅        |         |      ✅       |  |
-| LOS 1-13 Vehicles (low floor; wheelchair accessible)             |         | ✅       | ✅         |  ✅      |     | ✅          |  ✅        |         |    ✅       |   |
-| LOS 1-14 Accessibility of access nodes, and paths within an interchange (such as existence of lifts, escalators)    |         | ✅       | ✅         | ✅       |     |            |  ✅        |         |      ✅          |     |
-| LOS 1-15 Existence of assistance services (such as existence of on-site assistance)      |        |         | ✅         |  ✅      |     |           |   ✅       |          | ✅             |   |
-| LOS 1-16 Road network          |         |        |           |  ✅      |      |           |          |         |      ✅      |          |
-| LOS 1-17 Cycle network (segregated cycle lanes, on-road shared with vehicles, on-path shared with pedestrians)                   |         |        |           | ✅       |      |           |          |       |      ✅      |            |
-| LOS 1-18 Pedestrian network and accessibility facilities     |         |        |           |   ✅     |      |           |          |         |    ✅        |        |
+| LOS 1-1           |     |    |    | ✅|     |    |  ✅                     |   |  ✅     |
+| LOS 1-2           |     |    |    | ✅|     |    | ✅                      |    |   ✅|  ✅  |
+| LOS 1-3   |         |        |         | ✅      |     |           |  ✅      |  |  ✅        |    |
+| LOS 1-4   |       | ✅       | ✅      | ✅       |    |           | ✅    |    | ✅       | ✅  |
+| LOS 1-5   |        | ✅       | ✅      | ✅       |     |           | ✅    |  |  ✅       |    |
+| LOS 1-6  |        | ✅        |          | ✅       |     |            | ✅ |    | ✅         |    |
+| LOS 1-7   |        |  ✅       |  |✅      |        |           |        |          | ✅       | ✅  |
+| LOS 1-8 | ✅       | ✅       | ✅         | ✅      | ✅   | ✅          | ✅    | ✅        | ✅       | ✅  |
+| LOS 1-9  | ✅       | ✅       | ✅         | ✅      | ✅    | ✅          | ✅    |          | ✅                 | ✅  |
+| LOS 1-10  | ✅       | ✅       | ✅         | ✅      |  ✅   | ✅       | ✅    | ✅        | ✅          | ✅  |
+| LOS 1-11  |         | ✅       |  not existent         | ✅       |     |  ✅          |  For connection links we use journeyplanner based on OSM map data, road, cycle and pedestrian network is based on OpenStreetMap        |          | ✅        |    ✅     |
+| LOS 1-12  |         | ✅       | ✅         |   ✅     |     |            |  ✅        |         |      ✅       |  |
+| LOS 1-13  |         | ✅       | ✅         |  ✅      |     | ✅          |  ✅        |         |    ✅       |   |
+| LOS 1-14  |         | ✅       | ✅         | ✅       |     |            |  ✅        |         |      ✅          |     |
+| LOS 1-15  |        |         | ✅         |  ✅      |     |           |   ✅       |          | ✅             |   |
+| LOS 1-16  |         |        |           |  ✅      |      |           |          |         |      ✅      |          |
+| LOS 1-17  |         |        |           | ✅       |      |           |          |       |      ✅      |            |
+| LOS 1-18  |         |        |           |   ✅     |      |           |          |         |    ✅        |        |
 | Framework data     |         |         |           |       |      |            |          | ✅        |            |     |
 
 ## Static data - Level of service 2 (LOS 2)
 
 | Data Categories   | EPIP| AT | DK | FR | IT | NL | Nordic (SE, NOR, DK, FIN)| PT | SI | GB |
 |-------------------|-----|----|----|----|----|----|--------------------------|----|----|----|
-| LOS 2-1	Park & Ride stops    |   |    |✅    | ✅   |    |      |  ✅      |  |  ✅   |    |
-| LOS 2-2	Bike sharing stations  |   |    |✅    | ✅   |    |      |  ✅      |  |  ✅   |    |
-| LOS 2-3	Car-sharing stations    |   |    |✅    | ✅   |    |      |  ✅      |  |  ✅   |    |
-|LOS 2-4	Publicly accessible refueling stations for petrol, diesel, CNG/LNG, hydrogen powered vehicles, charging stations for electric vehicles                |   |  |    |   |    |   | Only charging stations for electric vehicles |    | ✅   |   |
-| LOS 2-5	Secure bike parking (such as locked bike garages)   |   |    | ✅    | ✅  |     |     | ✅    |  |  ✅   |    |
-| LOS 2-6	Information service        |        |        |  ✅  | ✅  |     |      | ✅ |    | ✅         |    |
-| LOS 2-7	Where and how to buy tickets for scheduled modes, demand responsive modes and car parking (all scheduled modes and demand-responsive incl. retail channels, fulfilment methods, payment methods)   |        |      |  |✅  |  |      |   ✅     |          |   ✅    |   |
-| LOS 2-8	Trip plans, auxiliary information, availability check   |       |        |    | ✅      |    |           | ✅    |    | ✅       |  |
-| LOS 2-9	Basic common standard fares (all scheduled modes)    |    |       |   |   ✅ |     |   ✅  |  ✅   |     |      ✅       | ✅ |
-| LOS 2-10	Fare network data (fare zones/stops and fare stages)  |    |       |   |   ✅ |     |            |  ✅        |         |      ✅       | ✅ |
-| LOS 2-11	Standard fare structures (point to point including daily and weekly fares, zonal fares, flat fares)  |    |       |   |   ✅ |     |            |  ✅        |         |      ✅       | ✅ |
-| LOS 2-12	Vehicle facilities such as classes of carriage, on-board Wi-Fi. |    |       | ✅  |   ✅ |     |            |  ✅        |         |      ✅       | ✅ |
+| LOS 2-1	 |   |    |✅    | ✅   |    |      |  ✅      |  |  ✅   |    |
+| LOS 2-2	 |   |    |✅    | ✅   |    |      |  ✅      |  |  ✅   |    |
+| LOS 2-3	  |   |    |✅    | ✅   |    |      |  ✅      |  |  ✅   |    |
+|LOS 2-4    |   |  |    |   |    |   | Only charging stations for electric vehicles |    | ✅   |   |
+| LOS 2-5	  |   |    | ✅    | ✅  |     |     | ✅    |  |  ✅   |    |
+| LOS 2-6	    |        |        |  ✅  | ✅  |     |      | ✅ |    | ✅         |    |
+| LOS 2-7	  |        |      |  |✅  |  |      |   ✅     |          |   ✅    |   |
+| LOS 2-8	   |       |        |    | ✅      |    |           | ✅    |    | ✅       |  |
+| LOS 2-9	  |    |       |   |   ✅ |     |   ✅  |  ✅   |     |      ✅       | ✅ |
+| LOS 2-10	 |    |       |   |   ✅ |     |            |  ✅        |         |      ✅       | ✅ |
+| LOS 2-11	 |    |       |   |   ✅ |     |            |  ✅        |         |      ✅       | ✅ |
+| LOS 2-12	|    |       | ✅  |   ✅ |     |            |  ✅        |         |      ✅       | ✅ |
 
 ## Static data - Level of service 3 (LOS 3)
 
 | Data Categories   | EPIP| AT | DK | FR | IT | NL | Nordic (SE, NOR, DK, FIN)| PT | SI | GB |
 |-------------------|-----|----|----|----|----|----|--------------------------|----|----|----|
-| LOS 3-1	Passenger classes (classes of user such as adult, child, student, veteran, impaired access and qualifying conditions and classes of travel such as 1st, 2nd.)     |   |    |   | ✅   |    |      |  ✅      |  |    |  ✅   |
-| LOS 3-2	Common fare products (access rights such as zone/point-to-point including daily and weekly tickets/single/return, eligibility of access, basic usage conditions such as validity period/operator/time of travel/interchanging, standard point to point fares prices for different point to point pairs including daily and weekly fares/zonal fare prices/flat fare prices)  |   |    |    | ✅   |    |      |  ✅      |  |     |  ✅  |
-| LOS 3-3	Special Fare Products: offers with additional special conditions such as promotional fares, group fares, season passes, aggregated products combining different products and add on products such as parking and travel, minimum stay    |   |    |    | ✅   |    |      |  ✅      |  |     |  ✅ |
-| LOS 3-4	Basic commercial conditions such as refunding/replacing/exchanging/transferring and basic booking conditions such as purchase windows, validity periods, routing restrictions zonal sequence fares, minimum stay.  |   |    |    | ✅   |    |      |  ✅      |  |     |   |
-| LOS 3-5	How to pay tolls (incl. retail channels, fulfilment methods, payment methods)   |   |    |    | ✅   |    |    |    |  |     |   |
-| LOS 3-6	How to book car sharing, taxis, cycle hire etc. (incl. retail channels, fulfilment methods, payment methods)  |   |    |    |    |    |      |     |  |     |   |
-| LOS 3-7	Where how to pay for car parking, public charging stations for electric vehicles and refuelling points for CNG/LNG, hydrogen, petrol and diesel powered vehicles (incl. retail channels, fulfilment methods, payment methods)  |   |    |    | ✅   |    |    |    |  |     |   |
-| LOS 3-8	Detailed cycle network attributes (surface quality, side-by-side cycling, shared surface, on/off road, scenic route, ‘walk only’, turn or access restrictions (e.g. against flow of traffic)   |   |    |    |    |    |  ✅  |    |  |     |   |
-| LOS 3-9	Parameters needed to calculate an environmental factor such as carbon per vehicle type or passenger mile or per distance walked   |   |    |    |    |    |  ✅  |    |  |     |   |
-| LOS 3-10	Parameters such as fuel consumption needed to calculate cost  |   |    |    |    |    |  ✅  |    |  |     |   |
-| LOS 3-11	Estimated travel times by day type and time-band by transport mode/combination of transport modes | ✅    |   |    |    |    |    |  ✅  |    |  |     |   |
+| LOS 3-1	   |   |    |   | ✅   |    |      |  ✅      |  |    |  ✅   |
+| LOS 3-2	 |   |    |    | ✅   |    |      |  ✅      |  |     |  ✅  |
+| LOS 3-3	 |   |    |    | ✅   |    |      |  ✅      |  |     |  ✅ |
+| LOS 3-4	 |   |    |    | ✅   |    |      |  ✅      |  |     |   |
+| LOS 3-5	  |   |    |    | ✅   |    |    |    |  |     |   |
+| LOS 3-6	 |   |    |    |    |    |      |     |  |     |   |
+| LOS 3-7	  |   |    |    | ✅   |    |    |    |  |     |   |
+| LOS 3-8	 |   |    |    |    |    |  ✅  |    |  |     |   |
+| LOS 3-9	 |   |    |    |    |    |  ✅  |    |  |     |   |
+| LOS 3-10	 |   |    |    |    |    |  ✅  |    |  |     |   |
+| LOS 3-11       | ✅    |   |    |    |    |    |  ✅  |    |  |     |   |
 # How to build a national profile 🚀
 
 Building a National Profile for NeTEx involves a structured process to ensure compliance and interoperability with the European Passenger Information Profile (EPIP). Below are the essential steps to guide you through the process:
