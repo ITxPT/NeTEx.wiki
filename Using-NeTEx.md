@@ -140,7 +140,7 @@ EPIP = European Passenger Information Profile
 |[LOS 1-16](#los-1-16)  |         |        |           |  ✅      |      |           |          |         |      ✅      |          |
 |[LOS 1-17](#los-1-17)  |         |        |           | ✅       |      |           |          |       |      ✅      |            |
 |[LOS 1-18](#los-1-18)  |         |        |           |   ✅     |      |           |          |         |    ✅        |        |
-|[Framework data]  |         |         |           |       |      |            |          | ✅        |            |     |
+|Framework data  |         |         |           |       |      |            |          | ✅        |            |     |
 
 
 ## Static data - Level of service 2 (LOS 2)
