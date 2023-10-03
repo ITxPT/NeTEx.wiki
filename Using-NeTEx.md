@@ -73,7 +73,7 @@ EPIP = European Passenger Information Profile
 | Level of service (LOS)   | Static data                |
 |--------------------------|----------------------------|
 | **`LOS 1`**                    | **`Static data - Level of service 1`** |
-| [LOS 1-1](#los-1-1)      |Address identifiers (building number, street name, postcode)                            |
+|  <a id="los-1-1">LOS 1-1</a>      |Address identifiers (building number, street name, postcode)                            |
 | LOS 1-2                  |Topographic places (city, town, village, suburb, administrative unit)                           |
 | LOS 1-3                  |Points of interest (related to transport information) to which people may wish to travel                           |
 | LOS 1-4                  |Operational Calendar, mapping day types to calendar dates                            |
@@ -122,7 +122,7 @@ EPIP = European Passenger Information Profile
 
 | Data Categories   | EPIP| AT | DK | FR | IT | NL | Nordic (SE, NOR, DK, FIN)| PT | SI | GB |
 |-------------------|-----|----|----|----|----|----|--------------------------|----|----|----|
-| <a href="#los-1-1">LOS 1-1</a>          |     |    |    | ✅|     |    |  ✅                     |   |  ✅     |
+|[LOS 1-1](#los-1-1)         |     |    |    | ✅|     |    |  ✅                     |   |  ✅     |
 | LOS 1-2           |     |    |    | ✅|     |    | ✅                      |    |   ✅|  ✅  |
 | LOS 1-3   |         |        |         | ✅      |     |           |  ✅      |  |  ✅        |    |
 | LOS 1-4   |       | ✅       | ✅      | ✅       |    |           | ✅    |    | ✅       | ✅  |
