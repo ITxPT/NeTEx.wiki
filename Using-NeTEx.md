@@ -68,10 +68,10 @@ EPIP = European Passenger Information Profile
 | UK    (GB)          |                   | ✅                    | [UK profile](http://netex.uk/farexchange/) - [Introduction](http://netex.uk/farexchange/doc/uk_profile/DfT-NeTEx-1-Fares-Intro-2019.06.17-v0.09.pdf) - [Stop and Timetables](http://netex.uk/farexchange/doc/uk_profile/DfT-NeTEx-2-Base_Spec-2019.06.30-v0.14.pdf) - [Fares](http://netex.uk/farexchange/doc/uk_profile/DfT-NeTEx-3-Fares_Spec-2019.06.17-v0.17.pdf) |
 | Irish   (IRL)        |                   |                       | [Irish profile](https://netex.ie/) - [Profile Elements](http://netex.uk/netexie/doc/EIRE_NP/NTA-NeTEx-1-Spec-2020.08.12-v0.22.pdf) - [Profile Data Mappings](http://netex.uk/netexie/doc/EIRE_NP/NTA-NeTEx-2-Mappings-2020.08.06-v0.22.pdf)|
 
-## LOS 1 Static data - Level of service 1
+## Static data - Level of service 1 (LOS 1)
 
-| Data Categories   | EPIP| Austria | Denmark | France | Italy | Netherlands | Nordic | Portugal | Slovenia | UK  |
-|-------------------|------|---------|---------|--------|-------|-------------|--------|----------|----------|-----|
+| Data Categories   | EPIP| AT | DK | FR | IT | NL | Nordic (SE, NOR, DK, FIN)| PT | SI | GB |
+|-------------------|-----|----|----|----|----|----|--------------------------|----|----|----|
 | LOS 1-1 Address identifiers (building number, street name, postcode)                 |         |        |        | ✅      |     |           |  ✅      |   |  ✅        |    |
 | LOS 1-2 Topographic places (city, town, village, suburb, administrative unit)               |         |        |        | ✅      |     |           | ✅    |    |   ✅      |  ✅  |
 | LOS 1-3 Points of interest (related to transport information) to which people may wish to travel                  |         |        |         | ✅      |     |           |  ✅      |  |  ✅        |    |
@@ -92,10 +92,10 @@ EPIP = European Passenger Information Profile
 | LOS 1-18 Pedestrian network and accessibility facilities     |         |        |           |   ✅     |      |           |          |         |    ✅        |        |
 | Framework data     |         |         |           |       |      |            |          | ✅        |            |     |
 
-## LOS 2 Static data - Level of service 2
+## Static data - Level of service 2 (LOS 2)
 
-| Data Categories  | EPIP | Austria | Denmark | France | Italy | Netherlands | Nordic | Portugal | Slovenia | UK  |
-|------------------|------|---------|---------|--------|-------|-------------|--------|----------|----------|-----|
+| Data Categories   | EPIP| AT | DK | FR | IT | NL | Nordic (SE, NOR, DK, FIN)| PT | SI | GB |
+|-------------------|-----|----|----|----|----|----|--------------------------|----|----|----|
 | LOS 2-1	Park & Ride stops    |   |    |✅    | ✅   |    |      |  ✅      |  |  ✅   |    |
 | LOS 2-2	Bike sharing stations  |   |    |✅    | ✅   |    |      |  ✅      |  |  ✅   |    |
 | LOS 2-3	Car-sharing stations    |   |    |✅    | ✅   |    |      |  ✅      |  |  ✅   |    |
@@ -109,21 +109,20 @@ EPIP = European Passenger Information Profile
 | LOS 2-11	Standard fare structures (point to point including daily and weekly fares, zonal fares, flat fares)  |    |       |   |   ✅ |     |            |  ✅        |         |      ✅       | ✅ |
 | LOS 2-12	Vehicle facilities such as classes of carriage, on-board Wi-Fi. |    |       | ✅  |   ✅ |     |            |  ✅        |         |      ✅       | ✅ |
 
-## LOS 3 Static data - Level of service 3
+## Static data - Level of service 3 (LOS 3)
 
-
-| Data Categories                                      | Full NeTEx format | EPIP | Austria | Denmark | France | Italy | Netherlands | Nordic | Portugal | Slovenia | UK  |
-|------------------------------------------------------|-------------------|--------|---------|---------|--------|-------|-------------|--------|----------|----------|-----|
-| LOS 3-1	Passenger classes (classes of user such as adult, child, student, veteran, impaired access and qualifying conditions and classes of travel such as 1st, 2nd.) | ✅    |   |    |   | ✅   |    |      |  ✅      |  |    |  ✅   |
-| LOS 3-2	Common fare products (access rights such as zone/point-to-point including daily and weekly tickets/single/return, eligibility of access, basic usage conditions such as validity period/operator/time of travel/interchanging, standard point to point fares prices for different point to point pairs including daily and weekly fares/zonal fare prices/flat fare prices) | ✅    |   |    |    | ✅   |    |      |  ✅      |  |     |  ✅  |
-| LOS 3-3	Special Fare Products: offers with additional special conditions such as promotional fares, group fares, season passes, aggregated products combining different products and add on products such as parking and travel, minimum stay   | ✅    |   |    |    | ✅   |    |      |  ✅      |  |     |  ✅ |
-| LOS 3-4	Basic commercial conditions such as refunding/replacing/exchanging/transferring and basic booking conditions such as purchase windows, validity periods, routing restrictions zonal sequence fares, minimum stay. | ✅    |   |    |    | ✅   |    |      |  ✅      |  |     |   |
-| LOS 3-5	How to pay tolls (incl. retail channels, fulfilment methods, payment methods)| ✅    |   |    |    | ✅   |    |    |    |  |     |   |
-| LOS 3-6	How to book car sharing, taxis, cycle hire etc. (incl. retail channels, fulfilment methods, payment methods) | ✅    |   |    |    |    |    |      |     |  |     |   |
-| LOS 3-7	Where how to pay for car parking, public charging stations for electric vehicles and refuelling points for CNG/LNG, hydrogen, petrol and diesel powered vehicles (incl. retail channels, fulfilment methods, payment methods) | ✅    |   |    |    | ✅   |    |    |    |  |     |   |
-| LOS 3-8	Detailed cycle network attributes (surface quality, side-by-side cycling, shared surface, on/off road, scenic route, ‘walk only’, turn or access restrictions (e.g. against flow of traffic) | ✅    |   |    |    |    |    |  ✅  |    |  |     |   |
-| LOS 3-9	Parameters needed to calculate an environmental factor such as carbon per vehicle type or passenger mile or per distance walked | ✅    |   |    |    |    |    |  ✅  |    |  |     |   |
-| LOS 3-10	Parameters such as fuel consumption needed to calculate cost| ✅    |   |    |    |    |    |  ✅  |    |  |     |   |
+| Data Categories   | EPIP| AT | DK | FR | IT | NL | Nordic (SE, NOR, DK, FIN)| PT | SI | GB |
+|-------------------|-----|----|----|----|----|----|--------------------------|----|----|----|
+| LOS 3-1	Passenger classes (classes of user such as adult, child, student, veteran, impaired access and qualifying conditions and classes of travel such as 1st, 2nd.)     |   |    |   | ✅   |    |      |  ✅      |  |    |  ✅   |
+| LOS 3-2	Common fare products (access rights such as zone/point-to-point including daily and weekly tickets/single/return, eligibility of access, basic usage conditions such as validity period/operator/time of travel/interchanging, standard point to point fares prices for different point to point pairs including daily and weekly fares/zonal fare prices/flat fare prices)  |   |    |    | ✅   |    |      |  ✅      |  |     |  ✅  |
+| LOS 3-3	Special Fare Products: offers with additional special conditions such as promotional fares, group fares, season passes, aggregated products combining different products and add on products such as parking and travel, minimum stay    |   |    |    | ✅   |    |      |  ✅      |  |     |  ✅ |
+| LOS 3-4	Basic commercial conditions such as refunding/replacing/exchanging/transferring and basic booking conditions such as purchase windows, validity periods, routing restrictions zonal sequence fares, minimum stay.  |   |    |    | ✅   |    |      |  ✅      |  |     |   |
+| LOS 3-5	How to pay tolls (incl. retail channels, fulfilment methods, payment methods)   |   |    |    | ✅   |    |    |    |  |     |   |
+| LOS 3-6	How to book car sharing, taxis, cycle hire etc. (incl. retail channels, fulfilment methods, payment methods)  |   |    |    |    |    |      |     |  |     |   |
+| LOS 3-7	Where how to pay for car parking, public charging stations for electric vehicles and refuelling points for CNG/LNG, hydrogen, petrol and diesel powered vehicles (incl. retail channels, fulfilment methods, payment methods)  |   |    |    | ✅   |    |    |    |  |     |   |
+| LOS 3-8	Detailed cycle network attributes (surface quality, side-by-side cycling, shared surface, on/off road, scenic route, ‘walk only’, turn or access restrictions (e.g. against flow of traffic)   |   |    |    |    |    |  ✅  |    |  |     |   |
+| LOS 3-9	Parameters needed to calculate an environmental factor such as carbon per vehicle type or passenger mile or per distance walked   |   |    |    |    |    |  ✅  |    |  |     |   |
+| LOS 3-10	Parameters such as fuel consumption needed to calculate cost  |   |    |    |    |    |  ✅  |    |  |     |   |
 | LOS 3-11	Estimated travel times by day type and time-band by transport mode/combination of transport modes | ✅    |   |    |    |    |    |  ✅  |    |  |     |   |
 # How to build a national profile 🚀
 
