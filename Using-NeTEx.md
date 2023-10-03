@@ -68,6 +68,54 @@ EPIP = European Passenger Information Profile
 | UK    (GB)          |                   | ✅                    | [UK profile](http://netex.uk/farexchange/) - [Introduction](http://netex.uk/farexchange/doc/uk_profile/DfT-NeTEx-1-Fares-Intro-2019.06.17-v0.09.pdf) - [Stop and Timetables](http://netex.uk/farexchange/doc/uk_profile/DfT-NeTEx-2-Base_Spec-2019.06.30-v0.14.pdf) - [Fares](http://netex.uk/farexchange/doc/uk_profile/DfT-NeTEx-3-Fares_Spec-2019.06.17-v0.17.pdf) |
 | Irish   (IRL)        |                   |                       | [Irish profile](https://netex.ie/) - [Profile Elements](http://netex.uk/netexie/doc/EIRE_NP/NTA-NeTEx-1-Spec-2020.08.12-v0.22.pdf) - [Profile Data Mappings](http://netex.uk/netexie/doc/EIRE_NP/NTA-NeTEx-2-Mappings-2020.08.06-v0.22.pdf)|
 
+## Data categories 
+
+| Level of service (LOS)   | Static data                |
+|--------------------------|----------------------------|
+| LOS 1-1                  |                            |
+| LOS 1-2                  |                            |
+| LOS 1-3                  |                            |
+| LOS 1-4                  |                            |
+| LOS 1-5                  |                            |
+| LOS 1-6                  |                            |
+| LOS 1-7                  |                            |
+| LOS 1-8                  |                            |
+| LOS 1-9                  |                            |
+| LOS 1-10                 |                            |
+| LOS 1-11                 |                            |
+| LOS 1-12                 |                            |
+| LOS 1-13                 |                            |
+| LOS 1-14                 |                            |
+| LOS 1-15                 |                            |
+| LOS 1-16                 |                            |
+| LOS 1-17                 |                            |
+| LOS 1-18                 |                            |
+|                          | Static data - Level of service 2 |
+| LOS 2-1                  |                            |
+| LOS 2-2                  |                            |
+| LOS 2-3                  |                            |
+| LOS 2-4                  |                            |
+| LOS 2-5                  |                            |
+| LOS 2-6                  |                            |
+| LOS 2-7                  |                            |
+| LOS 2-8                  |                            |
+| LOS 2-9                  |                            |
+| LOS 2-10                 |                            |
+| LOS 2-11                 |                            |
+| LOS 2-12                 |                            |
+|                          | Static data - Level of service 3 |
+| LOS 3-1                  |                            |
+| LOS 3-2                  |                            |
+| LOS 3-3                  |                            |
+| LOS 3-4                  |                            |
+| LOS 3-5                  |                            |
+| LOS 3-6                  |                            |
+| LOS 3-7                  |                            |
+| LOS 3-8                  |                            |
+| LOS 3-9                  |                            |
+| LOS 3-10                 |                            |
+| LOS 3-11                 |                            |
+
 ## Static data - Level of service 1 (LOS 1)
 
 | Data Categories   | EPIP| AT | DK | FR | IT | NL | Nordic (SE, NOR, DK, FIN)| PT | SI | GB |
