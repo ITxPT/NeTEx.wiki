@@ -50,66 +50,69 @@ Examples can be found in the root directory `\schema\1.00\examples\...`
 |tfl|Profile defined by Transport for London (UK)|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/tfl)|
 
 # NeTEx national and EU minimum profiles inventory
+
+EPIP = European Passenger Information Profile
+
 ## Published profiles
 
 | Profile Name    | NeTEx EPIP Based | NeTEx EPIP Compatible | Documentation                                           |
 |-----------------|-------------------|-----------------------|--------------------------------------------------------|
-| Austria         | ✅                |                       | [Austrian profile](https://mobilitaetsverbuende.atlassian.net/wiki/spaces/NET/overview) |
-| Denmark         | ✅                |                       | [Denmark profile](https://www.trafikstyrelsen.dk/Media/638013312835439194/Vejledning%20om%20brug%20af%20NeTEx.pdf) - [NAP in Denmark](https://www.trafikstyrelsen.dk/arbejdsomraader/kollektiv-trafik/statistik-og-data/krav-til-udstilling-af-data-til-rejseplanlaegning)|
-| France          |                   | ✅                    | [French profile](http://www.normes-donnees-tc.org/format-dechange/donnees-theoriques/netex/) - [Common profil](http://www.normes-donnees-tc.org/wp-content/uploads/2021/01/Profil-NeTEx-elements-communsF-v2.2.pdf) - [Stop Profile](http://www.normes-donnees-tc.org/wp-content/uploads/2014/05/NF_Profil_NeTEx_pour_les_arrets-_F-_-_v2.pdf) - [Network Profil](http://www.normes-donnees-tc.org/wp-content/uploads/2019/11/NF_Profil-NeTEx-pour-les-R%C3%A9seauxF-v2.1.pdf) - [Timetable profile](http://www.normes-donnees-tc.org/wp-content/uploads/2019/11/NF+Profil-NeTEx-pour-les-HorairesF-v2.1.pdf) - [Fare Profile](http://www.normes-donnees-tc.org/wp-content/uploads/2021/11/NF_Profil-NeTEx-pour-les-TarifsF-v1.2.pdf) - [Parking profile](http://www.normes-donnees-tc.org/wp-content/uploads/2021/10/NF_Profil-NeTEx-pour-les-ParkingsF-v1.2a.pdf) - [Accessibility Profile](http://www.normes-donnees-tc.org/wp-content/uploads/2021/01/Profil-NeTEx-pour-laccessibiliteF-v2.2.pdf)|
-| Italy           | ✅                |                       | [Italian profile](https://netex-cen.eu/implementation/italian-implementation/) |
-| Netherlands     | ✅                |                       | [Netherlands profile](https://bison.dova.nu/standaarden/nederlands-netex-profiel) - [Bison Fares](https://bison.dova.nu/sites/default/files/bison_prijzen_producten_en_tarieven_v8.1.3.0_release.pdf) |
-| Nordic          |                   | ✅                    | [Nordic profile](https://enturas.atlassian.net/wiki/spaces/PUBLIC/pages/728891481/Nordic+NeTEx+Profile) |
-| Portugal        |                   |                       | [Portuguese profile](https://ptprofiles.azurewebsites.net/netex-profile) |
-| Slovenija       |                   | ✅                    | [Slovenian profile](https://www.nap.si/_resources/profiles/NeTEx_SI_Profile_v2.pdf) |
-| UK              |                   | ✅                    | [UK profile](http://netex.uk/farexchange/) - [Introduction](http://netex.uk/farexchange/doc/uk_profile/DfT-NeTEx-1-Fares-Intro-2019.06.17-v0.09.pdf) - [Stop and Timetables](http://netex.uk/farexchange/doc/uk_profile/DfT-NeTEx-2-Base_Spec-2019.06.30-v0.14.pdf) - [Fares](http://netex.uk/farexchange/doc/uk_profile/DfT-NeTEx-3-Fares_Spec-2019.06.17-v0.17.pdf) |
-| Irish           |                   |                       | [Irish profile](https://netex.ie/) - [Profile Elements](http://netex.uk/netexie/doc/EIRE_NP/NTA-NeTEx-1-Spec-2020.08.12-v0.22.pdf) - [Profile Data Mappings](http://netex.uk/netexie/doc/EIRE_NP/NTA-NeTEx-2-Mappings-2020.08.06-v0.22.pdf)|
+| Austria (AT)        | ✅                |                       | [Austrian profile](https://mobilitaetsverbuende.atlassian.net/wiki/spaces/NET/overview) |
+| Denmark   (DK)      | ✅                |                       | [Denmark profile](https://www.trafikstyrelsen.dk/Media/638013312835439194/Vejledning%20om%20brug%20af%20NeTEx.pdf) - [NAP in Denmark](https://www.trafikstyrelsen.dk/arbejdsomraader/kollektiv-trafik/statistik-og-data/krav-til-udstilling-af-data-til-rejseplanlaegning)|
+| France   (FR)       |                   | ✅                    | [French profile](http://www.normes-donnees-tc.org/format-dechange/donnees-theoriques/netex/) - [Common profil](http://www.normes-donnees-tc.org/wp-content/uploads/2021/01/Profil-NeTEx-elements-communsF-v2.2.pdf) - [Stop Profile](http://www.normes-donnees-tc.org/wp-content/uploads/2014/05/NF_Profil_NeTEx_pour_les_arrets-_F-_-_v2.pdf) - [Network Profil](http://www.normes-donnees-tc.org/wp-content/uploads/2019/11/NF_Profil-NeTEx-pour-les-R%C3%A9seauxF-v2.1.pdf) - [Timetable profile](http://www.normes-donnees-tc.org/wp-content/uploads/2019/11/NF+Profil-NeTEx-pour-les-HorairesF-v2.1.pdf) - [Fare Profile](http://www.normes-donnees-tc.org/wp-content/uploads/2021/11/NF_Profil-NeTEx-pour-les-TarifsF-v1.2.pdf) - [Parking profile](http://www.normes-donnees-tc.org/wp-content/uploads/2021/10/NF_Profil-NeTEx-pour-les-ParkingsF-v1.2a.pdf) - [Accessibility Profile](http://www.normes-donnees-tc.org/wp-content/uploads/2021/01/Profil-NeTEx-pour-laccessibiliteF-v2.2.pdf)|
+| Italy  (IT)         | ✅                |                       | [Italian profile](https://netex-cen.eu/implementation/italian-implementation/) |
+| Netherlands  (NL)   | ✅                |                       | [Netherlands profile](https://bison.dova.nu/standaarden/nederlands-netex-profiel) - [Bison Fares](https://bison.dova.nu/sites/default/files/bison_prijzen_producten_en_tarieven_v8.1.3.0_release.pdf) |
+| Nordic (Norway, Sweden, Finland, Denmark)         |                   | ✅                    | [Nordic profile](https://enturas.atlassian.net/wiki/spaces/PUBLIC/pages/728891481/Nordic+NeTEx+Profile) |
+| Portugal (PT)       |                   |                       | [Portuguese profile](https://ptprofiles.azurewebsites.net/netex-profile) |
+| Slovenija  (SI)     |                   | ✅                    | [Slovenian profile](https://www.nap.si/_resources/profiles/NeTEx_SI_Profile_v2.pdf) |
+| UK    (GB)          |                   | ✅                    | [UK profile](http://netex.uk/farexchange/) - [Introduction](http://netex.uk/farexchange/doc/uk_profile/DfT-NeTEx-1-Fares-Intro-2019.06.17-v0.09.pdf) - [Stop and Timetables](http://netex.uk/farexchange/doc/uk_profile/DfT-NeTEx-2-Base_Spec-2019.06.30-v0.14.pdf) - [Fares](http://netex.uk/farexchange/doc/uk_profile/DfT-NeTEx-3-Fares_Spec-2019.06.17-v0.17.pdf) |
+| Irish   (IRL)        |                   |                       | [Irish profile](https://netex.ie/) - [Profile Elements](http://netex.uk/netexie/doc/EIRE_NP/NTA-NeTEx-1-Spec-2020.08.12-v0.22.pdf) - [Profile Data Mappings](http://netex.uk/netexie/doc/EIRE_NP/NTA-NeTEx-2-Mappings-2020.08.06-v0.22.pdf)|
 
 ## LOS 1 Static data - Level of service 1
 
-| Data Categories                                      | Full NeTEx format | EPIP** | Austria | Denmark | France | Italy | Netherlands | Nordic | Portugal | Slovenia | UK  |
-|------------------------------------------------------|-------------------|--------|---------|---------|--------|-------|-------------|--------|----------|----------|-----|
-| LOS 1-1 Address identifiers (building number, street name, postcode)  | ✅                |         |        |        | ✅      |     |           |  ✅      |   |  ✅        |    |
-| LOS 1-2 Topographic places (city, town, village, suburb, administrative unit) | ✅                 |         |        |        | ✅      |     |           | ✅    |    |   ✅      |  ✅  |
-| LOS 1-3 Points of interest (related to transport information) to which people may wish to travel       | ✅                 |         |        |         | ✅      |     |           |  ✅      |  |  ✅        |    |
-| LOS 1-4 Operational Calendar, mapping day types to calendar dates                         | ✅                 |       | ✅       | ✅      | ✅       |    |           | ✅    |    | ✅       | ✅  |
-| LOS 1-5 Identified access nodes (all scheduled modes) | ✅                 |        | ✅       | ✅      | ✅       |     |           | ✅    |  |  ✅       |    |
-| LOS 1-6 Geometry/map layout structure of access nodes (all scheduled modes)           | ✅                 |        | ✅        |          | ✅       |     |            | ✅ |    | ✅         |    |
-| LOS 1-7 Connection links where interchanges may be made, default transfer times between modes at interchanges           | ✅                 |        |  ✅       |  |✅      |        |           |        |          | ✅       | ✅  |
-| LOS 1-8 Network topology and routes/lines (topology)          | ✅                 | ✅       | ✅       | ✅         | ✅      | ✅   | ✅          | ✅    | ✅        | ✅       | ✅  |
-| LOS 1-9 Transport operators                            | ✅                 | ✅       | ✅       | ✅         | ✅      | ✅    | ✅          | ✅    |          | ✅                 | ✅  |
-| LOS 1-10 Timetables                                   | ✅                 | ✅       | ✅       | ✅         | ✅      |  ✅   | ✅       | ✅    | ✅        | ✅          | ✅  |
-| LOS 1-11 Planned interchanges between guaranteed scheduled services                         | ✅                 |         | ✅       |  not existent         | ✅       |     |  ✅          |  For connection links we use journeyplanner based on OSM map data, road, cycle and pedestrian network is based on OpenStreetMap        |          | ✅        |    ✅     |
-| LOS 1-12 Hours of operation                           | ✅                 |         | ✅       | ✅         |   ✅     |     |            |  ✅        |         |      ✅       |  |
-| LOS 1-13 Vehicles (low floor; wheelchair accessible)   | ✅                 |         | ✅       | ✅         |  ✅      |     | ✅          |  ✅        |         |    ✅       |   |
-| LOS 1-14 Accessibility of access nodes, and paths within an interchange (such as existence of lifts, escalators)                | ✅                 |         | ✅       | ✅         | ✅       |     |            |  ✅        |         |      ✅          |     |
-| LOS 1-15 Existence of assistance services (such as existence of on-site assistance)             | ✅                 |        |         | ✅         |  ✅      |     |           |   ✅       |          | ✅             |   |
-| LOS 1-16 Road network                                 | ✅                 |         |        |           |  ✅      |      |           |          |         |      ✅      |          |
-| LOS 1-17 Cycle network (segregated cycle lanes, on-road shared with vehicles, on-path shared with pedestrians)                                | ✅                 |         |        |           | ✅       |      |           |          |       |      ✅      |            |
-| LOS 1-18 Pedestrian network and accessibility facilities                           | ✅                 |         |        |           |   ✅     |      |           |          |         |    ✅        |        |
-| Framework data                                        | ✅                 |         |         |           |       |      |            |          | ✅        |            |     |
+| Data Categories   | EPIP| Austria | Denmark | France | Italy | Netherlands | Nordic | Portugal | Slovenia | UK  |
+|-------------------|------|---------|---------|--------|-------|-------------|--------|----------|----------|-----|
+| LOS 1-1 Address identifiers (building number, street name, postcode)                 |         |        |        | ✅      |     |           |  ✅      |   |  ✅        |    |
+| LOS 1-2 Topographic places (city, town, village, suburb, administrative unit)               |         |        |        | ✅      |     |           | ✅    |    |   ✅      |  ✅  |
+| LOS 1-3 Points of interest (related to transport information) to which people may wish to travel                  |         |        |         | ✅      |     |           |  ✅      |  |  ✅        |    |
+| LOS 1-4 Operational Calendar, mapping day types to calendar dates                   |       | ✅       | ✅      | ✅       |    |           | ✅    |    | ✅       | ✅  |
+| LOS 1-5 Identified access nodes (all scheduled modes)               |        | ✅       | ✅      | ✅       |     |           | ✅    |  |  ✅       |    |
+| LOS 1-6 Geometry/map layout structure of access nodes (all scheduled modes)                |        | ✅        |          | ✅       |     |            | ✅ |    | ✅         |    |
+| LOS 1-7 Connection links where interchanges may be made, default transfer times between modes at interchanges               |        |  ✅       |  |✅      |        |           |        |          | ✅       | ✅  |
+| LOS 1-8 Network topology and routes/lines (topology)  | ✅       | ✅       | ✅         | ✅      | ✅   | ✅          | ✅    | ✅        | ✅       | ✅  |
+| LOS 1-9 Transport operators       | ✅       | ✅       | ✅         | ✅      | ✅    | ✅          | ✅    |          | ✅                 | ✅  |
+| LOS 1-10 Timetables       | ✅       | ✅       | ✅         | ✅      |  ✅   | ✅       | ✅    | ✅        | ✅          | ✅  |
+| LOS 1-11 Planned interchanges between guaranteed scheduled services    |         | ✅       |  not existent         | ✅       |     |  ✅          |  For connection links we use journeyplanner based on OSM map data, road, cycle and pedestrian network is based on OpenStreetMap        |          | ✅        |    ✅     |
+| LOS 1-12 Hours of operation  |         | ✅       | ✅         |   ✅     |     |            |  ✅        |         |      ✅       |  |
+| LOS 1-13 Vehicles (low floor; wheelchair accessible)             |         | ✅       | ✅         |  ✅      |     | ✅          |  ✅        |         |    ✅       |   |
+| LOS 1-14 Accessibility of access nodes, and paths within an interchange (such as existence of lifts, escalators)    |         | ✅       | ✅         | ✅       |     |            |  ✅        |         |      ✅          |     |
+| LOS 1-15 Existence of assistance services (such as existence of on-site assistance)      |        |         | ✅         |  ✅      |     |           |   ✅       |          | ✅             |   |
+| LOS 1-16 Road network          |         |        |           |  ✅      |      |           |          |         |      ✅      |          |
+| LOS 1-17 Cycle network (segregated cycle lanes, on-road shared with vehicles, on-path shared with pedestrians)                   |         |        |           | ✅       |      |           |          |       |      ✅      |            |
+| LOS 1-18 Pedestrian network and accessibility facilities     |         |        |           |   ✅     |      |           |          |         |    ✅        |        |
+| Framework data     |         |         |           |       |      |            |          | ✅        |            |     |
 
 ## LOS 2 Static data - Level of service 2
 
-| Data Categories                                      | Full NeTEx format | EPIP** | Austria | Denmark | France | Italy | Netherlands | Nordic | Portugal | Slovenia | UK  |
-|------------------------------------------------------|-------------------|--------|---------|---------|--------|-------|-------------|--------|----------|----------|-----|
-| LOS 2-1	Park & Ride stops  | ✅    |   |    |✅    | ✅   |    |      |  ✅      |  |  ✅   |    |
-| LOS 2-2	Bike sharing stations | ✅    |   |    |✅    | ✅   |    |      |  ✅      |  |  ✅   |    |
-| LOS 2-3	Car-sharing stations       | ✅    |   |    |✅    | ✅   |    |      |  ✅      |  |  ✅   |    |
-|LOS 2-4	Publicly accessible refueling stations for petrol, diesel, CNG/LNG, hydrogen powered vehicles, charging stations for electric vehicles                         | ✅   |   |  |    |   |    |   | Only charging stations for electric vehicles |    | ✅   |   |
-| LOS 2-5	Secure bike parking (such as locked bike garages) | ✅   |   |    | ✅    | ✅  |     |     | ✅    |  |  ✅   |    |
-| LOS 2-6	Information service           | ✅    |        |        |  ✅  | ✅  |     |      | ✅ |    | ✅         |    |
-| LOS 2-7	Where and how to buy tickets for scheduled modes, demand responsive modes and car parking (all scheduled modes and demand-responsive incl. retail channels, fulfilment methods, payment methods)  | ✅  |        |      |  |✅  |  |      |   ✅     |          |   ✅    |   |
-| LOS 2-8	Trip plans, auxiliary information, availability check  | ✅   |       |        |    | ✅      |    |           | ✅    |    | ✅       |  |
-| LOS 2-9	Basic common standard fares (all scheduled modes)   | ✅ |    |       |   |   ✅ |     |   ✅  |  ✅   |     |      ✅       | ✅ |
-| LOS 2-10	Fare network data (fare zones/stops and fare stages)  | ✅ |    |       |   |   ✅ |     |            |  ✅        |         |      ✅       | ✅ |
-| LOS 2-11	Standard fare structures (point to point including daily and weekly fares, zonal fares, flat fares)  | ✅ |    |       |   |   ✅ |     |            |  ✅        |         |      ✅       | ✅ |
-| LOS 2-12	Vehicle facilities such as classes of carriage, on-board Wi-Fi. | ✅ |    |       | ✅  |   ✅ |     |            |  ✅        |         |      ✅       | ✅ |
+| Data Categories  | EPIP | Austria | Denmark | France | Italy | Netherlands | Nordic | Portugal | Slovenia | UK  |
+|------------------|------|---------|---------|--------|-------|-------------|--------|----------|----------|-----|
+| LOS 2-1	Park & Ride stops    |   |    |✅    | ✅   |    |      |  ✅      |  |  ✅   |    |
+| LOS 2-2	Bike sharing stations  |   |    |✅    | ✅   |    |      |  ✅      |  |  ✅   |    |
+| LOS 2-3	Car-sharing stations    |   |    |✅    | ✅   |    |      |  ✅      |  |  ✅   |    |
+|LOS 2-4	Publicly accessible refueling stations for petrol, diesel, CNG/LNG, hydrogen powered vehicles, charging stations for electric vehicles                |   |  |    |   |    |   | Only charging stations for electric vehicles |    | ✅   |   |
+| LOS 2-5	Secure bike parking (such as locked bike garages)   |   |    | ✅    | ✅  |     |     | ✅    |  |  ✅   |    |
+| LOS 2-6	Information service        |        |        |  ✅  | ✅  |     |      | ✅ |    | ✅         |    |
+| LOS 2-7	Where and how to buy tickets for scheduled modes, demand responsive modes and car parking (all scheduled modes and demand-responsive incl. retail channels, fulfilment methods, payment methods)   |        |      |  |✅  |  |      |   ✅     |          |   ✅    |   |
+| LOS 2-8	Trip plans, auxiliary information, availability check   |       |        |    | ✅      |    |           | ✅    |    | ✅       |  |
+| LOS 2-9	Basic common standard fares (all scheduled modes)    |    |       |   |   ✅ |     |   ✅  |  ✅   |     |      ✅       | ✅ |
+| LOS 2-10	Fare network data (fare zones/stops and fare stages)  |    |       |   |   ✅ |     |            |  ✅        |         |      ✅       | ✅ |
+| LOS 2-11	Standard fare structures (point to point including daily and weekly fares, zonal fares, flat fares)  |    |       |   |   ✅ |     |            |  ✅        |         |      ✅       | ✅ |
+| LOS 2-12	Vehicle facilities such as classes of carriage, on-board Wi-Fi. |    |       | ✅  |   ✅ |     |            |  ✅        |         |      ✅       | ✅ |
 
 ## LOS 3 Static data - Level of service 3
 
 
-| Data Categories                                      | Full NeTEx format | EPIP** | Austria | Denmark | France | Italy | Netherlands | Nordic | Portugal | Slovenia | UK  |
+| Data Categories                                      | Full NeTEx format | EPIP | Austria | Denmark | France | Italy | Netherlands | Nordic | Portugal | Slovenia | UK  |
 |------------------------------------------------------|-------------------|--------|---------|---------|--------|-------|-------------|--------|----------|----------|-----|
 | LOS 3-1	Passenger classes (classes of user such as adult, child, student, veteran, impaired access and qualifying conditions and classes of travel such as 1st, 2nd.) | ✅    |   |    |   | ✅   |    |      |  ✅      |  |    |  ✅   |
 | LOS 3-2	Common fare products (access rights such as zone/point-to-point including daily and weekly tickets/single/return, eligibility of access, basic usage conditions such as validity period/operator/time of travel/interchanging, standard point to point fares prices for different point to point pairs including daily and weekly fares/zonal fare prices/flat fare prices) | ✅    |   |    |    | ✅   |    |      |  ✅      |  |     |  ✅  |
