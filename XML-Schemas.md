@@ -149,7 +149,7 @@ Validation is typically performed using [automated tools](https://github.com/TuT
 
 
 ## Well Formed XML
-Well-formed XML is XML that meets the basic  syntax rules for XML as laid down in teh EW3C specification. 
+Well-formed XML is XML that meets the basic  syntax rules for XML as laid down in the EW3C specification. 
 
 | Syntax Rule                                       | Status   |
 |--------------------------------------------------|---------------------|
