@@ -8,7 +8,7 @@ A modular schema allows the selective use of just the required elements and isol
 
 For each NeTEx-XML  release  the top level directory contains:
 
-	\schema\1.00\ReadMe.md    [LIST of changes]
+	\schema\1.00\ReadMe.md    
     \schema\1.00\ReadMe.md.html
 	\schema\1.00\netex-spp    [Altova XmlSpy PROJECT]
 	\schema\1.00\netex-xpr    [Oxygen PROJECT]
