@@ -23,7 +23,7 @@ For each NeTEx-XML  release  the top level directory contains:
             \schema\1.00\xsd\NeTEx_publication_timetable.xsd              
             \schema\1.00\xsd\ifopt.xsd   
 
-                [Subschemas]  [The XML schema body is broekn down into modular packages - see NeTEX specification]
+                [Subschemas]  [The XML schema body is broken down into modular packages - see NeTEX specification]
 		\schema\1.00\xsd\gml\...
 		\schema\1.00\xsd\netex_framework\... (Common Framework elements)
 		\schema\1.00\xsd\netex_part_1\...
