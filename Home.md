@@ -29,21 +29,24 @@
 # What is NeTEx? ℹ️
 ![NeTEx](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFQQTgpwFvMLIDMf5VhwY107hkQBQo3f4i-Q&usqp=CAU)
 
-## NeTEx: Bridging the Gap in Transport Data
+## NeTEx: Standardising the exchange of Public Transport Schedules
 
-In addition of being a data format, NeTEx is also the bridge that connects developers and the world of public transportation. Developed under the guidance of CEN (Comité Européen de Normalisation), NeTEx simplifies and harmonizes the exchange of passenger information across Europe. 
+Developed under the guidance of CEN (Comité Européen de Normalisation), NeTEx simplifies and harmonizes the exchange of passenger information across Europe. It is one of the data standards mandated by the European Commission under the ITS directive.
+
+NeTEx provides a means to exchange data for passenger information such as stops, routes timetables and fares, among different computer systems, together with related operational data. It can be used to collect and integrate date from many different stakeholders, and to reintegrate it as it evolves through successive versions.
 
 **NeTEx in a Nutshell**
 
-🌐 **Common Language**: NeTEx serves as a common language, making it easier to exchange public transportation information among different computer systems.
+🌐 Common Language: NeTEx serves as a common language, making it easier to exchange public transportation information among different computer systems.
 
-🚌 **Seamless Sharing**: It acts as a bridge, enabling the smooth sharing of vehicle stop details, routes, timetables, fares, and operational data.
+🚌 Seamless Sharing: It acts as a bridge, enabling the smooth sharing of all planned (static) data that describes a public transport network such as vehicle stop details, routes, timetables, fares, and operational data.
 
-🤝 **Promoting Interoperability**: NeTEx simplifies communication and data sharing in the realm of public transportation, promoting interoperability and enhancing the accessibility of essential information.
+🤝 Interoperable by design: As a Transmodel-based standard, NeTEx is interoperable with all other mobility EU standards in the realm of public transport (from conventional to alternative modes).
+
 
 ## The Developer's Role
 
-As a developer, you play a vital role in the NeTEx environment. You create, managed, and/or consume files that are using NeTEx format within the transportation industry. In this way, you contribute to better interoperability and seamless travel for all, thanks to a wide range of operational and passenger information applications. This GitHub is designed to enable you to use and understand NeTEx, but also to share your feedback and/or get involved in the changes.
+As a developer, you play a vital role in the NeTEx environment. You create, managed, and/or consume files that are using NeTEx format within the public transport industry. In this way, you contribute to better interoperability and seamless travel for all, thanks to a wide range of operational and passenger information applications. This GitHub is designed to enable you to use and understand NeTEx, but also to share your feedback and/or get involved in the changes.
 
 # Upcoming work
 
