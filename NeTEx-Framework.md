@@ -102,7 +102,7 @@ Frames can have various default values that apply to all their content elements 
 ## Tips & Hints
 
 - It's recommended to place default values on the frame rather than repeating them for each individual element.
-- Consider specifying an overall **`ValidityCondition`**, typically a specific **`ValidBetween`** condition on a **`CompositeFrame`**, to indicate that all the data within it is subject to the same condition. Note that this overall frame condition should not be confused with any **`contentValidityConditions`** for the frame, as these declare shared conditions used by multiple specific elements within the frame, but do not necessarily apply to all elements in the frame.
+- Consider specifying an overall **`ValidityCondition`**, typically a specific **`ValidBetween`** condition on a **`CompositeFrame`**, to indicate that all the data within it is subject to the same condition. Note that this overall frame condition shall not be confused with any **`contentValidityConditions`** for the frame, as these declare shared conditions used by multiple specific elements within the frame, but do not necessarily apply to all elements in the frame.
 
 
 # Codespaces
