@@ -1,6 +1,6 @@
 # Version Frame
 
-In a [NeTEx XML Document](https://github.com/TuThoThai/NeTEx/wiki/XML-Schemas), NeTEx data is organized within containers known as **VERSION FRAMEs**. These version frames serve as structured repositories for various types of related data elements within specific functional areas.
+In a [NeTEx XML Document](https://github.com/ITxPT/NeTEx/wiki/XML-Schemas), NeTEx data is organized within containers known as **VERSION FRAMEs**. These version frames serve as structured repositories for various types of related data elements within specific functional areas.
 
 ## Types of VERSION FRAMEs
 
