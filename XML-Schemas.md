@@ -120,19 +120,19 @@ Here's an example of a **`PublicationDelivery`** element with a header and a pay
 ```
 # NeTEx Schema Overview
 
-NeTEx is provided as a [W3C XML schema](https://www.w3.org/standards/xml/schema), defined using .xsd files. This schema serves a dual purpose: it can validate NeTEx-conformant XML documents and automatically generate bindings for [software tools that use NeTEx data](https://github.com/TuThoThai/NeTEx/wiki/Software-&-tools).
+NeTEx is provided as a [W3C XML schema](https://www.w3.org/standards/xml/schema), defined using .xsd files. This schema serves a dual purpose: it can validate NeTEx-conformant XML documents and automatically generate bindings for [software tools that use NeTEx data](https://github.com/ITxPT/NeTEx/wiki/Software-&-tools).
 
 ## Key Points About the NeTEx Schema
 
 - The NeTex schema is modularized into several small W3C .xsd files, each corresponding to a package in the NeTEx UML design model.
-- The [Directory Structure](https://github.com/TuThoThai/NeTEx/wiki/Structure-And-Compatibility#netex-directory-structure) organizes these packages within folders, aligning with the design model parts.
-- To browse or edit the NeTEx Schema, we recommend using a fully featured [XML editor](https://github.com/TuThoThai/NeTEx/wiki/Software-&-tools#xml-editors) that can integrate the separate subfiles into an easily navigable visualization.
+- The [Directory Structure](https://github.com/ITxPT/NeTEx/wiki/Structure-And-Compatibility#netex-directory-structure) organizes these packages within folders, aligning with the design model parts.
+- To browse or edit the NeTEx Schema, we recommend using a fully featured [XML editor](https://github.com/ITxPT/NeTEx/wiki/Software-&-tools#xml-editors) that can integrate the separate subfiles into an easily navigable visualization.
 
-_Note:_ XSD Schemas are used by [validators](https://github.com/TuThoThai/NeTEx/wiki/Software-&-tools#data-validation-tool) to qualify NeTEx feeds
+_Note:_ XSD Schemas are used by [validators](https://github.com/ITxPT/NeTEx/wiki/Software-&-tools#data-validation-tool) to qualify NeTEx feeds
 
 ## Referencing the NeTEx Schema in XML Documents
 
-For an XML document to be NeTEx-conformant, it must include a [reference](https://github.com/TuThoThai/NeTEx/wiki/Structure-And-Compatibility#referencing-netex-schema-in-netex-xml-documents) to the root schema file (usually __netex_publication.xsd__).
+For an XML document to be NeTEx-conformant, it must include a [reference](https://github.com/ITxPT/NeTEx/wiki/Structure-And-Compatibility#referencing-netex-schema-in-netex-xml-documents) to the root schema file (usually __netex_publication.xsd__).
 
 # XML Document Validation with NeTEx
 
@@ -145,7 +145,7 @@ XML document validation is the process of verifying a given XML document against
 | It must also satisfy any referential [integrity constraints](#Ensuring-Integrity-in-NeTEx-XML-Schema) imposed by the NeTEx schema.   | ✅                 |
 
 
-Validation is typically performed using [automated tools](https://github.com/TuThoThai/NeTEx/wiki/Software-&-tools).
+Validation is typically performed using [automated tools](https://github.com/ITxPT/NeTEx/wiki/Software-&-tools).
 
 
 ## Well Formed XML
