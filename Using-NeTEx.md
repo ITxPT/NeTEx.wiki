@@ -1,53 +1,53 @@
 # How to use example files
 These examples are for you to understand how to represent public transport information using NeTEx. The files are classified into 3 categories:
-* [Functions](https://github.com/TuThoThai/NeTEx/wiki/Using-NeTEx#functions), for a specific functional representation
-* [Standards](https://github.com/TuThoThai/NeTEx/wiki/Using-NeTEx#standards), as for how to represent the information from a given standard into NeTEx
-* [Profiles](https://github.com/TuThoThai/NeTEx/wiki/Using-NeTEx#profiles), for information found in a given profile of NeTEx
+* [Functions](https://github.com/ITxPT/NeTEx/wiki/Using-NeTEx#functions), for a specific functional representation
+* [Standards](https://github.com/ITxPT/NeTEx/wiki/Using-NeTEx#standards), as for how to represent the information from a given standard into NeTEx
+* [Profiles](https://github.com/ITxPT/NeTEx/wiki/Using-NeTEx#profiles), for information found in a given profile of NeTEx
 
 Examples can be found in the root directory `\schema\1.00\examples\...`
 
 ## Functions
 |Name| Description| link to example file|
 |----|------------|-----|
-|calendar|Details the calendar of service|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/calendar)|
-|fares|Details fares information based on different rules|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/fares)|
-|grouping|Shows how to use `Grouping of entities`  in the same file|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/grouping)|
-|newModes|Details service information for a new mode (e.g., bike sharing)|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/newModes)|
-|patterns|Shows how to use `Journey Patterns`|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/patterns)|
-|pointOfInterest|Lists and describes Points of interests |[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/pointOfInterest)|
-|simpleNetwork|Describes a simple public transport network|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/simpleNetwork)|
-|site|Detailed description of a `Point of Interest` that has complex internal structure|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/site)|
-|stopPlace|Lists and details characteristics of all the stops within a public transport network|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/stopPlace)|
-|timetable|Details the operating schedule of a public transport service|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/timetable)|
-|validityCondition|How to use `Validity Condition`|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/validityCondition)|
-|variant|Creates a variant on the multi-steps of a `Simple Network`|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/variant)|
-|vehicleSchedule|Details the schedule of a specific vehicle|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/vehicleSchedule)|
-|versioning|Multi-steps example on how to use `versioning`|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/functions/versioning)|
+|calendar|Details the calendar of service|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/functions/calendar)|
+|fares|Details fares information based on different rules|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/functions/fares)|
+|grouping|Shows how to use `Grouping of entities`  in the same file|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/functions/grouping)|
+|newModes|Details service information for a new mode (e.g., bike sharing)|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/functions/newModes)|
+|patterns|Shows how to use `Journey Patterns`|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/functions/patterns)|
+|pointOfInterest|Lists and describes Points of interests |[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/functions/pointOfInterest)|
+|simpleNetwork|Describes a simple public transport network|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/functions/simpleNetwork)|
+|site|Detailed description of a `Point of Interest` that has complex internal structure|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/functions/site)|
+|stopPlace|Lists and details characteristics of all the stops within a public transport network|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/functions/stopPlace)|
+|timetable|Details the operating schedule of a public transport service|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/functions/timetable)|
+|validityCondition|How to use `Validity Condition`|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/functions/validityCondition)|
+|variant|Creates a variant on the multi-steps of a `Simple Network`|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/functions/variant)|
+|vehicleSchedule|Details the schedule of a specific vehicle|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/functions/vehicleSchedule)|
+|versioning|Multi-steps example on how to use `versioning`|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/functions/versioning)|
 
 
 ## Standards
 
 |Name| Description| link to example|
 |----|------------|-----|
-|era_uic|Based on information found in feeds expressed in standards promoted by ERA & UIC (Rail)|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/era_uic)|
-|fxc|Based on information from the UK Fare Exchange profile|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/fxc)|
-|gbfs|Based on information found in feeds expressed in GBFS|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/gbfs)|
-|gtfs|Based on information found in feeds expressed in GTFS|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/gtfs)|
-|neptune|Based on information found in feeds expressed in Neptune|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/neptune)|
-|noptis|Based on information found in feeds expressed in Noptis|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/noptis)|
-|tap_tsi|Based on information found in feeds expressed in TAP-TSI|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/tap_tsi)|
-|txc|Based on information found in feeds expressed in TransXChange|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/txc)|
-|vdv452|Based on information found in feeds expressed in VDV452|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/vdv452)|
+|era_uic|Based on information found in feeds expressed in standards promoted by ERA & UIC (Rail)|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/standards/era_uic)|
+|fxc|Based on information from the UK Fare Exchange profile|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/standards/fxc)|
+|gbfs|Based on information found in feeds expressed in GBFS|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/standards/gbfs)|
+|gtfs|Based on information found in feeds expressed in GTFS|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/standards/gtfs)|
+|neptune|Based on information found in feeds expressed in Neptune|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/standards/neptune)|
+|noptis|Based on information found in feeds expressed in Noptis|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/standards/noptis)|
+|tap_tsi|Based on information found in feeds expressed in TAP-TSI|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/standards/tap_tsi)|
+|txc|Based on information found in feeds expressed in TransXChange|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/standards/txc)|
+|vdv452|Based on information found in feeds expressed in VDV452|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/standards/vdv452)|
 
 ## Profiles
 
 |Name| Description| link to example|
 |----|------------|-----|
-|epiap|European Passenger Information Accessibility Profile|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/epiap)|
-|epip|European Passenger Information Profile|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/epip)|
-|norway|Profile defined by Norway|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/norway)|
-|nta|Profile defined by the National Transport Authority (Ireland)|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/nta)|
-|tfl|Profile defined by Transport for London (UK)|[Direct link](https://github.com/TuThoThai/NeTEx/tree/master/examples/standards/tfl)|
+|epiap|European Passenger Information Accessibility Profile|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/standards/epiap)|
+|epip|European Passenger Information Profile|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/standards/epip)|
+|norway|Profile defined by Norway|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/standards/norway)|
+|nta|Profile defined by the National Transport Authority (Ireland)|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/standards/nta)|
+|tfl|Profile defined by Transport for London (UK)|[Direct link](https://github.com/ITxPT/NeTEx/tree/master/examples/standards/tfl)|
 
 # NeTEx national and EU minimum profiles inventory
 
@@ -204,7 +204,7 @@ Building a National Profile for NeTEx involves a structured process to ensure co
 ## 📚 Additional Resources
 
 - If you're curious about already published profiles, head over to the [Presentation of Published Profiles](#Published-profiles) section.
-- Developers, don't miss the [Tools for Developers](https://github.com/TuThoThai/NeTEx/wiki/Software-&-tools) section, where you'll find the tools you need for your NeTEx development.
+- Developers, don't miss the [Tools for Developers](https://github.com/ITxPT/NeTEx/wiki/Software-&-tools) section, where you'll find the tools you need for your NeTEx development.
 
 # Upcoming profiles 📅
 
