@@ -1,30 +1,30 @@
 **This wiki covers the following topics:**
-1. [What is NeTEx](https://github.com/TuThoThai/NeTEx/wiki/Home)
+1. [What is NeTEx](https://github.com/ITxPT/NeTEx/wiki/Home)
     - Overview
     - Upcoming work
-2. [NeTEx Framework](https://github.com/TuThoThai/NeTEx/wiki/NeTEx-Framework)
+2. [NeTEx Framework](https://github.com/ITxPT/NeTEx/wiki/NeTEx-Framework)
     - VersionFrame
     - Codespaces
-3. [Release history](https://github.com/TuThoThai/NeTEx/wiki/Release-history)
+3. [Release history](https://github.com/ITxPT/NeTEx/wiki/Release-history)
     - Versioning
     - Releases history
-4. [XML Schemas](https://github.com/TuThoThai/NeTEx/wiki/XML-Schemas)
+4. [XML Schemas](https://github.com/ITxPT/NeTEx/wiki/XML-Schemas)
     - NeTEx XML structure
     - NeTEx schema overview
     - NeTEx XML validation
-5. [Structure And Compatibility](https://github.com/TuThoThai/NeTEx/wiki/Structure-And-Compatibility)
+5. [Structure And Compatibility](https://github.com/ITxPT/NeTEx/wiki/Structure-And-Compatibility)
     - NeTEx directory structure 
     - Ensuring compatibility in NeTEx schema evolution
-6. [Using NeTEx](https://github.com/TuThoThai/NeTEx/wiki/Using-NeTEx)
+6. [Using NeTEx](https://github.com/ITxPT/NeTEx/wiki/Using-NeTEx)
     - Using example files
     - Published profiles
     - How to build a national profile
-7. [Software & tools](https://github.com/TuThoThai/NeTEx/wiki/Software-&-tools)
+7. [Software & tools](https://github.com/ITxPT/NeTEx/wiki/Software-&-tools)
     - Data production tools 
     - Mapping & Conversion tools
     - Journey planning & Binding tools
     - XML editors
-8. [References](https://github.com/TuThoThai/NeTEx/wiki/References)
+8. [References](https://github.com/ITxPT/NeTEx/wiki/References)
 
 # What is NeTEx? ℹ️
 ![NeTEx](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFQQTgpwFvMLIDMf5VhwY107hkQBQo3f4i-Q&usqp=CAU)
