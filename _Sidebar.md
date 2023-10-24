@@ -1,7 +1,7 @@
 1. [What is NeTEx](https://github.com/ITxPT/NeTEx/wiki/Home)
 2. [NeTEx Framework](https://github.com/ITxPT/NeTEx/wiki/NeTEx-Framework)
 3. [Release history](https://github.com/ITxPT/NeTEx/wiki/Release-history)
-4. [XML Schemas](https://github.com/ITxPT/NeTEx/wiki/XML-Schemas)
+4. [NeTEx XML Schemas](https://github.com/ITxPT/NeTEx/wiki/XML-Schemas)
 5. [Structure And Compatibility](https://github.com/ITxPT/NeTEx/wiki/Structure-And-Compatibility)
 6. [Using NeTEx](https://github.com/ITxPT/NeTEx/wiki/Using-NeTEx)
 7. [Software & tools](https://github.com/ITxPT/NeTEx/wiki/Software-&-tools)
