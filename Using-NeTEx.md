@@ -201,7 +201,7 @@ Building a National Profile for NeTEx involves a structured process to ensure co
 
    - Once your national profile is reviewed and refined, publish it in a suitable format. Ensure that it is accessible to relevant stakeholders and can be integrated into NeTEx systems.
 
-## 📚 Additional Resources
+## 📚 Additional resources
 
 - If you are curious about already published profiles, head over to the [Presentation of Published Profiles](#Published-profiles) section.
 - Developers, do not miss the [Tools for Developers](https://github.com/ITxPT/NeTEx/wiki/Software-&-tools) section, where will find the tools you need for your NeTEx development.
