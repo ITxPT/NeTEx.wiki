@@ -1,6 +1,6 @@
 # Version Frame
 
-In a [NeTEx XML Document](https://github.com/ITxPT/NeTEx/wiki/XML-Schemas), NeTEx data is organized within containers known as **VERSION FRAMEs**. These version frames serve as structured repositories for various types of related data elements within specific functional areas.
+In a [NeTEx XML document](https://github.com/ITxPT/NeTEx/wiki/XML-Schemas),information (or data) is organized within containers known as **VERSION FRAMEs**. These version frames serve as structured repositories for various types of related data elements within specific functional areas.
 
 ## Types of VERSION FRAMEs
 
@@ -14,16 +14,16 @@ In a [NeTEx XML Document](https://github.com/ITxPT/NeTEx/wiki/XML-Schemas), NeTE
 
 3. **`ServiceCalendarFrame`**: Contains **`DayTypes`** and other elements that define temporal conditions applicable to other data elements.
 
-4. **`CompositeFrame`**: This frame allows you to group other frames, although nesting of frames is not supported. Within a specific frame, elements of different types (e.g., stops, lines, journeys) are organized under specific tags, often named in the plural form of the content element (e.g., **`scheduledStopPoints`** for **`ScheduledStopPoint`** elements).
+4. **`CompositeFrame`**: This frame allows you to group other frames, although nesting of frames is not supported. Within a specific frame, elements of different types (e.g., stops, lines, journeys) are organized under specific tags, often named in the plural form of the content element (e.g., **`ScheduledStopPoints`** for **`ScheduledStopPoint`** elements).
 
 5. **`GeneralFrame`**: This versatile frame can contain elements of any type in any order.
 
 ## Data Consistency and Validity
 
-It's important to maintain data consistency and coherence within a given frame. Additionally, all data within a frame is subject to any **`ValidityCondition`** associated with that frame.
+It is important to maintain data consistency and coherence within a given frame. Additionally, all data within a frame is subject to any **`ValidityCondition`** associated with that frame.
 
 ## Example
-Here's an example of a simple  **`ServiceFrame`** containing a `Line` and two **`scheduledStopPoints`**.
+Below is an example of a simple  **`ServiceFrame`** containing a `Line` and two **`scheduledStopPoints`**.
 ```xml
   <ServiceFrame version="1.0" id="epd:UK:myb:ServiceFrame_UK_PI_NETWORK:Line_3:myb" 
  			dataSourceRef="myb:Mybus" responsibilitySetRef="myb:tariffs">
@@ -101,7 +101,7 @@ Frames can have various default values that apply to all their content elements 
 
 ## Tips & Hints
 
-- It's recommended to place default values on the frame rather than repeating them for each individual element.
+- It is recommended to place default values on the frame rather than repeating them for each individual element.
 - Consider specifying an overall **`ValidityCondition`**, typically a specific **`ValidBetween`** condition on a **`CompositeFrame`**, to indicate that all the data within it is subject to the same condition. Note that this overall frame condition shall not be confused with any **`contentValidityConditions`** for the frame, as these declare shared conditions used by multiple specific elements within the frame, but do not necessarily apply to all elements in the frame.
 
 
@@ -109,7 +109,7 @@ Frames can have various default values that apply to all their content elements 
 
 ## What is a CODESPACE?
 
-A CODESPACE defines the context within which an identifier of an object in a document is unique, essentially serving as a namespace for data. In NeTEx, it's crucial to ensure that identifiers remain unique and stable throughout an object's lifecycle because data in NeTEx comes from multiple sources and stakeholders, is exchanged repeatedly, and may be integrated in various ways.
+A CODESPACE defines the context within which an identifier of an object in a document is unique, essentially serving as a namespace for data. In NeTEx, it is crucial to ensure that identifiers remain unique and stable throughout an object's lifecycle because data in NeTEx comes from multiple sources and stakeholders, is exchanged repeatedly, and may be integrated in various ways.
 
 In NeTEx, the structure of an identifier is indicated by its CODESPACE, which establishes a unique context for a specific code structure. Multiple CODESPACEs can be used within a document.
 
@@ -127,7 +127,7 @@ Each CODESPACE has a unique identifier, and here are some fictional examples of 
 
 ## Declaring a CODESPACE
 
-A CODESPACE is specified as a path expression using internet domains that have a mechanism for registering global uniqueness, such as `tfl.gov.uk`, `foo.com`, or `xxx.de`. These can be declared within a frame.
+A CODESPACE is specified as a path expression using internet domains that have a mechanism for registering global uniqueness, such as `tfl.gov.uk`, `foo.com`, or `entur.org`. These can be declared within a frame.
 
 ### Example
 
@@ -172,6 +172,6 @@ CODESPACE ASSIGNMENTs can be associated with ADMINISTRATIVE ZONE to reserve spec
 
 ## Combining Different Element Types
 
-A single CODESPACE may cover multiple types of different elements, provided that identifiers and class contexts remain unique within it. 
+A single CODESPACE may cover multiple types of different elements, if identifiers and class contexts remain unique within it. 
 
 For example, different types of elements in the UK National Public Transport Gazetteer have distinct scopes and can be placed in a single 'NaPTAN' CODESPACE.
