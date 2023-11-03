@@ -28,17 +28,19 @@ These tools enable the creation, modification, storage, and exchange of transpor
 
 Any normal XML validator (e.g. Xerces) can be used to validate a NeTEx document against the NeTEx Schema. This will check data types, tags and tag order, and referential integrity
 
-Here are some specific tools:
+Below are some specific tools:
 
 | **Tool Name** | **Description** | **Profile** | **Repository URL** |
 | --- | --- | --- | --- |
-| **Greenlight - The Data4PT Validation tool** | Validating NeTEx data. | All |https://github.com/ITxPT/DATA4PTTools |
+| **Greenlight - The Data4PT Validation tool** | Canonical Validator for NeTEx data. | All |https://github.com/ITxPT/DATA4PTTools |
 | **NeTEx validator java** | Validation library for NeTEx data, analyzing and reporting schema compliance. | Nordic | https://github.com/entur/netex-validator-java |
 | **Antu** | Validate NeTEx datasets against the [Nordic NeTEx Profile](https://enturas.atlassian.net/wiki/spaces/PUBLIC/pages/728891481/Nordic+NeTEx+Profile). | Nordic | https://github.com/entur/antu |
 
 # Mapping & conversion 🛠️
 ## Conversion of NeTEx between other formats
-When it comes to converting NeTEx data to other formats or vice versa, various tools are available to assist in this process. These tools facilitate the transformation of public transport data between different standards and formats. Here are some notable mapping and conversion tools for NeTEx data:
+When it comes to converting NeTEx data to other formats or vice versa, various tools are available to assist in this process. These tools facilitate the transformation of public transport data between different standards and formats. Below are some notable mapping and conversion tools for NeTEx data.
+
+*To be noted: we recommend the conversion of NeTEx data toward another format, whenever there is a reduction of the data scope to safeguard from functionality loss.* 
 
 | **Tool Name**    | **Description**   | **Profile** | **GitHub Repository**    |
 | ----------------- | ---------------- | ------------ | ----------------------- |
@@ -51,8 +53,10 @@ When it comes to converting NeTEx data to other formats or vice versa, various t
 
 ## Canonical Mapping
 
-For developers looking to achieve enhanced interoperability and seamless integration of shared mobility data feeds, the NeTEx Mapping Solution is a useful resource. Developed through collaboration between the EU-funded DATA4PT project and MobilityData experts, this solution plays a pivotal role in the evolving landscape of the NeTEx standard:
-https://data4pt.org/w/images/5/5b/Canonical_mapping_-_NeTEx_and_SIRI_new_modes_with_GBFS.pdf
+Developed through collaboration between the EU-funded DATA4PT project and MobilityData experts, it is the canonical mapping between GBFS v2.2 and NeTEx Part 5 (New modes extensions). 
+
+It is mostly designed for any developers looking to integrate any new modes in a mobility offer that already has conventional modes described using NeTEx. It is available [here](https://data4pt.org/w/images/5/5b/Canonical_mapping_-_NeTEx_and_SIRI_new_modes_with_GBFS.pdf).
+
 
 # Others 🧰 
 ## Journey Planning Engine
