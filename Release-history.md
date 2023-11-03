@@ -1,7 +1,7 @@
 
 # Versioning
 
-## Historical Versioning
+## Historical versioning
 
 Historically, NeTEx has used an informal point release system, with major releases indicated by a major number (e.g., v1.0) and interim releases indicated by a subnumber (e.g., v1.12). Major releases have accompanied each CEN version of the specification. Interim releases are mostly small, backwards-compatible fixes. The release number is used in the directory structure to allow hosting multiple versions on the same computer simultaneously.
 
@@ -13,7 +13,7 @@ There are separate subdirectories for each release:
 | `\GitHub\NeTEx\schema\1.10\` | August 2018         | Version 1 minor changes                |
 | `\GitHub\NeTEx\schema\1.00\` | August 2018         | Version 1                              |
 
-## Semantic Versioning
+## Semantic versioning
 
 Starting from September 2020, the NeTEx schema follows the more formal [Semantic Versioning model](https://semver.org/). The version numbers adhere to the following rules:
 
@@ -26,7 +26,7 @@ Given a version number MAJOR.MINOR.PATCH, increment the:
 | PATCH           | Make backward-compatible bug fixes.                        |
 
 
-## Applying Semantic Versioning to NeTEx Modules
+## Applying semantic versioning to NeTEx modules
 
 The NeTEx schema is modular, meaning changes to one module, such as a fares package, will not affect other modules like a timetable package, and vice versa. Thus, even if there is a change requiring a MAJOR increment overall, it may not affect the backward compatibility of most applications. For example, if a MAJOR change is made in a fares package, timetable documents remain unaffected. To provide a broad indication of this impact, version numbers are also assigned to the major submodels of NeTEx that may be incremented independently: **Network**, **Timetable**, and **Fares**.
 
