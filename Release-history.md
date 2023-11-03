@@ -19,9 +19,9 @@ Starting from September 2020, the NeTEx schema follows the more formal [Semantic
 
 Given a version number MAJOR.MINOR.PATCH, increment the:
 
-| Version Type            | Reason                                               |
+| Version Type            | Description|
 |-------------------------|------------------------------------------------------------|
-| MAJOR            | Incompatible API changes; typically coincides with new CEN Specifications. |
+| MAJOR            | Incompatible API changes; typically coincide with new CEN Specifications. |
 | MINOR          | Add functionality in a [backward-compatible](https://github.com/ITxPT/NeTEx/wiki/Structure-And-Compatibility#ensuring-compatibility-in-netex-schema-evolution) manner.       |
 | PATCH           | Make backward-compatible bug fixes.                        |
 
@@ -41,8 +41,7 @@ NeTEx 3.1.1 (Network 2.1.2, Timetable 2.2.4, Fares 3.1.1)
 # Release history
 
 ## Version 1.2.2 - Revised to add New Modes
-The Part 1, Part 2, & Part 3 Schemas include   corrections and enhancements since the issue of the Version 1.2 CEN Specification documents for NeTEx. 
-A new Part5 is added for new modes, with examples 
+Part 1, Part 2, & Part 3 Schemas include   corrections and enhancements since the issue of the Version 1.2 CEN Specification documents for NeTEx. Part5 is added for new modes, with examples 
 The new Part 5 CEN Specification document describes the additions and changes.
 
 
