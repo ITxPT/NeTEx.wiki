@@ -2,17 +2,17 @@
 1. [What is NeTEx](https://github.com/ITxPT/NeTEx/wiki/Home)
     - Overview
     - Upcoming work
-2. [NeTEx Framework](https://github.com/ITxPT/NeTEx/wiki/NeTEx-Framework)
+2. [NeTEx framework](https://github.com/ITxPT/NeTEx/wiki/NeTEx-Framework)
     - VersionFrame
     - Codespaces
 3. [Release history](https://github.com/ITxPT/NeTEx/wiki/Release-history)
     - Versioning
     - Releases history
-4. [XML Schemas](https://github.com/ITxPT/NeTEx/wiki/XML-Schemas)
+4. [XML schemas](https://github.com/ITxPT/NeTEx/wiki/XML-Schemas)
     - NeTEx XML structure
     - NeTEx schema overview
     - NeTEx XML validation
-5. [Structure And Compatibility](https://github.com/ITxPT/NeTEx/wiki/Structure-And-Compatibility)
+5. [Structure and compatibility](https://github.com/ITxPT/NeTEx/wiki/Structure-And-Compatibility)
     - NeTEx directory structure 
     - Ensuring compatibility in NeTEx schema evolution
 6. [Using NeTEx](https://github.com/ITxPT/NeTEx/wiki/Using-NeTEx)
@@ -31,7 +31,7 @@
 
 ## NeTEx: Standardising the exchange of Public Transport Schedules
 
-Developed under the guidance of CEN (Comité Européen de Normalisation), NeTEx simplifies and harmonizes the exchange of passenger information across Europe. It is one of the data standards mandated by the European Commission under the ITS directive.
+Developed under the guidance of CEN (Comité Européen de Normalisation), NeTEx simplifies and harmonises the exchange of passenger information across Europe. It is one of the data standards mandated by the European Commission under the ITS directive.
 
 NeTEx provides a means to exchange data for passenger information such as stops, routes timetables and fares, among different computer systems, together with related operational data. It can be used to collect and integrate date from many different stakeholders, and to reintegrate it as it evolves through successive versions.
 
