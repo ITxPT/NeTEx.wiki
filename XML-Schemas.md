@@ -1,8 +1,8 @@
-# NeTEx XML Document Structure
+# NeTEx XML document structure
 
 A **NeTEx XML document** is a computer file containing XML data that adheres to the **NeTEx schema**. It must have a root **`PublicationDelivery`**  element that indicates the schema and version to which the document conforms. The document can then be [validated](#XML-Document-Validation-with-NeTEx) against the schema to ensure correctness, meaning it is [well-formed XML](#Well-Formed-XML) that conforms to the NeTEx schema and satisfies key referential integrity constraints specified by the [NeTEx XML Schema](#NeTEx-Schema-Overview).
 
-## Structure of the **PublicationDelivery** Element
+## Structure of the **PublicationDelivery** element
 
 The **`PublicationDelivery`** element consists of two sections:
 
@@ -16,7 +16,7 @@ The payload includes a **`dataObjects`** tag, within which the "payload" content
 
 ## Example
 
-Here's an example of a **`PublicationDelivery`** element with a header and a payload containing a **COMPOSITE FRAME** that includes several other frames of different types (detailed contents not shown):
+Below is an example of a **`PublicationDelivery`** element with a header and a payload containing a **COMPOSITE FRAME** that includes several other frames of different types (detailed contents not shown):
 
 ```xml
  
@@ -118,11 +118,11 @@ Here's an example of a **`PublicationDelivery`** element with a header and a pay
 </PublicationDelivery
    
 ```
-# NeTEx Schema Overview
+# NeTEx schema overview
 
 NeTEx is provided as a [W3C XML schema](https://www.w3.org/standards/xml/schema), defined using .xsd files. This schema serves a dual purpose: it can validate NeTEx-conformant XML documents and automatically generate bindings for [software tools that use NeTEx data](https://github.com/ITxPT/NeTEx/wiki/Software-&-tools).
 
-## Key Points About the NeTEx Schema
+## Key points about the NeTEx schema
 
 - The NeTex schema is modularized into several small W3C .xsd files, each corresponding to a package in the NeTEx UML design model.
 - The [Directory Structure](https://github.com/ITxPT/NeTEx/wiki/Structure-And-Compatibility#netex-directory-structure) organizes these packages within folders, aligning with the design model parts.
@@ -130,11 +130,11 @@ NeTEx is provided as a [W3C XML schema](https://www.w3.org/standards/xml/schema)
 
 _Note:_ XSD Schemas are used by [validators](https://github.com/ITxPT/NeTEx/wiki/Software-&-tools#data-validation-tool) to qualify NeTEx feeds
 
-## Referencing the NeTEx Schema in XML Documents
+## Referencing the NeTEx Schema in XML documents
 
 For an XML document to be NeTEx-conformant, it must include a [reference](https://github.com/ITxPT/NeTEx/wiki/Structure-And-Compatibility#referencing-netex-schema-in-netex-xml-documents) to the root schema file (usually __netex_publication.xsd__).
 
-# XML Document Validation with NeTEx
+# XML document validation with NeTEx
 
 XML document validation is the process of verifying a given XML document against its schema to ensure its correctness. For a document to be considered correct:
 
@@ -148,7 +148,7 @@ XML document validation is the process of verifying a given XML document against
 Validation is typically performed using [automated tools](https://github.com/ITxPT/NeTEx/wiki/Software-&-tools).
 
 
-## Well Formed XML
+## Well formed XML
 Well-formed XML is XML that meets the basic  syntax rules for XML as laid down in the EW3C specification. 
 
 | Syntax Rule                                       | Status   |
@@ -157,36 +157,36 @@ Well-formed XML is XML that meets the basic  syntax rules for XML as laid down i
 | All data elements must be enclosed within tags, starting with '<' and ending with '>'. | ✅                 |
 | Special characters must be escaped using numeric values or symbols, e.g., '&amp;' for '&' when necessary. | ✅                 |
 
-## XML Document Conformance
+## XML document conformance
 
 An XML document is considered conformant if it successfully validates against its schema. This validation encompasses the following checks, as well as adherence to any [Xml Integrity rules](#Implementing-Integrity-Rules-in-NeTEx):
 
-### Element Validation
+### Element validation
 - Only permitted element tags are allowed (note that some tags may allow the embedding of other schemas).
 - Mandatory elements must be present.
 - Minimum and maximum cardinalities must be satisfied.
 - All elements must appear in the required order.
 
-### Attribute Validation
+### Attribute validation
 - Only permitted attributes are allowed (in any order).
 - Mandatory attributes must be present.
 
-### Data Type Validation
+### Data type validation
 - Values for enumerations must be one of the allowed values.
-- Data types must satisfy their specified format, e.g., date, time, boolean, integer, URI, etc.
+- Data types must satisfy their specified format (e.g., date, time, boolean, integer, URI, etc.)
 
-## Ensuring Integrity in NeTEx XML Schema
+## Ensuring integrity in NeTEx XML schema
 
 XML schemas often include constraints to ensure the elements within a document maintain integrity. Two critical aspects of integrity are:
 
 * **Key Uniqueness**: Ensuring that a specific identifier is unique within the document.
 * **Referential Integrity**: Ensuring that references to other elements are valid, meaning the referenced elements are declared elsewhere in the document.
 
-### Implementing Integrity Rules in NeTEx
+### Implementing integrity rules in NeTEx
 
 In NeTEx, referential integrity constraints are applied at the root document, typically within the file **netexPublication.xsd**.
 
-### Key Constraints
+### Key constraints
 
 In a **NeTEx Xml document**, each entity is considered a versioned instance. This means that the combination of its **`id`** and **`version`** attributes must be unique within the document. Key constraints are defined as follows:
 
@@ -198,7 +198,7 @@ A convention in NeTEx allows "any" to be used as a version id when no specific v
 
 #### Examples
 
-Here are some examples illustrating unique IDs for various entities in NeTEx:
+Below are some examples illustrating unique IDs for various entities in NeTEx:
 
 **Unique ids for  versions of  first class entities `Line` and `ScheduledStopStopPoint`**
 
@@ -229,11 +229,11 @@ Here are some examples illustrating unique IDs for various entities in NeTEx:
      <Codespace id="epip_cs"  ">  :::: </Codespace>
 ```
 
-### Referential Integrity Constraints
+### Referential integrity constraints
 
 In NeTEx, referential integrity constraints are enforced through a uniform **`VersionRef`** mechanism used to reference entities uniquely within a document. Each reference can be viewed as the serialization of an association relationship from the representational model. There is generally a referential integrity constraint for each distinct element class.
 
-Here are some key points about referential integrity constraints:
+Some key points about referential integrity constraints:
 
 - Each reference has two key attributes: **ref** and **version**.
 - References to versioned children have key attributes: **ref**, **version**, and **order**.
@@ -251,7 +251,7 @@ In practice, referential integrity constraints are only validated when the key i
 This approach allows for distinguishing between internal references (within the same **NeTEx XML document**) and external references (in a separate document). It provides flexibility in managing references based on specific use cases.
 
 ### Examples
-#### Example - Validated reference
+#### Example - validated reference
 
 The following example example shows  a `ServiceLink` that references two different `ScheduledStopPoint` of a specified version. 
 
@@ -273,7 +273,7 @@ The following example example shows  a `ServiceLink` that references two differe
 		</ServiceLink>
    </serviceLinks>
 ```
-#### Example - Unvalidated (External) reference;   no version indicated
+#### Example - unvalidated (External) reference;   no version indicated
 
 The following  example shows the same link using   **unvalidated** references.
 
@@ -286,7 +286,7 @@ The following  example shows the same link using   **unvalidated** references.
 		</ServiceLink>
    </serviceLinks>
 ```
-#### Example - Unvalidated (External) reference;  with version indicated
+#### Example - unvalidated (External) reference;  with version indicated
 
 Sometimes it is useful to indicate a version on an external reference. This can be done using the auxilliary **`versionRef`** attribute. 
 The following example shows the same link using **unvalidated** external  references.
@@ -300,7 +300,7 @@ The following example shows the same link using **unvalidated** external  refere
 		</ServiceLink>
 </serviceLinks>
 ```
-### Further Points
+### Further points
 
 #### Separate instance versions
 It is possible to have two  separate versions of the same entity in the same NeTEx Xml document.
