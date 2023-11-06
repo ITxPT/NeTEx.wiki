@@ -32,7 +32,7 @@ Below are some specific tools:
 
 | **Tool Name** | **Description** | **Profile** | **Repository URL** |
 | --- | --- | --- | --- |
-| **Greenlight - The Data4PT Validation tool** | Canonical Validator for NeTEx data. | All |https://github.com/ITxPT/DATA4PTTools |
+| **Greenlight - The Data4PT Validation tool** | Canonical Validator for NeTEx data. | EPIP, NeTEx full XSD, and some custom XSDs |https://github.com/ITxPT/DATA4PTTools |
 | **NeTEx validator java** | Validation library for NeTEx data, analyzing and reporting schema compliance. | Nordic | https://github.com/entur/netex-validator-java |
 | **Antu** | Validate NeTEx datasets against the [Nordic NeTEx Profile](https://enturas.atlassian.net/wiki/spaces/PUBLIC/pages/728891481/Nordic+NeTEx+Profile). | Nordic | https://github.com/entur/antu |
 
