@@ -16,6 +16,7 @@
     - NeTEx directory structure 
     - Ensuring compatibility in NeTEx schema evolution
 6. [Using NeTEx](https://github.com/ITxPT/NeTEx/wiki/Using-NeTEx)
+    - NeTEx format
     - Using example files
     - Published profiles
     - How to build a national profile
