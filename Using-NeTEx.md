@@ -30,6 +30,7 @@ Examples can be found in the root directory `\schema\1.00\examples\...`
 
 
 ## Standards
+The examples below showcase how information from any given standard can be represented in NeTEx. They are not comprehensive NeTEx files but can be used to kick-start your work in creating a NeTEx file if you are already working with another standard.
 
 |Name| Description| link to example|
 |----|------------|-----|
